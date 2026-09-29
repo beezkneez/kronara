@@ -12,3 +12,7 @@ kronara-build/
 .wrangler
 .dev.vars*
 !.dev.vars.example
+
+# Saved browser sessions for screenshot capture (contain login cookies)
+website-tools/.sessions/
+website-tools/shots-out/
