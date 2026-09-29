@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:css": "tailwindcss -c tailwind.config.js -i tailwind.input.css -o ../docs/assets/tailwind.css --minify"
   },
   "keywords": [],
   "author": "",
@@ -12,5 +13,8 @@
   "type": "commonjs",
   "dependencies": {
     "playwright": "^1.58.2"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
   }
 }

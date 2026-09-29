@@ -9,61 +9,35 @@
   <meta property="og:title" content="Kronara — Your Studio Operating System">
   <meta property="og:description" content="Booking, events, memberships, retail, marketing and payroll — one system your whole studio runs on.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://kronara.app">
+  <meta property="og:url" content="https://kronara.app/">
+  <meta property="og:site_name" content="Kronara">
+  <meta property="og:image" content="https://kronara.app/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kronara: your whole studio, one operating system">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kronara — Your Studio Operating System">
+  <meta name="twitter:description" content="Booking, events, memberships, retail, marketing and payroll — one system your whole studio runs on.">
+  <meta name="twitter:image" content="https://kronara.app/assets/og-image.jpg">
+  <link rel="canonical" href="https://kronara.app/">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="theme-color" content="#070A0F">
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/tailwind.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            kronara: {
-              gold: '#D9AE68',
-              'gold-light': '#F2E0AE',
-              'gold-dark': '#B8914A',
-              copper: '#C17F33',
-              'copper-light': '#D9974A',
-              'copper-dark': '#9A6B24',
-              ink: '#070A0F',
-              'ink-header': '#05070B',
-              'ink-light': '#0E141C',
-              'ink-card': '#131B24',
-              'ink-border': '#263241',
-              success: '#6FBF8E',
-              muted: '#8792A2',
-              'text-primary': '#E9EDF3',
-              'text-secondary': '#AEB8C6',
-            }
-          },
-          fontFamily: {
-            display: ['Playfair Display', 'serif'],
-            body: ['Montserrat', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
-  <style>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
     body { font-family: 'Montserrat', sans-serif; }
     .font-display { font-family: 'Playfair Display', serif; }
 
     /* Gradient text */
-    .gradient-text {
-      background: linear-gradient(135deg, #F2E0AE, #C17F33);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
+    .gradient-text { color: #D9AE68; }
 
     /* Glow effects */
-    .glow-gold { box-shadow: 0 0 40px rgba(217, 174, 104, 0.3); }
-    .glow-copper { box-shadow: 0 0 40px rgba(193, 127, 51, 0.3); }
+    .glow-gold { box-shadow: 0 24px 60px -16px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(217, 174, 104, 0.28); }
+    .glow-copper { box-shadow: 0 24px 60px -16px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(193, 127, 51, 0.28); }
 
     /* Floating animation */
     @keyframes float {
@@ -86,10 +60,11 @@
 
     /* Pulse glow */
     @keyframes pulse-glow {
-      0%, 100% { box-shadow: 0 0 20px rgba(217, 174, 104, 0.4); }
-      50% { box-shadow: 0 0 40px rgba(217, 174, 104, 0.7); }
+      0%, 100% { box-shadow: 0 8px 22px -6px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(217, 174, 104, 0.35); }
+      50% { box-shadow: 0 14px 32px -8px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(217, 174, 104, 0.75); }
     }
     .pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .pulse-glow { animation: none; } html { scroll-behavior: auto; } }
 
     /* Screenshot placeholder */
     .screenshot-placeholder {
@@ -149,6 +124,8 @@
     /* Screenshot carousel */
     .scrollbar-none { scrollbar-width: none; -ms-overflow-style: none; }
     .scrollbar-none::-webkit-scrollbar { display: none; }
+    .ss-dot { position: relative; }
+    .ss-dot::after { content: ""; position: absolute; inset: -17px -7px; }
     .ss-dot.is-active { background: #D9AE68; width: 1.5rem; border-radius: 999px; }
     /* The centred slide is the subject; neighbours are context. */
     .ss-slide {
@@ -249,6 +226,12 @@
     ::-webkit-scrollbar-thumb { background: #263241; border-radius: 4px; }
     ::-webkit-scrollbar-thumb:hover { background: #B8914A; }
 
+    /* Focus, selection, skip link */
+    :focus-visible { outline: 2px solid #D9AE68; outline-offset: 3px; border-radius: 4px; }
+    ::selection { background: rgba(217, 174, 104, 0.35); color: #fff; }
+    .skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 100; padding: .75rem 1.25rem; border-radius: .5rem; background: #D9AE68; color: #070A0F; font-weight: 600; transition: top .2s; }
+    .skip-link:focus { top: 1rem; }
+
     /* Mobile menu */
     .mobile-menu {
       transform: translateX(100%);
@@ -262,9 +245,10 @@
   </style>
 </head>
 <body class="bg-kronara-ink text-kronara-text-primary">
+  <a href="#main" class="skip-link">Skip to content</a>
 
   <!-- Navigation -->
-  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 nav-blur bg-kronara-ink-header border-b border-kronara-ink-border/50 transition-all duration-300">
+  <nav id="navbar" aria-label="Primary" class="fixed top-0 left-0 right-0 z-50 nav-blur bg-kronara-ink-header border-b border-kronara-ink-border/50 transition-all duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-24 md:h-32">
         <!-- Logo -->
@@ -288,13 +272,13 @@
           <a href="#demo-request" class="text-sm px-5 py-2.5 rounded-lg border border-kronara-gold text-kronara-gold hover:bg-kronara-gold hover:text-kronara-ink transition-all">
             Request Demo
           </a>
-          <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0AStudio%20name%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="text-sm px-5 py-2.5 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-white font-semibold hover:opacity-90 transition-opacity">
+          <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0AStudio%20name%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="text-sm px-5 py-2.5 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink font-semibold hover:opacity-90 transition-opacity">
             Join Waitlist
           </a>
         </div>
 
         <!-- Mobile menu button -->
-        <button id="mobile-menu-btn" class="md:hidden p-2 text-kronara-text-secondary hover:text-white">
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-3 text-kronara-text-secondary hover:text-white">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
           </svg>
@@ -304,9 +288,9 @@
   </nav>
 
   <!-- Mobile Menu (outside nav so it isn't affected by nav's backdrop-filter stacking context) -->
-  <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 w-72 h-full border-l border-kronara-ink-border md:hidden z-50">
+  <div id="mobile-menu" inert aria-label="Menu" class="mobile-menu fixed top-0 right-0 w-72 h-full border-l border-kronara-ink-border md:hidden z-50">
     <div class="p-6">
-      <button id="mobile-menu-close" class="mb-8 p-2 text-kronara-text-secondary hover:text-white">
+      <button id="mobile-menu-close" type="button" aria-label="Close menu" class="mb-8 p-3 text-kronara-text-secondary hover:text-white">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
         </svg>
@@ -323,13 +307,14 @@
         <a href="#demo-request" class="text-center px-5 py-3 rounded-lg border border-kronara-gold text-kronara-gold hover:bg-kronara-gold hover:text-kronara-ink transition-all mobile-link">
           Request Demo
         </a>
-        <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0AStudio%20name%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="text-center px-5 py-3 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-white font-semibold mobile-link">
+        <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0AStudio%20name%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="text-center px-5 py-3 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink font-semibold mobile-link">
           Join Waitlist
         </a>
       </div>
     </div>
   </div>
 
+  <main id="main">
   <!-- Hero Section -->
   <section class="hero-bg grid-pattern min-h-screen flex items-center pt-20 relative overflow-hidden">
     <!-- Ambient background -->
@@ -390,7 +375,7 @@
           </p>
 
           <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-6">
-            <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0AStudio%20name%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="group px-8 py-4 rounded-xl bg-gradient-to-r from-kronara-gold to-kronara-copper text-white font-semibold text-lg pulse-glow hover:scale-105 transition-transform inline-flex items-center justify-center gap-2">
+            <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0AStudio%20name%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="group px-8 py-4 rounded-xl bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink font-semibold text-lg pulse-glow hover:scale-105 transition-transform inline-flex items-center justify-center gap-2">
               Join the Waitlist
               <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
@@ -430,7 +415,7 @@
         <!-- Right: Hero Image/App Preview -->
         <div class="relative">
           <div class="aspect-[4/3] w-full max-w-lg mx-auto glow-gold rounded-2xl overflow-hidden">
-            <img src="assets/screenshots/hero-dashboard.png" data-light="assets/screenshots/hero-dashboard.png" data-dark="assets/screenshots/hero-dashboard-dark.png" alt="Kronara Staff Dashboard" class="ss-img w-full h-full object-cover object-top rounded-2xl">
+            <img src="assets/screenshots/hero-dashboard.webp" data-light="assets/screenshots/hero-dashboard.webp" data-dark="assets/screenshots/hero-dashboard-dark.webp" alt="Kronara Staff Dashboard" class="ss-img w-full h-full object-cover object-top rounded-2xl">
           </div>
           <!-- Floating accent cards -->
           <div class="absolute -top-4 -right-4 bg-kronara-ink-card border border-kronara-ink-border rounded-xl p-4 animate-float hidden lg:block">
@@ -745,8 +730,8 @@
             The figures above are estimates. Put in your own and see where you land.
           </p>
           <div class="flex flex-wrap justify-center gap-3 mt-5">
-            <button type="button" class="calc-example px-4 py-2 rounded-lg border border-kronara-ink-border text-kronara-text-secondary hover:border-kronara-gold hover:text-white transition-all text-xs font-semibold" data-locations="1" data-adminhrs="5" data-adminrate="26.43" data-hosting="35" data-newsletter="50" data-software="125" data-tickets="0" data-ticketprice="0">Load: one location</button>
-            <button type="button" class="calc-example px-4 py-2 rounded-lg border border-kronara-ink-border text-kronara-text-secondary hover:border-kronara-gold hover:text-white transition-all text-xs font-semibold" data-locations="4" data-adminhrs="15" data-adminrate="26.43" data-hosting="35" data-newsletter="120" data-software="850" data-tickets="0" data-ticketprice="0">Load: four locations</button>
+            <button type="button" class="calc-example px-4 py-3 min-h-[44px] rounded-lg border border-kronara-ink-border text-kronara-text-secondary hover:border-kronara-gold hover:text-white transition-all text-xs font-semibold" data-locations="1" data-adminhrs="5" data-adminrate="26.43" data-hosting="35" data-newsletter="50" data-software="125" data-tickets="0" data-ticketprice="0">Load: one location</button>
+            <button type="button" class="calc-example px-4 py-3 min-h-[44px] rounded-lg border border-kronara-ink-border text-kronara-text-secondary hover:border-kronara-gold hover:text-white transition-all text-xs font-semibold" data-locations="4" data-adminhrs="15" data-adminrate="26.43" data-hosting="35" data-newsletter="120" data-software="850" data-tickets="0" data-ticketprice="0">Load: four locations</button>
           </div>
         </div>
 
@@ -1247,10 +1232,10 @@
       <!-- Theme Toggle -->
       <div class="flex items-center justify-center gap-4 mb-12 fade-in">
         <div class="inline-flex items-center bg-kronara-ink-card border border-kronara-ink-border rounded-full p-1">
-          <button id="theme-light-btn" onclick="switchScreenshotTheme('light')" class="px-5 py-2 rounded-full text-sm font-semibold transition-all bg-white/10 text-white">
+          <button id="theme-light-btn" onclick="switchScreenshotTheme('light')" class="px-5 py-3 rounded-full text-sm font-semibold transition-all bg-white/10 text-white">
             <span class="mr-1.5">&#9728;</span> Light Theme
           </button>
-          <button id="theme-dark-btn" onclick="switchScreenshotTheme('dark')" class="px-5 py-2 rounded-full text-sm font-semibold transition-all text-kronara-muted">
+          <button id="theme-dark-btn" onclick="switchScreenshotTheme('dark')" class="px-5 py-3 rounded-full text-sm font-semibold transition-all text-kronara-muted">
             <span class="mr-1.5">&#9790;</span> Dark Theme
           </button>
         </div>
@@ -1262,9 +1247,9 @@
           <figure class="ss-slide snap-center shrink-0 w-[86%] sm:w-[78%] lg:w-[64%]" data-index="0">
             <div class="ss-frame aspect-video w-full rounded-2xl overflow-hidden border border-kronara-ink-border cursor-zoom-in"
                  onclick="openLightbox(this.querySelector(&#39;img&#39;).src, this.querySelector(&#39;img&#39;).alt)">
-              <img src="assets/screenshots/staff-dashboard.png"
-                   data-light="assets/screenshots/staff-dashboard.png"
-                   data-dark="assets/screenshots/staff-dashboard-dark.png"
+              <img src="assets/screenshots/staff-dashboard.webp"
+                   data-light="assets/screenshots/staff-dashboard.webp"
+                   data-dark="assets/screenshots/staff-dashboard-dark.webp"
                    alt="Staff Dashboard" loading="lazy"
                    class="ss-img w-full h-full object-cover object-top rounded-2xl transition-transform duration-300 hover:scale-[1.02]">
             </div>
@@ -1273,9 +1258,9 @@
           <figure class="ss-slide snap-center shrink-0 w-[86%] sm:w-[78%] lg:w-[64%]" data-index="1">
             <div class="ss-frame aspect-video w-full rounded-2xl overflow-hidden border border-kronara-ink-border cursor-zoom-in"
                  onclick="openLightbox(this.querySelector(&#39;img&#39;).src, this.querySelector(&#39;img&#39;).alt)">
-              <img src="assets/screenshots/admin-payroll.png"
-                   data-light="assets/screenshots/admin-payroll.png"
-                   data-dark="assets/screenshots/admin-payroll-dark.png"
+              <img src="assets/screenshots/admin-payroll.webp"
+                   data-light="assets/screenshots/admin-payroll.webp"
+                   data-dark="assets/screenshots/admin-payroll-dark.webp"
                    alt="Admin Payroll View" loading="lazy"
                    class="ss-img w-full h-full object-cover object-top rounded-2xl transition-transform duration-300 hover:scale-[1.02]">
             </div>
@@ -1284,9 +1269,9 @@
           <figure class="ss-slide snap-center shrink-0 w-[86%] sm:w-[78%] lg:w-[64%]" data-index="2">
             <div class="ss-frame aspect-video w-full rounded-2xl overflow-hidden border border-kronara-ink-border cursor-zoom-in"
                  onclick="openLightbox(this.querySelector(&#39;img&#39;).src, this.querySelector(&#39;img&#39;).alt)">
-              <img src="assets/screenshots/reports.png"
-                   data-light="assets/screenshots/reports.png"
-                   data-dark="assets/screenshots/reports-dark.png"
+              <img src="assets/screenshots/reports.webp"
+                   data-light="assets/screenshots/reports.webp"
+                   data-dark="assets/screenshots/reports-dark.webp"
                    alt="Reports &amp; Pay Breakdown" loading="lazy"
                    class="ss-img w-full h-full object-cover object-top rounded-2xl transition-transform duration-300 hover:scale-[1.02]">
             </div>
@@ -1295,9 +1280,9 @@
           <figure class="ss-slide snap-center shrink-0 w-[86%] sm:w-[78%] lg:w-[64%]" data-index="3">
             <div class="ss-frame aspect-video w-full rounded-2xl overflow-hidden border border-kronara-ink-border cursor-zoom-in"
                  onclick="openLightbox(this.querySelector(&#39;img&#39;).src, this.querySelector(&#39;img&#39;).alt)">
-              <img src="assets/screenshots/full-admin-overview.png"
-                   data-light="assets/screenshots/full-admin-overview.png"
-                   data-dark="assets/screenshots/full-admin-overview-dark.png"
+              <img src="assets/screenshots/full-admin-overview.webp"
+                   data-light="assets/screenshots/full-admin-overview.webp"
+                   data-dark="assets/screenshots/full-admin-overview-dark.webp"
                    alt="Full Admin Dashboard Overview" loading="lazy"
                    class="ss-img w-full h-full object-cover object-top rounded-2xl transition-transform duration-300 hover:scale-[1.02]">
             </div>
@@ -1306,9 +1291,9 @@
           <figure class="ss-slide snap-center shrink-0 w-[86%] sm:w-[78%] lg:w-[64%]" data-index="4">
             <div class="ss-frame aspect-video w-full rounded-2xl overflow-hidden border border-kronara-ink-border bg-kronara-ink cursor-zoom-in"
                  onclick="openLightbox(this.querySelector(&#39;img&#39;).src, this.querySelector(&#39;img&#39;).alt)">
-              <img src="assets/screenshots/mobile-pwa.png"
-                   data-light="assets/screenshots/mobile-pwa.png"
-                   data-dark="assets/screenshots/mobile-pwa-dark.png"
+              <img src="assets/screenshots/mobile-pwa.webp"
+                   data-light="assets/screenshots/mobile-pwa.webp"
+                   data-dark="assets/screenshots/mobile-pwa-dark.webp"
                    alt="Mobile App View" loading="lazy"
                    class="ss-img w-full h-full object-contain rounded-2xl transition-transform duration-300 hover:scale-[1.02]">
             </div>
@@ -1457,7 +1442,7 @@
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
       </svg>
     </button>
-    <img id="lightbox-img" src="" alt="" class="max-w-[92vw] max-h-[90vh] object-contain rounded-lg shadow-2xl" onclick="event.stopPropagation()">
+    <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" class="max-w-[92vw] max-h-[90vh] object-contain rounded-lg shadow-2xl" onclick="event.stopPropagation()">
   </div>
 
   <!-- Video Section -->
@@ -1887,6 +1872,8 @@
     </div>
   </section>
 
+  </main>
+
   <!-- Footer -->
   <footer class="bg-kronara-ink border-t border-kronara-ink-border py-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1902,33 +1889,33 @@
 
         <!-- Product -->
         <div>
-          <h4 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">Product</h4>
+          <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">Product</h3>
           <ul class="space-y-3">
-            <li><a href="#features" class="text-sm text-kronara-muted hover:text-white transition-colors">Features</a></li>
-            <li><a href="#pricing" class="text-sm text-kronara-muted hover:text-white transition-colors">Pricing</a></li>
+            <li><a href="#features" class="inline-block py-2.5 text-sm text-kronara-muted hover:text-white transition-colors">Features</a></li>
+            <li><a href="#pricing" class="inline-block py-2.5 text-sm text-kronara-muted hover:text-white transition-colors">Pricing</a></li>
             <li></li>
-            <li><a href="#screenshots" class="text-sm text-kronara-muted hover:text-white transition-colors">See it</a></li>
+            <li><a href="#screenshots" class="inline-block py-2.5 text-sm text-kronara-muted hover:text-white transition-colors">See it</a></li>
           </ul>
         </div>
 
         <!-- Support -->
         <div>
-          <h4 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">Support</h4>
+          <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">Support</h3>
           <ul class="space-y-3">
-            <li><a href="#faq" class="text-sm text-kronara-muted hover:text-white transition-colors">FAQ</a></li>
-            <li><a href="mailto:admin@kronara.app" class="text-sm text-kronara-muted hover:text-white transition-colors">Contact</a></li>
-            <li><a href="#" class="text-sm text-kronara-muted hover:text-white transition-colors">Documentation</a></li>
-            <li><a href="#" class="text-sm text-kronara-muted hover:text-white transition-colors">Status</a></li>
+            <li><a href="#faq" class="inline-block py-2.5 text-sm text-kronara-muted hover:text-white transition-colors">FAQ</a></li>
+            <li><a href="mailto:admin@kronara.app" class="inline-block py-2.5 text-sm text-kronara-muted hover:text-white transition-colors">Contact</a></li>
+            <li><a href="#" class="inline-block py-2.5 text-sm text-kronara-muted hover:text-white transition-colors">Documentation</a></li>
+            <li><a href="#" class="inline-block py-2.5 text-sm text-kronara-muted hover:text-white transition-colors">Status</a></li>
           </ul>
         </div>
 
         <!-- Legal -->
         <div>
-          <h4 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">Legal</h4>
+          <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">Legal</h3>
           <ul class="space-y-3">
-            <li><a href="privacy.html" class="text-sm text-kronara-muted hover:text-white transition-colors">Privacy Policy</a></li>
-            <li><a href="terms.html" class="text-sm text-kronara-muted hover:text-white transition-colors">Terms of Service</a></li>
-            <li><a href="security.html" class="text-sm text-kronara-muted hover:text-white transition-colors">Security &amp; Privacy</a></li>
+            <li><a href="privacy.html" class="inline-block py-2.5 text-sm text-kronara-muted hover:text-white transition-colors">Privacy Policy</a></li>
+            <li><a href="terms.html" class="inline-block py-2.5 text-sm text-kronara-muted hover:text-white transition-colors">Terms of Service</a></li>
+            <li><a href="security.html" class="inline-block py-2.5 text-sm text-kronara-muted hover:text-white transition-colors">Security &amp; Privacy</a></li>
           </ul>
         </div>
       </div>
@@ -1976,7 +1963,7 @@
       </div>
 
       <div class="flex flex-col sm:flex-row gap-3 justify-center">
-        <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0AStudio%20name%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="px-6 py-3 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-white font-semibold hover:opacity-90 transition-opacity">
+        <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0AStudio%20name%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="px-6 py-3 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink font-semibold hover:opacity-90 transition-opacity">
           Join the Waitlist
         </a>
         <button id="promo-dismiss" class="px-6 py-3 rounded-lg border border-kronara-ink-border text-kronara-text-secondary hover:text-white hover:border-kronara-gold/50 transition-all">
@@ -2003,14 +1990,14 @@
       const darkBtn = document.getElementById('theme-dark-btn');
 
       if (theme === 'dark') {
-        darkBtn.classList.add('bg-kronara-gold', 'text-white');
+        darkBtn.classList.add('bg-kronara-gold', 'text-kronara-ink');
         darkBtn.classList.remove('text-kronara-muted');
         lightBtn.classList.remove('bg-white/10', 'text-white');
         lightBtn.classList.add('text-kronara-muted');
       } else {
         lightBtn.classList.add('bg-white/10', 'text-white');
         lightBtn.classList.remove('text-kronara-muted');
-        darkBtn.classList.remove('bg-kronara-gold', 'text-white');
+        darkBtn.classList.remove('bg-kronara-gold', 'text-kronara-ink');
         darkBtn.classList.add('text-kronara-muted');
       }
     }
@@ -2046,11 +2033,18 @@
     const mobileMenu = document.getElementById('mobile-menu');
     const mobileLinks = document.querySelectorAll('.mobile-link');
 
-    mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.add('open'));
-    mobileMenuClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+    function setMenu(open) {
+      mobileMenu.classList.toggle('open', open);
+      mobileMenu.inert = !open;
+      mobileMenuBtn.setAttribute('aria-expanded', String(open));
+      (open ? mobileMenuClose : mobileMenuBtn).focus({ preventScroll: true });
+    }
+    mobileMenuBtn.addEventListener('click', () => setMenu(true));
+    mobileMenuClose.addEventListener('click', () => setMenu(false));
     mobileLinks.forEach(link => {
-      link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+      link.addEventListener('click', () => { mobileMenu.classList.remove('open'); mobileMenu.inert = true; mobileMenuBtn.setAttribute('aria-expanded', 'false'); });
     });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && mobileMenu.classList.contains('open')) setMenu(false); });
 
     // Navbar scroll effect
     const navbar = document.getElementById('navbar');
