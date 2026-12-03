@@ -413,9 +413,15 @@
         </div>
 
         <!-- Right: Hero Image/App Preview -->
+        <div>
         <div class="relative">
-          <div class="aspect-[4/3] w-full max-w-lg mx-auto glow-gold rounded-2xl overflow-hidden">
-            <img src="assets/screenshots/booking-schedule.webp" data-light="assets/screenshots/booking-schedule.webp" data-dark="assets/screenshots/booking-schedule-dark.webp" alt="Kronara class schedule" class="ss-img w-full h-full object-cover object-top rounded-2xl">
+          <!-- Rotates through a few real screens; the labels below pick one. -->
+          <div id="heroShots" class="relative aspect-[16/10] w-full max-w-xl mx-auto glow-gold rounded-2xl overflow-hidden">
+            <img src="assets/screenshots/booking-dashboard.webp" data-light="assets/screenshots/booking-dashboard.webp" data-dark="assets/screenshots/booking-dashboard-dark.webp" alt="Kronara dashboard: today's classes and sign-ups" class="ss-img hero-shot absolute inset-0 w-full h-full object-cover object-top rounded-2xl transition-opacity duration-700 opacity-100">
+            <img src="assets/screenshots/staff-reports.webp" data-light="assets/screenshots/staff-reports.webp" data-dark="assets/screenshots/staff-reports-dark.webp" alt="Kronara staff pay report: shifts, hours, bonuses and gross pay" loading="lazy" aria-hidden="true" class="ss-img hero-shot absolute inset-0 w-full h-full object-cover object-top rounded-2xl transition-opacity duration-700 opacity-0">
+            <img src="assets/screenshots/admin-payroll.webp" data-light="assets/screenshots/admin-payroll.webp" data-dark="assets/screenshots/admin-payroll-dark.webp" alt="Kronara payroll: every day of the pay period with hours and pay" loading="lazy" aria-hidden="true" class="ss-img hero-shot absolute inset-0 w-full h-full object-cover object-top rounded-2xl transition-opacity duration-700 opacity-0">
+            <img src="assets/screenshots/booking-analytics.webp" data-light="assets/screenshots/booking-analytics.webp" data-dark="assets/screenshots/booking-analytics-dark.webp" alt="Kronara analytics: room fill and attendance" loading="lazy" aria-hidden="true" class="ss-img hero-shot absolute inset-0 w-full h-full object-cover object-top rounded-2xl transition-opacity duration-700 opacity-0">
+            <img src="assets/screenshots/booking-schedule.webp" data-light="assets/screenshots/booking-schedule.webp" data-dark="assets/screenshots/booking-schedule-dark.webp" alt="Kronara class schedule" loading="lazy" aria-hidden="true" class="ss-img hero-shot absolute inset-0 w-full h-full object-cover object-top rounded-2xl transition-opacity duration-700 opacity-0">
           </div>
           <!-- Floating accent cards -->
           <div class="absolute -top-4 -right-4 bg-kronara-ink-card border border-kronara-ink-border rounded-xl p-4 animate-float hidden lg:block">
@@ -443,6 +449,14 @@
                 <p class="text-lg font-bold text-white">$42.8k</p>
               </div>
             </div>
+          </div>
+        </div>
+          <div class="flex flex-wrap justify-center gap-2 mt-8" role="group" aria-label="Show a screen">
+            <button type="button" class="hero-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-gold bg-kronara-gold text-kronara-ink font-semibold" aria-pressed="true" data-i="0">Dashboard</button>
+            <button type="button" class="hero-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-ink-border text-kronara-text-secondary hover:text-white hover:border-kronara-gold/60" aria-pressed="false" data-i="1">Staff pay</button>
+            <button type="button" class="hero-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-ink-border text-kronara-text-secondary hover:text-white hover:border-kronara-gold/60" aria-pressed="false" data-i="2">Payroll</button>
+            <button type="button" class="hero-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-ink-border text-kronara-text-secondary hover:text-white hover:border-kronara-gold/60" aria-pressed="false" data-i="3">Analytics</button>
+            <button type="button" class="hero-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-ink-border text-kronara-text-secondary hover:text-white hover:border-kronara-gold/60" aria-pressed="false" data-i="4">Schedule</button>
           </div>
         </div>
       </div>
@@ -2408,7 +2422,28 @@
         try { localStorage.setItem('promo-dismissed', '1'); } catch (e) {}
       });
     })();
-  </script>
+  
+    // Hero screens: crossfade every 5s, a label picks one. Pauses on hover or
+    // focus, and does not move on its own for reduced motion.
+    (function () {
+      const box = document.getElementById('heroShots'); if (!box) return;
+      const shots = [...box.querySelectorAll('.hero-shot')];
+      const tabs = [...document.querySelectorAll('.hero-tab')];
+      const ON = ['border-kronara-gold', 'bg-kronara-gold', 'text-kronara-ink', 'font-semibold'];
+      const OFF = ['border-kronara-ink-border', 'text-kronara-text-secondary', 'hover:text-white', 'hover:border-kronara-gold/60'];
+      let cur = 0, timer = null, paused = false;
+      const show = (n) => {
+        cur = (n + shots.length) % shots.length;
+        shots.forEach((s, i) => { s.classList.toggle('opacity-100', i === cur); s.classList.toggle('opacity-0', i !== cur); s.setAttribute('aria-hidden', i === cur ? 'false' : 'true'); });
+        tabs.forEach((t, i) => { const on = i === cur; ON.forEach(c => t.classList.toggle(c, on)); OFF.forEach(c => t.classList.toggle(c, !on)); t.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      };
+      const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const start = () => { if (still) return; clearInterval(timer); timer = setInterval(() => { if (!paused && !document.hidden) show(cur + 1); }, 5000); };
+      tabs.forEach(t => t.addEventListener('click', () => { show(Number(t.dataset.i)); start(); }));
+      [box, ...tabs].forEach(el => { el.addEventListener('mouseenter', () => paused = true); el.addEventListener('mouseleave', () => paused = false); });
+      start();
+    })();
+</script>
 
 </body>
 </html>
