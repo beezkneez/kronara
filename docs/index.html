@@ -257,12 +257,14 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-24 md:h-32">
         <!-- Logo -->
-        <a href="#" class="flex flex-col items-start">
-          <img src="assets/images/logo.png" alt="Kronara — Your Business, Your Operating System" class="h-16 md:h-24 w-auto">
+        <!-- The slogan is real text, not part of the image, so it stays readable. -->
+        <a href="#" class="flex flex-col items-start shrink-0" aria-label="Kronara — Your business, your operating system">
+          <img src="assets/images/logo-mark.png" alt="Kronara" class="h-11 md:h-14 w-auto">
+          <span class="mt-2 text-[10.5px] md:text-xs font-semibold uppercase tracking-[0.16em] text-kronara-gold whitespace-nowrap">Your business, your operating system</span>
         </a>
 
         <!-- Desktop Nav Links -->
-        <div class="hidden md:flex items-center gap-6 whitespace-nowrap">
+        <div class="hidden xl:flex items-center gap-5 whitespace-nowrap">
           <a href="#who" class="text-sm text-kronara-text-secondary hover:text-white transition-colors">Industries</a>
           <a href="#platform" class="text-sm text-kronara-text-secondary hover:text-white transition-colors">Platform</a>
           <a href="#savings" class="text-sm text-kronara-text-secondary hover:text-white transition-colors">Savings</a>
@@ -274,17 +276,17 @@
         </div>
 
         <!-- CTA Buttons -->
-        <div class="hidden md:flex items-center gap-3">
-          <a href="#demo-request" class="text-sm px-5 py-2.5 rounded-lg border border-kronara-gold text-kronara-gold hover:bg-kronara-gold hover:text-kronara-ink transition-all">
+        <div class="hidden md:flex items-center gap-3 whitespace-nowrap ml-auto xl:ml-0">
+          <a href="#demo-request" class="text-sm px-4 py-2.5 rounded-lg border border-kronara-gold text-kronara-gold hover:bg-kronara-gold hover:text-kronara-ink transition-all">
             Request Demo
           </a>
-          <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0ABusiness%20name%3A%20%0AType%20of%20business%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="text-sm px-5 py-2.5 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink font-semibold hover:opacity-90 transition-opacity">
+          <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0ABusiness%20name%3A%20%0AType%20of%20business%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="text-sm px-4 py-2.5 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink font-semibold hover:opacity-90 transition-opacity">
             Join Waitlist
           </a>
         </div>
 
         <!-- Mobile menu button -->
-        <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-3 text-kronara-text-secondary hover:text-white">
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="xl:hidden p-3 md:ml-2 text-kronara-text-secondary hover:text-white">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
           </svg>
@@ -294,7 +296,7 @@
   </nav>
 
   <!-- Mobile Menu (outside nav so it isn't affected by nav's backdrop-filter stacking context) -->
-  <div id="mobile-menu" inert aria-label="Menu" class="mobile-menu fixed top-0 right-0 w-72 h-full border-l border-kronara-ink-border md:hidden z-50">
+  <div id="mobile-menu" inert aria-label="Menu" class="mobile-menu fixed top-0 right-0 w-72 h-full border-l border-kronara-ink-border xl:hidden z-50">
     <div class="p-6">
       <button id="mobile-menu-close" type="button" aria-label="Close menu" class="mb-8 p-3 text-kronara-text-secondary hover:text-white">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
