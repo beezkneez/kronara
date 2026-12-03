@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>How We Keep Your Data Safe - Kronara</title>
-  <meta name="description" content="How Kronara protects studio and member data: layered backups, an off-site copy with a separate provider, a standby site in Canada, and what happens if something goes wrong.">
+  <meta name="description" content="How Kronara protects studio and member data: layered backups, an off-site copy with a separate provider, a standby site in Canada coming in 2027, and what happens if something goes wrong.">
   <meta name="theme-color" content="#070A0F">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -86,13 +86,13 @@
       <div class="stat"><b>To the minute</b><span>The database can be rewound to any minute in the last few weeks.</span></div>
       <div class="stat"><b>4 layers</b><span>of backup, from minute-by-minute to monthly.</span></div>
       <div class="stat"><b>2 providers</b><span>A nightly copy is stored with a separate company from the one running the app.</span></div>
-      <div class="stat"><b>Standby in Canada</b><span>A second hosting provider in Toronto, ready if the main host goes down.</span></div>
+      <div class="stat"><b>Standby in Canada</b><span>A second hosting provider in Toronto, ready if the main host goes down. Coming in 2027.</span></div>
     </div>
 
     <h2 class="pb">The map</h2>
     <p>Every request takes the same path, and every copy of your data has a place. Green marks anything that lives <strong>outside</strong> our main host, so one company&rsquo;s outage can&rsquo;t take every copy with it.</p>
 
-    <div class="map" role="img" aria-label="Diagram: members and staff connect through Cloudflare to the Kronara app and database. Payments go to Stripe. The database is backed up every minute, daily, weekly and monthly on the main host, and nightly to a separate provider. A standby site in Toronto can be started from those copies.">
+    <div class="map" role="img" aria-label="Diagram: members and staff connect through Cloudflare to the Kronara app and database. Payments go to Stripe. The database is backed up every minute, daily, weekly and monthly on the main host, and nightly to a separate provider. A standby site in Toronto, coming in 2027, can be started from those copies.">
       <div class="tier"><div class="node people"><h3>Your staff and members</h3><p>Booking site, staff app and phone apps</p></div></div>
       <div class="link"><span class="arw">&darr;</span>secure connection (HTTPS) on every request</div>
       <div class="tier"><div class="node edge"><div class="k">Front door</div><h3>Cloudflare</h3><p>Firewall, DDoS protection and bot filtering in front of everything. Our servers&rsquo; real addresses stay hidden.</p></div></div>
@@ -108,7 +108,7 @@
         <div class="node bk off"><div class="k">Layer 4</div><h3>Nightly off-site copy</h3><p>A full copy every night, stored encrypted with Cloudflare R2 and kept for 30 days.</p><span class="where sep">Separate provider</span></div>
       </div>
       <div class="link"><span class="arw">&darr;</span>if the main host is down, we restore here</div>
-      <div class="tier"><div class="node standby"><div class="k">Standby site</div><h3>DigitalOcean, Toronto, Canada</h3><p>A second, independent hosting provider. If the main host has a long outage, we bring Kronara up here from the latest copy and point your address at it. Your booking site keeps the same link.</p><span class="where sep">Separate provider</span></div></div>
+      <div class="tier"><div class="node standby"><div class="k">Standby site &middot; coming in 2027</div><h3>DigitalOcean, Toronto, Canada</h3><p>A second, independent hosting provider, being set up for 2027. Once it&rsquo;s ready, if the main host has a long outage, we bring Kronara up here from the latest copy and point your address at it. Your booking site keeps the same link.</p><span class="where sep">Separate provider</span></div></div>
     </div>
 
     <h2>Our backups, layer by layer</h2>
@@ -129,7 +129,7 @@
       <thead><tr><th>What happens</th><th>What you&rsquo;d notice</th><th>What we do</th></tr></thead>
       <tbody>
         <tr><td>Someone deletes or changes data by mistake</td><td>Nothing else. The rest of the app keeps running.</td><td>Rewind a copy of the database to the minute before, then put back just what was lost.</td></tr>
-        <tr><td>Our main host has an outage</td><td>The app is unavailable while the host is down.</td><td>Short outage: wait for it to come back, with no data lost. Long outage: start the standby site in Toronto from the latest copy.</td></tr>
+        <tr><td>Our main host has an outage</td><td>The app is unavailable while the host is down.</td><td>Short outage: wait for it to come back, with no data lost. Long outage: from 2027, start the standby site in Toronto from the latest copy. Until then, the nightly off-site copy means your data is safe either way.</td></tr>
         <tr><td>Cloudflare has an outage</td><td>The app may be unreachable for a short time.</td><td>Switch traffic to go straight to our servers until Cloudflare is back. Logins are built so a Cloudflare problem can&rsquo;t lock anyone out.</td></tr>
         <tr><td>Our code host (GitHub) has an outage</td><td class="ok">Nothing. Your sites keep running.</td><td>Nothing urgent. The code also lives on a second code host and our own machines.</td></tr>
         <tr><td>Stripe has an outage</td><td>Payments pause. Booking, check-in and schedules keep working.</td><td>Payments go through once Stripe is back.</td></tr>
