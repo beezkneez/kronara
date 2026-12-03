@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How We Keep Your Data Safe - Kronara</title>
+  <meta name="description" content="How Kronara protects studio and member data: layered backups, an off-site copy with a separate provider, a standby site in Canada, and what happens if something goes wrong.">
+  <meta name="theme-color" content="#070A0F">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script>
+    // Follow the app's theme choice (same localStorage keys). Anything that
+    // isn't the light theme gets the Kronara charcoal-and-gold treatment.
+    (function () {
+      try {
+        var t = localStorage.getItem('app_theme') || localStorage.getItem('aradia_theme') || 'kronara';
+        document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'kronara');
+      } catch (e) { document.documentElement.setAttribute('data-theme', 'kronara'); }
+    })();
+  </script>
+  <link rel="stylesheet" href="/brand.css">
+  <style>
+    /* ── at a glance ── */
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 8px 0 12px; }
+    .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+    .stat b { display: block; font-size: 1.35rem; line-height: 1.2; color: var(--accent); margin-bottom: 4px; }
+    .stat span { font-size: .86rem; color: var(--muted); line-height: 1.45; display: block; }
+
+    /* ── the map ── */
+    .map { margin: 20px 0 8px; }
+    .tier { display: grid; gap: 12px; }
+    .tier.two { grid-template-columns: 2fr 1fr; }
+    .tier.three { grid-template-columns: repeat(3, 1fr); }
+    .node { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; font-size: .9rem; line-height: 1.5; }
+    .node .k { font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+    .node h3 { margin: 0 0 4px; font-size: 1rem; }
+    .node p { margin: 0; color: var(--muted); font-size: .86rem; }
+    .node.people { text-align: center; }
+    .node.edge { border-left: 4px solid var(--info); }
+    .node.core { border: 1px solid var(--accent-line); border-left: 4px solid var(--accent); background: var(--accent-soft); }
+    .node.side { border-left: 4px solid var(--ok); }
+    .node.bk { border-top: 4px solid var(--accent); }
+    .node.bk.off { border-top-color: var(--ok); }
+    .node.standby { border: 1px dashed var(--ok); background: var(--ok-bg); }
+    .where { display: inline-block; margin-top: 8px; font-size: .74rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+    .where.sep { border-color: var(--ok); color: var(--ok); }
+    .link { text-align: center; color: var(--muted); font-size: .8rem; line-height: 1.3; padding: 6px 0; }
+    .link::before { content: ""; display: block; width: 2px; height: 14px; margin: 0 auto 4px; background: var(--line); }
+    .link .arw { display: block; color: var(--accent); font-size: 1rem; }
+
+    /* ── tables ── */
+    table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 12px 0 8px; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+    th { font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+    td:first-child { font-weight: 700; color: var(--text-strong); }
+    .ok { color: var(--ok); font-weight: 700; }
+    /* The light theme's green is a touch light on the pale-green standby box. */
+    [data-theme="light"] .where.sep, [data-theme="light"] .ok { color: #1B5E20; }
+
+    @media (max-width: 640px) {
+      .tier.two, .tier.three { grid-template-columns: 1fr; }
+      table { font-size: .84rem; } th, td { padding: 8px 6px; }
+    }
+    @media print {
+      @page { margin: 14mm 12mm; }
+      .container { padding: 0; max-width: none; }
+      h2 { break-before: auto; break-after: avoid; margin-top: 26px; }
+      .map, .stats, table, .node, tr, .highlight { break-inside: avoid; }
+      .logo { margin-bottom: 18px; }
+      .node.core { background: #FBF6EC; }
+      .node.standby { background: #F1F8F2; }
+      .stat b, .node h3 { color: #000; }
+      .stat b { color: #7A5218; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo"><img src="/logo-on-dark.png" alt="Kronara"></div>
+    <h1>How we keep your data safe</h1>
+    <p class="lead">Your schedule, your members and their payment history are your business. Here&rsquo;s where that data lives, how many copies we keep, and what happens if any part of the system has a bad day.</p>
+
+    <div class="stats">
+      <div class="stat"><b>To the minute</b><span>The database can be rewound to any minute in the last few weeks.</span></div>
+      <div class="stat"><b>4 layers</b><span>of backup, from minute-by-minute to monthly.</span></div>
+      <div class="stat"><b>2 providers</b><span>A nightly copy is stored with a separate company from the one running the app.</span></div>
+      <div class="stat"><b>Standby in Canada</b><span>A second hosting provider in Toronto, ready if the main host goes down.</span></div>
+    </div>
+
+    <h2>The map</h2>
+    <p>Every request takes the same path, and every copy of your data has a place. Green marks anything that lives <strong>outside</strong> our main host, so one company&rsquo;s outage can&rsquo;t take every copy with it.</p>
+
+    <div class="map" role="img" aria-label="Diagram: members and staff connect through Cloudflare to the Kronara app and database. Payments go to Stripe. The database is backed up every minute, daily, weekly and monthly on the main host, and nightly to a separate provider. A standby site in Toronto can be started from those copies.">
+      <div class="tier"><div class="node people"><h3>Your staff and members</h3><p>Booking site, staff app and phone apps</p></div></div>
+      <div class="link"><span class="arw">&darr;</span>secure connection (HTTPS) on every request</div>
+      <div class="tier"><div class="node edge"><div class="k">Front door</div><h3>Cloudflare</h3><p>Firewall, DDoS protection and bot filtering in front of everything. Our servers&rsquo; real addresses stay hidden.</p></div></div>
+      <div class="link"><span class="arw">&darr;</span>only clean traffic gets through</div>
+      <div class="tier two">
+        <div class="node core"><div class="k">Main host</div><h3>Kronara app + database</h3><p>Runs on Railway. Passwords are stored scrambled (hashed), never as text, and each staff role only sees what it needs.</p></div>
+        <div class="node side"><div class="k">Payments</div><h3>Stripe</h3><p>Card details go straight to Stripe. Kronara never sees or stores a full card number.</p><span class="where sep">Separate provider</span></div>
+      </div>
+      <div class="link"><span class="arw">&darr;</span>backed up continuously and on a schedule</div>
+      <div class="tier three">
+        <div class="node bk"><div class="k">Layer 1</div><h3>Every minute</h3><p>Every change is recorded, so the database can be rewound to any minute in the last few weeks.</p><span class="where">On the main host</span></div>
+        <div class="node bk"><div class="k">Layers 2&ndash;3</div><h3>Daily, weekly, monthly</h3><p>Full snapshots of the database, kept for a week, a month and three months.</p><span class="where">On the main host</span></div>
+        <div class="node bk off"><div class="k">Layer 4</div><h3>Nightly off-site copy</h3><p>A full copy every night, stored encrypted with Cloudflare R2 and kept for 30 days.</p><span class="where sep">Separate provider</span></div>
+      </div>
+      <div class="link"><span class="arw">&darr;</span>if the main host is down, we restore here</div>
+      <div class="tier"><div class="node standby"><div class="k">Standby site</div><h3>DigitalOcean, Toronto, Canada</h3><p>A second, independent hosting provider. If the main host has a long outage, we bring Kronara up here from the latest copy and point your address at it. Your booking site keeps the same link.</p><span class="where sep">Separate provider</span></div></div>
+    </div>
+
+    <h2>Our backups, layer by layer</h2>
+    <table>
+      <thead><tr><th>Layer</th><th>How often</th><th>Kept for</th><th>Where</th></tr></thead>
+      <tbody>
+        <tr><td>Point-in-time recovery</td><td>Every change, as it happens</td><td>About 3 weeks</td><td>Main host</td></tr>
+        <tr><td>Daily snapshot</td><td>Once a day</td><td>About a week</td><td>Main host</td></tr>
+        <tr><td>Weekly and monthly snapshots</td><td>Weekly, monthly</td><td>About a month / three months</td><td>Main host</td></tr>
+        <tr><td>Off-site copy</td><td>Every night</td><td>30 days</td><td class="ok">Separate provider</td></tr>
+        <tr><td>Kronara&rsquo;s own code</td><td>With every update</td><td>Full history</td><td class="ok">Two separate code hosts</td></tr>
+      </tbody>
+    </table>
+    <p>Backups are only worth something if they restore, so we restore them. A full restore of a real studio&rsquo;s data has been tested end to end, and an automated check runs every night to confirm the latest copy is fresh.</p>
+
+    <h2>If something goes wrong</h2>
+    <table>
+      <thead><tr><th>What happens</th><th>What you&rsquo;d notice</th><th>What we do</th></tr></thead>
+      <tbody>
+        <tr><td>Someone deletes or changes data by mistake</td><td>Nothing else. The rest of the app keeps running.</td><td>Rewind a copy of the database to the minute before, then put back just what was lost.</td></tr>
+        <tr><td>Our main host has an outage</td><td>The app is unavailable while the host is down.</td><td>Short outage: wait for it to come back, with no data lost. Long outage: start the standby site in Toronto from the latest copy.</td></tr>
+        <tr><td>Cloudflare has an outage</td><td>The app may be unreachable for a short time.</td><td>Switch traffic to go straight to our servers until Cloudflare is back. Logins are built so a Cloudflare problem can&rsquo;t lock anyone out.</td></tr>
+        <tr><td>Our code host (GitHub) has an outage</td><td class="ok">Nothing. Your sites keep running.</td><td>Nothing urgent. The code also lives on a second code host and our own machines.</td></tr>
+        <tr><td>Stripe has an outage</td><td>Payments pause. Booking, check-in and schedules keep working.</td><td>Payments go through once Stripe is back.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Keeping it private</h2>
+    <div class="grid">
+      <div class="item"><div class="ico">🔐</div><h3>Encrypted in transit</h3><p>Every page and request uses HTTPS, and backup copies are stored encrypted.</p></div>
+      <div class="item"><div class="ico">🔑</div><h3>Strong passwords</h3><p>Passwords must meet strict rules and are stored hashed, so no one, including us, can read them.</p></div>
+      <div class="item"><div class="ico">👥</div><h3>Access by role</h3><p>Front desk, instructors and managers each see only what their job needs.</p></div>
+      <div class="item"><div class="ico">🛰️</div><h3>Nightly security check</h3><p>An automated check runs every night and alerts us right away if anything looks wrong.</p></div>
+      <div class="item"><div class="ico">📈</div><h3>Watched every minute</h3><p>Every studio site is checked every minute, and we&rsquo;re alerted the moment one stops answering.</p></div>
+      <div class="item"><div class="ico">💳</div><h3>No card numbers stored</h3><p>Payments are handled by Stripe (PCI-DSS Level 1). Full card numbers never touch Kronara.</p></div>
+    </div>
+
+    <h2>Questions?</h2>
+    <p>If you&rsquo;d like more detail for your own records or insurer, email <a href="mailto:admin@kronara.app">admin@kronara.app</a>. See also our <a href="/security.html">Security &amp; Privacy</a> page and <a href="/privacy.html">Privacy Policy</a>.</p>
+
+    <p class="footnote">This page describes how Kronara is set up as of December 2026, in general terms. Retention periods are approximate and set by our providers. It is not a certification, warranty or service-level guarantee.</p>
+    <p class="footnote">Kronara is operated by 1569534 Alberta Ltd., Alberta, Canada. <a href="/support.html">Support</a></p>
+
+    <a class="back" href="/">&larr; Back to Kronara</a>
+  </div>
+</body>
+</html>
