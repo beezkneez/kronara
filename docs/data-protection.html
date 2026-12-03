@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>How We Keep Your Data Safe - Kronara</title>
-  <meta name="description" content="How Kronara protects studio and member data: layered backups, an off-site copy with a separate provider, a standby site in Canada coming in 2027, and what happens if something goes wrong.">
+  <meta name="description" content="How Kronara protects business and member data: layered backups, an off-site copy with a separate provider, a standby site in Canada coming in 2027, and what happens if something goes wrong.">
   <meta name="theme-color" content="#070A0F">
   <link rel="canonical" href="https://kronara.app/data-protection">
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -34,7 +34,7 @@
     /* top bar */
     .bar { border-bottom: 1px solid var(--line-soft); background: var(--ink-header); }
     .bar .wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; }
-    .bar img { height: 40px; width: auto; display: block; }
+    .bar img { height: 52px; width: auto; display: block; }
     .bar .lockup { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; text-decoration: none; }
     .bar .lockup span { font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #D9AE68; white-space: nowrap; }
     .bar nav { display: flex; gap: 28px; font-size: 14px; }
@@ -135,8 +135,9 @@
     }
     @media (max-width: 560px) {
       .wrap { padding: 0 20px; }
-      .bar nav { gap: 18px; }
+      .bar nav { gap: 14px; }
       .bar img { height: 28px; }
+      .bar .wrap { gap: 12px; }
       .bar .lockup span { display: none; } /* no room beside the links; the page itself carries the brand */
       .hero { padding-top: 56px; }
       section { padding-top: 64px; }
@@ -192,7 +193,7 @@
 <body>
   <header class="bar">
     <div class="wrap">
-      <a href="/" class="lockup" aria-label="Kronara home"><img src="/assets/images/logo-mark.png" alt="Kronara"><span>Your business, your operating system</span></a>
+      <a href="/" class="lockup" aria-label="Kronara home"><img src="/assets/images/logo-customos.png" alt="Kronara — Custom OS"></a>
       <nav aria-label="Trust pages"><a href="/security">Security</a><a href="/privacy">Privacy</a><a href="/support">Support</a></nav>
     </div>
   </header>
@@ -200,7 +201,7 @@
   <main>
     <div class="wrap">
       <div class="hero">
-        <h1>Your studio&rsquo;s data, kept in <em>more than one place.</em></h1>
+        <h1>Your business&rsquo;s data, kept in <em>more than one place.</em></h1>
         <p class="lede">Your schedule, your members and their payment history are your business. Here&rsquo;s where that data lives, how many copies we keep, and what happens if any part of the system has a bad day.</p>
         <dl class="facts">
           <div><dt>To the minute</dt><dd>The database can be rewound to any minute in the last few weeks.</dd></div>
@@ -266,13 +267,13 @@
             <tr><td>Kronara&rsquo;s own code</td><td>With every update</td><td>Full history</td><td class="off">Two separate code hosts</td></tr>
           </tbody>
         </table>
-        <p class="note">Backups are only worth something if they restore, so we restore them. A full restore of a real studio&rsquo;s data has been tested end to end, and an automated check runs every night to confirm the latest copy is fresh.</p>
+        <p class="note">Backups are only worth something if they restore, so we restore them. A full restore of a real business&rsquo;s data has been tested end to end, and an automated check runs every night to confirm the latest copy is fresh.</p>
       </section>
 
       <section aria-labelledby="cases-h">
         <div class="intro">
           <h2 id="cases-h">If something goes wrong</h2>
-          <p>Every service has bad days. Here&rsquo;s what each kind would look like for your studio, and what we do about it.</p>
+          <p>Every service has bad days. Here&rsquo;s what each kind would look like for your business, and what we do about it.</p>
         </div>
         <div class="cases">
           <div class="case"><h3>Someone deletes or changes data by mistake</h3><div><h4>What you&rsquo;d notice</h4><p>Nothing else. The rest of the app keeps running.</p></div><div><h4>What we do</h4><p>Rewind a copy of the database to the minute before, then put back just what was lost.</p></div></div>
@@ -290,7 +291,7 @@
           <div><h3>Strong passwords</h3><p>Passwords must meet strict rules and are stored hashed, so no one, including us, can read them.</p></div>
           <div><h3>Access by role</h3><p>Front desk, instructors and managers each see only what their job needs.</p></div>
           <div><h3>Nightly security check</h3><p>An automated check runs every night and alerts us right away if anything looks wrong.</p></div>
-          <div><h3>Watched every minute</h3><p>Every studio site is checked every minute, and we&rsquo;re alerted the moment one stops answering.</p></div>
+          <div><h3>Watched every minute</h3><p>Every customer site is checked every minute, and we&rsquo;re alerted the moment one stops answering.</p></div>
           <div><h3>No card numbers stored</h3><p>Payments are handled by Stripe (PCI-DSS Level 1). Full card numbers never touch Kronara.</p></div>
         </div>
       </section>
