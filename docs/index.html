@@ -351,8 +351,8 @@
     </div>
 
     <!-- Decorative orbs -->
-    <div class="absolute top-1/4 left-10 w-72 h-72 bg-kronara-gold/10 rounded-full blur-3xl animate-float"></div>
-    <div class="absolute bottom-1/4 right-10 w-96 h-96 bg-kronara-copper/10 rounded-full blur-3xl animate-float-delay"></div>
+    <div class="absolute top-1/4 left-10 w-72 h-72 bg-kronara-gold/10 rounded-full blur-3xl animate-float pointer-events-none"></div>
+    <div class="absolute bottom-1/4 right-10 w-96 h-96 bg-kronara-copper/10 rounded-full blur-3xl animate-float-delay pointer-events-none"></div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
       <div class="grid lg:grid-cols-2 gap-12 items-center">
@@ -2498,5 +2498,53 @@
     })();
 </script>
 
+
+  <!-- Video walkthrough booking: Jud's Google Calendar appointment schedule, embedded.
+       Every link to calendar.app.google opens it here; with JS off (or a modified
+       click) the link opens Google's page instead. -->
+  <div id="bookModal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/70 backdrop-blur-sm p-0 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="bookModalTitle">
+    <div class="relative w-full h-full sm:h-[88vh] sm:max-w-3xl bg-kronara-ink-card sm:rounded-2xl border border-kronara-gold/30 shadow-2xl flex flex-col overflow-hidden">
+      <div class="flex items-center justify-between gap-4 px-5 py-4 border-b border-kronara-ink-border">
+        <div>
+          <h2 id="bookModalTitle" class="text-lg font-semibold text-white">Book a video walkthrough</h2>
+          <p class="text-sm text-kronara-text-secondary">Pick a time that suits you. You&rsquo;ll get a Google Meet link by email.</p>
+        </div>
+        <button type="button" id="bookModalClose" class="p-2 rounded-lg text-kronara-text-secondary hover:text-white hover:bg-kronara-ink-light" aria-label="Close">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="relative flex-1 bg-white">
+        <div id="bookModalLoading" class="absolute inset-0 flex items-center justify-center text-sm text-gray-500">Loading available times&hellip;</div>
+        <iframe id="bookModalFrame" title="Kronara walkthrough booking calendar" class="relative w-full h-full border-0" data-src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0AqHczv_K8nZJDMIEcVEOlgw0zCZV5k3DgZW_4pHe5zvr0dEZynKcgxcz8jJvbqbclWD-zrIV5?gv=true"></iframe>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const modal = document.getElementById('bookModal'), frame = document.getElementById('bookModalFrame');
+      if (!modal || !frame) return;
+      let lastFocus = null;
+      const open = () => {
+        if (!frame.src) { frame.addEventListener('load', () => { const l = document.getElementById('bookModalLoading'); if (l) l.remove(); }, { once: true }); frame.src = frame.dataset.src; }
+        lastFocus = document.activeElement;
+        modal.classList.remove('hidden'); modal.classList.add('flex');
+        document.documentElement.style.overflow = 'hidden';
+        document.getElementById('bookModalClose').focus();
+      };
+      const close = () => {
+        modal.classList.add('hidden'); modal.classList.remove('flex');
+        document.documentElement.style.overflow = '';
+        if (lastFocus && lastFocus.focus) lastFocus.focus();
+      };
+      document.addEventListener('click', (e) => {
+        const a = e.target.closest && e.target.closest('a[href*="calendar.app.google"]');
+        if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+        e.preventDefault(); open();
+      });
+      document.getElementById('bookModalClose').addEventListener('click', close);
+      modal.addEventListener('click', (e) => { if (e.target === modal) close(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.classList.contains('hidden')) close(); });
+    })();
+  </script>
 </body>
 </html>
