@@ -79,10 +79,14 @@ body {
 /* The lockup carries its own dark plate, so it is rounded and
    given a hairline rather than sat flat on the page. */
 .logo { text-align: center; margin-bottom: 36px; }
-.logo img { height: 64px; width: auto; max-width: 100%; }
-/* The lockup is a transparent PNG whose wordmark is white, so on paper-white
-   it needs a dark plate drawn behind it. Dark themes need nothing. */
-[data-theme="light"] .logo img {
+/* Logo mark plus the slogan as real text, so the slogan stays readable. */
+.logo .lockup { display: inline-flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; }
+.logo img { height: 52px; width: auto; max-width: 100%; display: block; }
+.logo .lockup span { font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #D9AE68; white-space: nowrap; }
+@media (max-width: 420px) { .logo .lockup span { font-size: 10.5px; letter-spacing: .1em; } }
+/* The wordmark is white, so on paper-white the lockup needs a dark plate
+   drawn behind it. Dark themes need nothing. */
+[data-theme="light"] .logo .lockup {
   background: #0A0E14;
   border-radius: 14px;
   padding: 12px 18px;

@@ -34,7 +34,9 @@
     /* top bar */
     .bar { border-bottom: 1px solid var(--line-soft); background: var(--ink-header); }
     .bar .wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; }
-    .bar img { height: 46px; width: auto; display: block; }
+    .bar img { height: 40px; width: auto; display: block; }
+    .bar .lockup { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; text-decoration: none; }
+    .bar .lockup span { font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #D9AE68; white-space: nowrap; }
     .bar nav { display: flex; gap: 28px; font-size: 14px; }
     .bar nav a { color: var(--text-2); text-decoration: none; }
     .bar nav a:hover { color: #fff; }
@@ -134,7 +136,8 @@
     @media (max-width: 560px) {
       .wrap { padding: 0 20px; }
       .bar nav { gap: 18px; }
-      .bar img { height: 38px; }
+      .bar img { height: 28px; }
+      .bar .lockup span { display: none; } /* no room beside the links; the page itself carries the brand */
       .hero { padding-top: 56px; }
       section { padding-top: 64px; }
       .facts { grid-template-columns: 1fr; }
@@ -189,7 +192,7 @@
 <body>
   <header class="bar">
     <div class="wrap">
-      <a href="/" aria-label="Kronara home"><img src="/assets/images/logo.png" alt="Kronara"></a>
+      <a href="/" class="lockup" aria-label="Kronara home"><img src="/assets/images/logo-mark.png" alt="Kronara"><span>Your business, your operating system</span></a>
       <nav aria-label="Trust pages"><a href="/security">Security</a><a href="/privacy">Privacy</a><a href="/support">Support</a></nav>
     </div>
   </header>
