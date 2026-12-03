@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "docs/data-protection.html"
+        ],
+        "createdAt": "2026-12-03T14:25:37.620Z",
+        "reason": "agent: rendered contrast check (computed fg/bg incl. alpha blending) passes every text node at 1280, 390 and print; static finding has no value to match"
+      }
+    ]
+  }
+}
