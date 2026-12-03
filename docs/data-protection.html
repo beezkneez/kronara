@@ -67,6 +67,7 @@
       .container { padding: 0; max-width: none; }
       h2 { break-before: auto; break-after: avoid; margin-top: 26px; }
       .map, .stats, table, .node, tr, .highlight { break-inside: avoid; }
+      h2.pb { break-before: page; margin-top: 0; }
       .logo { margin-bottom: 18px; }
       .node.core { background: #FBF6EC; }
       .node.standby { background: #F1F8F2; }
@@ -88,7 +89,7 @@
       <div class="stat"><b>Standby in Canada</b><span>A second hosting provider in Toronto, ready if the main host goes down.</span></div>
     </div>
 
-    <h2>The map</h2>
+    <h2 class="pb">The map</h2>
     <p>Every request takes the same path, and every copy of your data has a place. Green marks anything that lives <strong>outside</strong> our main host, so one company&rsquo;s outage can&rsquo;t take every copy with it.</p>
 
     <div class="map" role="img" aria-label="Diagram: members and staff connect through Cloudflare to the Kronara app and database. Payments go to Stripe. The database is backed up every minute, daily, weekly and monthly on the main host, and nightly to a separate provider. A standby site in Toronto can be started from those copies.">
