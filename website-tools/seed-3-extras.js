@@ -42,6 +42,10 @@ const firstList = r => Object.values(r || {}).find(Array.isArray) || [];
     ['Autumn Showcase Night', '2026-10-17', '19:00', 'Downtown Studio', 2500, 'Watch our students and instructors perform. Doors at 6:30.'],
     ['Beginner Pole Workshop', '2026-10-10', '13:00', 'Downtown Studio', 4500, 'A relaxed two-hour intro. No experience needed.'],
     ['Halloween Aerial Jam', '2026-10-30', '18:30', 'Kingsway Studio', 3000, 'Costumes encouraged. Open apparatus and a friendly showcase.'],
+    // December refresh
+    ['Winter Showcase Night', '2026-12-19', '19:00', 'Downtown Studio', 2500, 'Our students and instructors take the stage for the holidays. Doors at 6:30.'],
+    ['Holiday Aerial Jam', '2026-12-13', '18:30', 'Kingsway Studio', 3000, 'Festive outfits encouraged. Open apparatus, music and treats.'],
+    ['New Year Beginner Workshop', '2027-01-09', '13:00', 'Downtown Studio', 4500, 'Start the year with a relaxed two-hour intro. No experience needed.'],
   ]) {
     if (p3.events.includes(title)) continue;
     const r = await api('saveEvent', { data: { title, startDate: date, endDate: date, startTime: time, endTime: '21:00', location: loc, description: desc, active: true, ticketing: { enabled: true, gaPriceCents: price, maxAttendees: 60, audience: 'both' } } });
@@ -75,7 +79,7 @@ const firstList = r => Object.values(r || {}).find(Array.isArray) || [];
       if (r.ok) p3.products[name] = r.id; else fail('product ' + name, r);
     }
     const ids = Object.values(p3.products);
-    while (ids.length && p3.sales < 16) {
+    while (ids.length && p3.sales < Number(process.env.SEED_SALES || 16)) {
       const m = pick(members);
       const cart = [{ productId: pick(ids), qty: 1 + Math.floor(rnd() * 2) }]; if (rnd() < 0.3) cart.push({ productId: pick(ids), qty: 1 });
       const r = await api('counterSale', { method: 'cash', cart, buyerName: m.name, buyerEmail: '', memberId: m.id });
@@ -85,7 +89,14 @@ const firstList = r => Object.values(r || {}).find(Array.isArray) || [];
   console.log('store products:', Object.keys(p3.products).length, '| sales:', p3.sales);
 
   // ── announcements + newsletter subscribers ──
-  for (const body of ['New Beginner 6-Week Series starts Wednesday 7 October. Spots are limited, so book early!', 'Reminder: Downtown Studio closes early on Friday 9 October for the instructor showcase rehearsal.']) {
+  // Banners mention dates, so a refresh switches the old ones off and adds current ones.
+  const BANNERS = process.env.SEED_BANNERS ? JSON.parse(process.env.SEED_BANNERS) : ['New Beginner 6-Week Series starts Wednesday 7 October. Spots are limited, so book early!', 'Reminder: Downtown Studio closes early on Friday 9 October for the instructor showcase rehearsal.'];
+  const annNow = firstList(await api('getStudentAnnouncements'));
+  for (const a of annNow) if (a.active && p3.ann.includes(a.body) && !BANNERS.includes(a.body)) {
+    const r = await api('saveStudentAnnouncement', { data: { id: a.id, body: a.body, audience: a.audience, active: false } });
+    if (r.ok === false) fail('retire banner', r);
+  }
+  for (const body of BANNERS) {
     if (p3.ann.includes(body)) continue;
     const r = await api('saveStudentAnnouncement', { data: { body, audience: 'both', active: true } });
     if (r.ok) p3.ann.push(body); else fail('announcement', r);
@@ -101,8 +112,8 @@ const firstList = r => Object.values(r || {}).find(Array.isArray) || [];
   // ── shift-swap board: instructors post shifts they need covered ──
   const posters = [['sarah.t@demo.kronara.app', 'Pole Foundations'], ['jessica.t@demo.kronara.app', 'Aerial Silks'], ['maya.t@demo.kronara.app', 'Strength & Spin'], ['alex.t@demo.kronara.app', 'Pole Flow']];
   for (const [email, cls] of posters) {
-    if (p3.shifts >= 6) break;
-    for (let k = 0; k < 2 && p3.shifts < 6; k++) {
+    if (p3.shifts >= Number(process.env.SEED_SHIFTS || 6)) break;
+    for (let k = 0; k < 2 && p3.shifts < Number(process.env.SEED_SHIFTS || 6); k++) {
       const d = new Date(); d.setDate(d.getDate() + 3 + p3.shifts * 2);
       const r = await apiAs(email, '1234', 'postShift', { shifts: [{ location: 'Downtown Studio', shift_time: pick(['6:00 PM', '7:15 PM', '9:30 AM', '12:00 PM']), shift_date: ymd(d), class_name: cls, duration: 60, notes: pick(['Away that evening', 'Doctor appointment', 'Covering a workshop', '']), front_desk: false }] });
       if (r.ok !== false) p3.shifts++; else { fail('shift', r); break; }

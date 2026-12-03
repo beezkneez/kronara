@@ -13,7 +13,8 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 const state = JSON.parse(fs.readFileSync(path.join(__dirname, 'shots-out', 'seed-state.json'), 'utf8'));
 const memberEntry = Object.entries(state.members).find(([e, v]) => v.pin && v.idx === 0);
 
-const APP_THEMES = { light: 'luxe-gold-light', dark: 'kronara' };
+// Aradia light and dark (Jud, 2026-12-03): the app's default pair.
+const APP_THEMES = { light: 'light', dark: 'aradia' };
 const MEMBER_THEMES = { light: 'kronara-light', dark: 'kronara-dark' };
 
 // Hide app chrome that would date or clutter a marketing shot (help bubble, install prompt, "payments not enabled" notes).
@@ -23,7 +24,7 @@ const CLEAN = () => {
     let x = e; while (x && x !== document.body && getComputedStyle(x).position !== 'fixed') x = x.parentElement;
     if (x && x !== document.body && (x.textContent || '').length < 300) x.style.display = 'none';
   });
-  hideFixed(/Need help\?/); hideFixed(/Add to your home screen/); hideFixed(/^\s*freeze\s*\d+/i);
+  hideFixed(/Need help\?/); hideFixed(/Profile has moved/); hideFixed(/Add to your home screen/); hideFixed(/^\s*freeze\s*\d+/i);
   // banners that are onboarding nags on a fresh demo account, not product
   const hideBlock = (re, maxLen) => {
     const hits = [...document.querySelectorAll('body *')].filter(e => re.test(e.textContent || '') && !e.querySelector('*') === false || re.test(e.textContent || ''));
@@ -32,8 +33,9 @@ const CLEAN = () => {
     let x = deepest; while (x.parentElement && x.parentElement !== document.body && (x.parentElement.textContent || '').length <= maxLen) x = x.parentElement;
     x.style.display = 'none';
   };
+  hideBlock(/Submission deadline for this period has passed/, 120);
   hideBlock(/Please send in your tax info/, 260); hideBlock(/Get notified when a shift needs cover/, 330);
-  document.querySelectorAll('body *').forEach(e => { if (!e.children.length && /^late$/i.test(e.textContent.trim())) e.style.display = 'none'; });
+  document.querySelectorAll('body *').forEach(e => { if (!e.children.length && /^late(\s*[·•-].*)?$/i.test(e.textContent.trim())) e.style.display = 'none'; });   // "late" / "LATE · PAID 22 NOV": seeded hours are logged after the fact
   document.querySelectorAll('div,p,section').forEach(e => { if (e.children.length < 3 && /Online payment isn.t (enabled|set up) yet/.test(e.textContent || '') && (e.textContent || '').length < 140) e.style.display = 'none'; });
 };
 
@@ -53,7 +55,7 @@ const PREV_PERIOD = page => page.evaluate(() => {
 // name -> { as: 'admin'|'staff', run(page) }
 const DESKTOP = {
   'booking-dashboard': { as: 'admin', run: async p => { await p.evaluate(() => go('booking')); await wait(1200); await p.evaluate(() => switchStudioTab('dashboard')); } },
-  'booking-schedule': { as: 'admin', run: async p => { await p.evaluate(() => go('booking')); await wait(1200); await p.evaluate(() => switchStudioTab('schedule')); await wait(1500); await p.evaluate(() => { const b = [...document.querySelectorAll('button')].find(x => x.offsetParent && x.textContent.trim() === 'Month'); if (b) b.click(); }); await wait(800); await p.evaluate(() => { const n = [...document.querySelectorAll('button')].filter(x => x.offsetParent && x.textContent.trim() === '›'); if (n.length) n[n.length - 1].click(); }); } },
+  'booking-schedule': { as: 'admin', run: async p => { await p.evaluate(() => go('booking')); await wait(1200); await p.evaluate(() => switchStudioTab('schedule')); await wait(1500); await p.evaluate(() => { const b = [...document.querySelectorAll('button')].find(x => x.offsetParent && x.textContent.trim() === 'Month'); if (b) b.click(); }); } },   // stays on the current month: the seeded window always covers it
   'booking-members': { as: 'admin', run: async p => { await p.evaluate(() => go('booking')); await wait(1200); await p.evaluate(() => switchStudioTab('members')); await wait(1800); await p.evaluate(() => { const sel = [...document.querySelectorAll('select')].find(x => x.offsetParent && [...x.options].some(o => o.value === 'attended_desc')); if (sel) { sel.value = 'attended_desc'; sel.dispatchEvent(new Event('change', { bubbles: true })); } }); } },
   'booking-passes': { as: 'admin', run: async p => { await p.evaluate(() => go('booking')); await wait(1200); await p.evaluate(() => switchStudioTab('products')); await wait(1800); await p.evaluate(() => { const h = [...document.querySelectorAll('body *')].find(e => e.offsetParent && !e.children.length && /How memberships and passes work/.test(e.textContent)); if (h) h.click(); }); } },
   'booking-events': { as: 'admin', run: async p => { await p.evaluate(() => go('booking')); await wait(1200); await p.evaluate(() => switchStudioTab('events')); } },

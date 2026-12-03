@@ -38,8 +38,12 @@ const TIMETABLE = [
   [6, '10:00', 'Pole Foundations', D, 'Pole Room', 0], [6, '11:15', 'Aerial Silks', D, 'Aerial Loft', 1], [6, '12:30', 'Lyra Basics', D, 'Aerial Loft', 1], [6, '10:00', 'Strength & Spin', K, 'Flow Room', 4],
   [0, '10:00', 'Flexibility Flow', D, 'Pole Room', 4], [0, '11:00', 'Open Studio', D, 'Aerial Loft', 2],
 ];
-const WEEKS = 6;                       // 2 weeks back + 4 forward
-const START = new Date(2026, 8, 14);   // Monday 2026-09-14
+// The schedule window. Refresh the demo later by passing a new Monday, e.g.
+//   SEED_START=2026-11-16 SEED_WEEKS=8 SEED_SERIES=2026-12-09 node seed-2-people-and-schedule.js
+// (two weeks back and the rest forward, so the dashboard always has today's classes).
+const WEEKS = Number(process.env.SEED_WEEKS || 6);
+const ymdToDate = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const START = process.env.SEED_START ? ymdToDate(process.env.SEED_START) : new Date(2026, 8, 14);   // a Monday
 const firstOnOrAfter = wd => { const d = new Date(START); while (d.getDay() !== wd) d.setDate(d.getDate() + 1); return d; };
 
 (async () => {
@@ -86,9 +90,11 @@ const firstOnOrAfter = wd => { const d = new Date(START); while (d.getDay() !== 
   st.granted = st.granted || {};
   let grants = 0;
   for (const m of byIdx) {
-    const pn = passFor(m.idx); if (!pn || st.granted[m.id]) continue;
+    // On a refresh (SEED_START), passes are renewed once per month so members can book this month's classes.
+    const gKey = process.env.SEED_START ? m.id + '@' + ymd(new Date()).slice(0, 7) : m.id;
+    const pn = passFor(m.idx); if (!pn || st.granted[gKey]) continue;
     const r = await api('adminGrantPass', { memberId: m.id, productId: st.passes[pn], reason: 'Demo data' });
-    if (r.ok) { st.granted[m.id] = pn; grants++; } else fail('grant ' + m.idx, r);
+    if (r.ok) { st.granted[gKey] = pn; grants++; } else fail('grant ' + m.idx, r);
   }
   console.log('passes granted:', grants);
   saveState(st);
@@ -107,7 +113,7 @@ const firstOnOrAfter = wd => { const d = new Date(START); while (d.getDay() !== 
     if (r.ok) { made++; if (!st.samples.schedule) st.samples.schedule = r; } else fail(`schedule ${cls} ${time}`, r);
   }
   // beginner 6-week series, next Wednesday
-  const seriesStart = new Date(2026, 9, 7);
+  const seriesStart = process.env.SEED_SERIES ? ymdToDate(process.env.SEED_SERIES) : new Date(2026, 9, 7);   // a Wednesday
   if (!have.has(`${ymd(seriesStart)}|20:30|${D}|${st.classTypes['Beginner 6-Week Series']}`)) {
     const r = await api('scheduleClass', { data: { classTypeId: st.classTypes['Beginner 6-Week Series'], startDate: ymd(seriesStart), startTime: '20:30', location: D, room: 'Pole Room', instructorEmail: STAFF[0].email, count: 6, force: true } });
     if (r.ok) made++; else fail('series', r);
@@ -120,14 +126,16 @@ const firstOnOrAfter = wd => { const d = new Date(START); while (d.getDay() !== 
   const pool = byIdx.map(m => m.id); let booked = 0, waitl = 0, skipped = 0, sessDone = 0;
   const todayStr = ymd(new Date());
   for (const s of sessions) {
-    if (st.bookedSessions[s.id]) continue;
+    if (st.bookedSessions[s.id] && !process.env.SEED_REBOOK) continue;
     const cap = s.capacity || 10; const date = s.sessionDate || s.session_date;
     const past = String(date).slice(0, 10) < todayStr;
     const fill = past ? 0.45 + rnd() * 0.5 : 0.25 + rnd() * 0.65;
     let n = Math.max(2, Math.round(cap * fill)); if (rnd() < 0.08) n = cap + 2;   // a few full classes with a waitlist
     const shuffled = [...pool].sort(() => rnd() - 0.5).slice(0, Math.min(n, pool.length));
     for (const mid of shuffled) {
-      const r = await api('adminAddToClass', { sessionId: s.id, memberId: mid, scope: 'single' });
+      let r = await api('adminAddToClass', { sessionId: s.id, memberId: mid, scope: 'single' });
+      // A class their pass doesn't cover (e.g. before this month's renewal): let them in, recorded as demo data.
+      if (r && r.needsPayment) r = await api('adminAddToClass', { sessionId: s.id, memberId: mid, scope: 'single', payment: { method: 'nopay', reason: 'Demo data' } });
       if (!r.ok) { fail('book', r); continue; }
       if (!st.samples.book) st.samples.book = r;
       if (r.status === 'waitlisted' || r.waitlisted) waitl++; else if (r.skipped) skipped++; else booked++;
@@ -141,7 +149,8 @@ const firstOnOrAfter = wd => { const d = new Date(START); while (d.getDay() !== 
   // ── 5. staff hours (each instructor logs their own; one login attempt each, skipped if PIN unknown) ──
   st.hoursDone = st.hoursDone || {};
   for (const s of STAFF) {
-    if (st.hoursDone[s.email]) continue;
+    const hoursKey = s.email + '@' + ymd(new Date()).slice(0, 7);
+    if (st.hoursDone[hoursKey] || (!process.env.SEED_START && st.hoursDone[s.email])) continue;
     const pin = st.staffPins[s.email] || '1234';
     let ok = 0, bad = null;
     for (let back = 1; back <= 42; back++) {
@@ -154,7 +163,7 @@ const firstOnOrAfter = wd => { const d = new Date(START); while (d.getDay() !== 
       if (r.ok !== false) ok++;
       else { bad = r.reason; if (/credential|invalid/i.test(String(bad))) break; }
     }
-    if (ok) st.hoursDone[s.email] = ok; else fail('hours ' + s.name, { reason: bad });
+    if (ok) st.hoursDone[hoursKey] = ok; else fail('hours ' + s.name, { reason: bad });
     console.log('hours', s.name, '->', ok, 'days logged');
     await wait(200);
   }
