@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a free video call - Kronara</title>
+  <meta name="description" content="Book a free 30-minute video call to see if Kronara fits your business: booking, billing, staff and the student app, pricing, and how switching works.">
+  <link rel="canonical" href="https://kronara.app/book">
+  <meta property="og:title" content="Book a free video call with Kronara">
+  <meta property="og:description" content="A free 30-minute walkthrough. Pick a time that suits you.">
+  <meta property="og:url" content="https://kronara.app/book">
+  <meta property="og:image" content="https://kronara.app/icon-192.png">
+  <meta name="theme-color" content="#070A0F">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/brand.css">
+  <!-- Shareable booking page (Jud, 2026-12-05): the same Google Calendar
+       appointment schedule as the pop-up on the home page, embedded, so emails
+       can link kronara.app/book instead of calendar.app.google. -->
+  <style>
+    html, body { margin: 0; background: var(--bg); color: var(--text); }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
+    .bk-head { max-width: 1040px; width: 100%; margin: 0 auto; padding: 22px 20px 8px; box-sizing: border-box; }
+    .bk-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+    .bk-top img { height: 38px; width: auto; display: block; }
+    .bk-top a.bk-site { color: var(--accent); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .bk-top a.bk-site:hover { text-decoration: underline; }
+    h1 { color: var(--text-strong); font-size: clamp(24px, 4vw, 34px); margin: 0 0 8px; line-height: 1.2; }
+    h1 em { color: var(--accent); font-style: normal; }
+    .bk-lead { color: var(--text); font-size: 16px; line-height: 1.55; margin: 0 0 10px; max-width: 760px; }
+    .bk-points { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 12px 0 4px; padding: 0; list-style: none; color: var(--muted); font-size: 14px; }
+    .bk-points li::before { content: "\2713"; color: var(--ok); font-weight: 700; margin-right: 6px; }
+    .bk-cal { flex: 1; max-width: 1040px; width: 100%; margin: 14px auto 0; padding: 0 20px 20px; box-sizing: border-box; display: flex; }
+    .bk-frame { position: relative; flex: 1; min-height: 760px; background: #fff; border: 1px solid var(--accent-line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+    .bk-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .bk-loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #6b7280; font-size: 14px; }
+    .bk-foot { text-align: center; color: var(--muted); font-size: 13px; padding: 0 20px 26px; }
+    .bk-foot a { color: var(--accent); }
+    @media (max-width: 600px) {
+      .bk-head { padding-top: 16px; }
+      .bk-cal { padding: 0 0 16px; }
+      .bk-frame { border-radius: 0; border-left: 0; border-right: 0; min-height: 820px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="bk-head">
+    <div class="bk-top">
+      <a href="/" aria-label="Kronara home"><img src="/assets/images/logo-customos.png" alt="Kronara"></a>
+      <a class="bk-site" href="/">kronara.app &rarr;</a>
+    </div>
+    <h1>Book a <em>free</em> video call</h1>
+    <p class="bk-lead">A 30-minute call to see if Kronara fits your business. We&rsquo;ll look at how you run things today, show you booking, billing, staff and the student app, and go over pricing and how switching works.</p>
+    <ul class="bk-points">
+      <li>Free, no obligation</li>
+      <li>Google Meet link sent by email</li>
+      <li>Bring your current software and roughly how many students and staff you have</li>
+    </ul>
+  </header>
+  <main class="bk-cal">
+    <div class="bk-frame">
+      <div class="bk-loading" id="bkLoading">Loading available times&hellip;</div>
+      <iframe title="Book a Kronara video call" onload="var l=document.getElementById('bkLoading');if(l)l.remove();"
+        src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0AqHczv_K8nZJDMIEcVEOlgw0zCZV5k3DgZW_4pHe5zvr0dEZynKcgxcz8jJvbqbclWD-zrIV5?gv=true"></iframe>
+    </div>
+  </main>
+  <p class="bk-foot">Calendar not loading? <a href="https://calendar.app.google/KrKYcSAaRVDekcx36" rel="noopener">Open it on Google</a> or email <a href="mailto:admin@kronara.app">admin@kronara.app</a>.</p>
+</body>
+</html>
