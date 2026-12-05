@@ -1,0 +1,118 @@
+// kronara.app Worker. Everything is static files from docs/ except
+// POST /api/demo-request, which emails a demo request to the Kronara inbox
+// through Resend (the same provider and sending domain kronara-admin uses).
+//
+// Secrets / vars (set with `npx wrangler secret put RESEND_API_KEY`):
+//   RESEND_API_KEY  required; without it the endpoint answers 503 and the
+//                   page falls back to opening the visitor's email app.
+//   DEMO_INBOX      optional, default admin@kronara.app
+//   DEMO_FROM       optional, default "Kronara Website <noreply@kronara.app>"
+
+const MAX = { name: 120, email: 200, phone: 40, business: 160, size: 40, notes: 3000, short: 120 };
+
+const clip = (v, n) => String(v == null ? "" : v).trim().slice(0, n);
+const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const json = (body, status = 200) =>
+  new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
+
+// Light per-instance throttle: a handful of requests per IP per 10 minutes.
+// Not a hard guarantee (instances don't share it), but it blunts a script
+// hammering the form from one address.
+const hits = new Map();
+function throttled(ip) {
+  const now = Date.now(), win = 10 * 60 * 1000;
+  const list = (hits.get(ip) || []).filter((t) => now - t < win);
+  list.push(now);
+  hits.set(ip, list);
+  if (hits.size > 5000) hits.clear();
+  return list.length > 5;
+}
+
+async function demoRequest(request, env) {
+  if (!env.RESEND_API_KEY) return json({ ok: false, error: "not configured" }, 503);
+
+  // Only accept posts from our own pages.
+  const origin = request.headers.get("Origin") || "";
+  if (origin && !/^https:\/\/(www\.)?kronara\.app$/.test(origin)) return json({ ok: false, error: "bad origin" }, 403);
+
+  let d;
+  try { d = await request.json(); } catch { return json({ ok: false, error: "bad json" }, 400); }
+  if (!d || typeof d !== "object") return json({ ok: false, error: "bad json" }, 400);
+
+  // Honeypot: a hidden field real people never fill. Pretend success.
+  if (clip(d.company_website, 200)) return json({ ok: true });
+
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  if (throttled(ip)) return json({ ok: false, error: "slow down" }, 429);
+
+  const f = {
+    name: clip(d.name, MAX.name),
+    email: clip(d.email, MAX.email),
+    phone: clip(d.phone, MAX.phone),
+    business: clip(d.business, MAX.business),
+    staffSize: clip(d.staffSize, MAX.size),
+    memberSize: clip(d.memberSize, MAX.size),
+    whichDemo: clip(d.whichDemo, MAX.short) || "Both",
+    interests: Array.isArray(d.interests) ? d.interests.slice(0, 10).map((x) => clip(x, MAX.short)).filter(Boolean) : [],
+    notes: clip(d.notes, MAX.notes),
+    heard: clip(d.heard, MAX.short),
+    link: clip(d.link, MAX.short),
+  };
+  if (!f.name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email)) return json({ ok: false, error: "name and email required" }, 400);
+
+  const rows = [
+    ["Name", f.name],
+    ["Email", f.email],
+    ["Phone", f.phone],
+    ["Business", f.business],
+    ["Staff size", f.staffSize],
+    ["Member size", f.memberSize],
+    ["Demo requested", f.whichDemo],
+    ["Interested in", f.interests.join(", ")],
+    ["Notes", f.notes],
+    ["Heard about us", f.heard],
+    ["Came from link", f.link],
+  ];
+  const country = request.headers.get("CF-IPCountry") || "";
+  const city = (request.cf && request.cf.city) || "";
+  const where = [city, country].filter(Boolean).join(", ");
+  if (where) rows.push(["Sent from", where]);
+
+  const text = rows.map(([k, v]) => `${k}: ${v || "-"}`).join("\n") + "\n\nReply to this email to answer them directly.";
+  const html =
+    `<table style="font:14px/1.5 -apple-system,Segoe UI,Arial,sans-serif;border-collapse:collapse">` +
+    rows.map(([k, v]) =>
+      `<tr><td style="padding:4px 14px 4px 0;color:#666;vertical-align:top;white-space:nowrap">${esc(k)}</td>` +
+      `<td style="padding:4px 0;white-space:pre-wrap">${v ? esc(v) : "&ndash;"}</td></tr>`).join("") +
+    `</table><p style="font:13px -apple-system,Segoe UI,Arial,sans-serif;color:#666">Reply to this email to answer them directly.</p>`;
+
+  const res = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      from: env.DEMO_FROM || "Kronara Website <noreply@kronara.app>",
+      to: [env.DEMO_INBOX || "admin@kronara.app"],
+      reply_to: f.email,
+      subject: `Demo Access Request: ${f.whichDemo} — ${f.name}${f.business ? " (" + f.business + ")" : ""}`.replace(/\s+/g, " "),
+      text,
+      html,
+    }),
+  });
+  if (!res.ok) {
+    console.error("Resend", res.status, (await res.text().catch(() => "")).slice(0, 300));
+    return json({ ok: false, error: "send failed" }, 502);
+  }
+  return json({ ok: true });
+}
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.pathname === "/api/demo-request") {
+      if (request.method !== "POST") return json({ ok: false, error: "POST only" }, 405);
+      try { return await demoRequest(request, env); }
+      catch (e) { console.error("demo-request", e && e.stack || e); return json({ ok: false, error: "server error" }, 500); }
+    }
+    return env.ASSETS.fetch(request);
+  },
+};

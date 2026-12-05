@@ -2390,10 +2390,10 @@
     })();
 
     // ── Demo access request ───────────────────────────────────────────
-    // Set FORM_ENDPOINT to a form backend (Formspree, Basin, or your own
-    // Railway route) and submissions POST as JSON. Left empty, the form
-    // falls back to a prefilled email so it still works on static hosting.
-    const FORM_ENDPOINT = "";
+    // Submissions POST as JSON to the site's own Worker (src/worker.js), which
+    // emails them to DEMO_INBOX. If that fails (or FORM_ENDPOINT is emptied),
+    // the form falls back to a prefilled email in the visitor's mail app.
+    const FORM_ENDPOINT = "/api/demo-request";
     const DEMO_INBOX = "admin@kronara.app";
 
     (function () {
@@ -2447,16 +2447,16 @@
             });
             if (!r.ok) throw new Error('HTTP ' + r.status);
             form.reset();
-            setMsg('Thanks! We have your details and will be in touch soon.', true);
-          } catch (err) {
-            setMsg('Something went wrong sending that. Please email ' + DEMO_INBOX + ' and we will sort it out.', false);
-          } finally {
+            setMsg('Thanks! We have your request and will be in touch soon.', true);
             btn.disabled = false;
+            return;
+          } catch (err) {
+            btn.disabled = false;
+            // Fall through to the email app so the request is never lost.
           }
-          return;
         }
 
-        // No endpoint configured: hand it to the visitor's mail client.
+        // No endpoint, or it failed: hand it to the visitor's mail client.
         const lines = [
           'Name: ' + data.name,
           'Email: ' + data.email,

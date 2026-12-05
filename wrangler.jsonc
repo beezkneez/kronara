@@ -1,6 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "kronara-website",
+  "main": "src/worker.js",
   "compatibility_date": "2026-09-26",
   "routes": [
     { "pattern": "kronara.app", "custom_domain": true },
@@ -10,6 +11,8 @@
     "enabled": true
   },
   "assets": {
-    "directory": "docs"
+    "directory": "docs",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
   }
 }
