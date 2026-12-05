@@ -1593,6 +1593,21 @@
           </div>
 
           <div class="sm:col-span-2">
+            <label class="f-lb" for="dfHeard">How did you hear about us? <span class="text-kronara-muted font-normal">(optional)</span></label>
+            <select class="f-in" id="dfHeard" name="dfHeard">
+              <option value="">Choose one&hellip;</option>
+              <option>Google search</option>
+              <option>Instagram</option>
+              <option>Facebook</option>
+              <option>TikTok</option>
+              <option>A friend or another studio owner</option>
+              <option>Saw it at a business that uses Kronara</option>
+              <option>Email from Kronara</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="sm:col-span-2">
             <label class="f-lb" for="whichDemo">Which demo would you like?</label>
             <select class="f-in" id="whichDemo" name="whichDemo">
               <option value="Both">Both &mdash; staff and admin</option>
@@ -2416,6 +2431,9 @@
           interests: [...form.querySelectorAll('input[name=interest]:checked')].map(c => c.value),
           company_website: val('company_website'),   // honeypot: real people leave this empty
           notes: val('dfNotes'),
+          heard: val('dfHeard'),
+          // A tagged link (kronara.app/?utm_source=instagram) says where the visit came from.
+          link: (function () { try { const q = new URLSearchParams(location.search); return [q.get('utm_source'), q.get('utm_campaign')].filter(Boolean).join(' / '); } catch (e) { return ''; } })(),
           source: 'kronara.app demo request'
         };
 
@@ -2449,6 +2467,8 @@
           'Demo requested: ' + data.whichDemo,
           'Interested in: ' + (data.interests.length ? data.interests.join(', ') : '-'),
           'Notes: ' + (data.notes || '-'),
+          'Heard about us: ' + (data.heard || '-'),
+          ...(data.link ? ['Came from link: ' + data.link] : []),
           '',
           'Please send me demo access. Thanks!'
         ].join('\n');
