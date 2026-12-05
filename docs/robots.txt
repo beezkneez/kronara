@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /onboarding
+
+Sitemap: https://kronara.app/sitemap.xml

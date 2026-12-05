@@ -108,6 +108,11 @@ async function demoRequest(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // One address for search engines: www.kronara.app -> kronara.app.
+    if (url.hostname === "www.kronara.app") {
+      url.hostname = "kronara.app";
+      return Response.redirect(url.toString(), 301);
+    }
     if (url.pathname === "/api/demo-request") {
       if (request.method !== "POST") return json({ ok: false, error: "POST only" }, 405);
       try { return await demoRequest(request, env); }
