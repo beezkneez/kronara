@@ -278,7 +278,7 @@
           <a href="#demo-request" class="text-sm px-4 py-2.5 rounded-lg border border-kronara-gold text-kronara-gold hover:bg-kronara-gold hover:text-kronara-ink transition-all">
             Request Demo
           </a>
-          <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0ABusiness%20name%3A%20%0AType%20of%20business%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="text-sm px-4 py-2.5 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink font-semibold hover:opacity-90 transition-opacity">
+          <a data-waitlist href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0ABusiness%20name%3A%20%0AType%20of%20business%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="text-sm px-4 py-2.5 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink font-semibold hover:opacity-90 transition-opacity">
             Join Waitlist
           </a>
         </div>
@@ -317,7 +317,7 @@
         <a href="#demo-request" class="text-center px-5 py-3 rounded-lg border border-kronara-gold text-kronara-gold hover:bg-kronara-gold hover:text-kronara-ink transition-all mobile-link">
           Request Demo
         </a>
-        <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0ABusiness%20name%3A%20%0AType%20of%20business%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="text-center px-5 py-3 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink font-semibold mobile-link">
+        <a data-waitlist href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0ABusiness%20name%3A%20%0AType%20of%20business%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="text-center px-5 py-3 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink font-semibold mobile-link">
           Join Waitlist
         </a>
       </div>
@@ -385,7 +385,7 @@
           </p>
 
           <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-6">
-            <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0ABusiness%20name%3A%20%0AType%20of%20business%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="group px-8 py-4 rounded-xl bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink font-semibold text-lg pulse-glow hover:scale-105 transition-transform inline-flex items-center justify-center gap-2">
+            <a data-waitlist href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0ABusiness%20name%3A%20%0AType%20of%20business%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="group px-8 py-4 rounded-xl bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink font-semibold text-lg pulse-glow hover:scale-105 transition-transform inline-flex items-center justify-center gap-2">
               Join the Waitlist
               <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
@@ -1633,6 +1633,40 @@
     </div>
   </section>
 
+  <!-- Waitlist popup: opened by any [data-waitlist] link; sends through /api/demo-request -->
+  <div id="wlModal" class="fixed inset-0 z-[110] hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="wlTitle">
+    <div class="relative w-full max-w-lg max-h-[92vh] overflow-y-auto bg-kronara-ink-card border border-kronara-ink-border rounded-2xl p-6 md:p-8">
+      <button type="button" id="wlClose" aria-label="Close" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+      <h3 id="wlTitle" class="text-2xl font-bold text-white mb-2 pr-10">Join the waitlist</h3>
+      <p class="text-kronara-text-secondary mb-6 text-sm">Save your spot and the 50% launch discount for the first 10 businesses. We&rsquo;ll be in touch, usually the same day.</p>
+      <form id="wlForm" novalidate class="grid gap-4">
+        <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;">
+          <label for="wl_company_website">Company website</label>
+          <input id="wl_company_website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <div><label class="f-lb" for="wlName">Your name <span class="req">*</span></label>
+          <input class="f-in" id="wlName" type="text" autocomplete="name" placeholder="First and last" required></div>
+        <div><label class="f-lb" for="wlEmail">Email <span class="req">*</span></label>
+          <input class="f-in" id="wlEmail" type="email" autocomplete="email" placeholder="you@yourbusiness.com" required></div>
+        <div><label class="f-lb" for="wlBiz">Business name</label>
+          <input class="f-in" id="wlBiz" type="text" autocomplete="organization" placeholder="Your business"></div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div><label class="f-lb" for="wlType">Type of business</label>
+            <input class="f-in" id="wlType" type="text" placeholder="e.g. pole studio, gym"></div>
+          <div><label class="f-lb" for="wlLocs">Locations</label>
+            <input class="f-in" id="wlLocs" type="text" inputmode="numeric" placeholder="e.g. 2"></div>
+        </div>
+        <label class="flex items-center gap-3 text-sm text-kronara-text-secondary"><input id="wlEdu" type="checkbox" class="w-4 h-4"> I&rsquo;m interested in the education portal</label>
+        <div><label class="f-lb" for="wlNotes">Anything else? <span class="text-kronara-muted font-normal">(optional)</span></label>
+          <textarea class="f-in" id="wlNotes" rows="2"></textarea></div>
+        <button type="submit" id="wlSubmit" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink font-bold text-lg hover:opacity-90 transition-opacity">Join the Waitlist</button>
+        <p id="wlMsg" class="text-sm" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
   <!-- Lightbox Modal -->
   <div id="lightbox" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 backdrop-blur-sm" onclick="closeLightbox(event)">
     <button onclick="closeLightbox(event, true)" class="absolute top-6 right-6 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors z-10">
@@ -2036,7 +2070,7 @@
         </p>
 
         <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-          <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0ABusiness%20name%3A%20%0AType%20of%20business%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="px-8 py-4 rounded-xl bg-gradient-to-r from-kronara-gold-light to-kronara-gold text-kronara-ink font-bold text-lg hover:opacity-90 transition-opacity inline-flex items-center justify-center gap-2">
+          <a data-waitlist href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0ABusiness%20name%3A%20%0AType%20of%20business%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="px-8 py-4 rounded-xl bg-gradient-to-r from-kronara-gold-light to-kronara-gold text-kronara-ink font-bold text-lg hover:opacity-90 transition-opacity inline-flex items-center justify-center gap-2">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
             </svg>
@@ -2134,7 +2168,7 @@
         <strong class="text-white font-semibold">Version 2 is live.</strong>
         The first 10 businesses lock in 50% off with code <span class="font-mono font-bold text-kronara-gold">LAUNCH10</span>.
       </p>
-      <a href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0ABusiness%20name%3A%20%0AType%20of%20business%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="shrink-0 px-4 py-2.5 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink text-sm font-semibold hover:opacity-90 transition-opacity">Join the waitlist</a>
+      <a data-waitlist href="mailto:admin@kronara.app?subject=Join%20the%20Kronara%20Waitlist&body=Hi%20Kronara%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20waitlist%20to%20secure%20my%20spot%20and%20the%2050%25%20launch%20discount%20(code%3A%20LAUNCH10).%0A%0ABusiness%20name%3A%20%0AType%20of%20business%3A%20%0ANumber%20of%20locations%3A%20%0AInterested%20in%20the%20education%20portal%3F%20%0A%0AThanks%21" class="shrink-0 px-4 py-2.5 rounded-lg bg-gradient-to-r from-kronara-gold to-kronara-copper text-kronara-ink text-sm font-semibold hover:opacity-90 transition-opacity">Join the waitlist</a>
       <button id="promo-close" type="button" aria-label="Dismiss announcement" class="shrink-0 -mr-2 p-3 text-kronara-text-secondary hover:text-white transition-colors">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
       </button>
@@ -2476,6 +2510,64 @@
           + '?subject=' + encodeURIComponent('Demo Access Request: ' + data.whichDemo)
           + '&body=' + encodeURIComponent(lines);
         setMsg('Opening your email app — just hit send and we will take it from there.', true);
+      });
+    })();
+
+    // ── Waitlist popup ────────────────────────────────────────────────
+    // Every "Join the Waitlist" link carries data-waitlist; its mailto href is
+    // only the no-JavaScript fallback. The popup sends through the Worker and
+    // falls back to that mailto if the send fails.
+    (function () {
+      const modal = document.getElementById('wlModal'), form = document.getElementById('wlForm');
+      if (!modal || !form) return;
+      const get = id => document.getElementById(id), val = id => (get(id).value || '').trim();
+      const msg = get('wlMsg'), btn = get('wlSubmit');
+      let fallback = 'mailto:' + DEMO_INBOX, lastFocus = null;
+      function setMsg(t, ok) { msg.textContent = t; msg.className = 'text-sm ' + (ok ? 'text-kronara-success' : 'text-[#E0736F]'); }
+      function open(href) {
+        fallback = href || fallback; lastFocus = document.activeElement;
+        modal.classList.remove('hidden'); modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+        setTimeout(() => get('wlName').focus(), 30);
+      }
+      function close() {
+        modal.classList.add('hidden'); modal.classList.remove('flex');
+        document.body.style.overflow = '';
+        if (lastFocus && lastFocus.focus) lastFocus.focus();
+      }
+      document.addEventListener('click', function (e) {
+        const a = e.target.closest && e.target.closest('[data-waitlist]');
+        if (!a) return;
+        e.preventDefault();
+        open(a.getAttribute('href'));
+      });
+      get('wlClose').addEventListener('click', close);
+      modal.addEventListener('click', e => { if (e.target === modal) close(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.classList.contains('hidden')) close(); });
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const name = val('wlName'), email = val('wlEmail');
+        const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        get('wlName').classList.toggle('err', !name); get('wlEmail').classList.toggle('err', !emailOk);
+        if (!name || !emailOk) { setMsg(!name ? 'Please add your name.' : 'That email address does not look right.', false); (!name ? get('wlName') : get('wlEmail')).focus(); return; }
+        const data = {
+          kind: 'waitlist', name: name, email: email,
+          business: val('wlBiz'), businessType: val('wlType'), locations: val('wlLocs'),
+          education: get('wlEdu').checked ? 'Yes' : 'No',
+          notes: val('wlNotes'), company_website: val('wl_company_website'),
+          link: (function () { try { const q = new URLSearchParams(location.search); return [q.get('utm_source'), q.get('utm_campaign')].filter(Boolean).join(' / '); } catch (x) { return ''; } })()
+        };
+        btn.disabled = true; setMsg('Sending…', true);
+        try {
+          const r = await fetch(FORM_ENDPOINT || '/api/demo-request', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) });
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          form.reset(); btn.disabled = false;
+          setMsg('You\'re on the list! We\'ll be in touch soon.', true);
+          return;
+        } catch (err) { btn.disabled = false; }
+        window.location.href = fallback;
+        setMsg('Opening your email app — just hit send and you\'re on the list.', true);
       });
     })();
 

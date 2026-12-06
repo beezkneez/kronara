@@ -1,5 +1,6 @@
 // kronara.app Worker. Everything is static files from docs/ except
-// POST /api/demo-request, which emails a demo request to the Kronara inbox
+// POST /api/demo-request, which emails a demo request (or, with kind:"waitlist",
+// a waitlist sign-up) to the Kronara inbox
 // through Resend (the same provider and sending domain kronara-admin uses).
 //
 // Secrets / vars (set with `npx wrangler secret put RESEND_API_KEY`):
@@ -57,10 +58,23 @@ async function demoRequest(request, env) {
     notes: clip(d.notes, MAX.notes),
     heard: clip(d.heard, MAX.short),
     link: clip(d.link, MAX.short),
+    waitlist: d.kind === "waitlist",
+    businessType: clip(d.businessType, MAX.short),
+    locations: clip(d.locations, MAX.size),
+    education: clip(d.education, MAX.size),
   };
   if (!f.name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email)) return json({ ok: false, error: "name and email required" }, 400);
 
-  const rows = [
+  const rows = f.waitlist ? [
+    ["Name", f.name],
+    ["Email", f.email],
+    ["Business", f.business],
+    ["Type of business", f.businessType],
+    ["Locations", f.locations],
+    ["Education portal", f.education],
+    ["Notes", f.notes],
+    ["Came from link", f.link],
+  ] : [
     ["Name", f.name],
     ["Email", f.email],
     ["Phone", f.phone],
@@ -93,7 +107,9 @@ async function demoRequest(request, env) {
       from: env.DEMO_FROM || "Kronara Website <noreply@kronara.app>",
       to: [env.DEMO_INBOX || "admin@kronara.app"],
       reply_to: f.email,
-      subject: `Demo Access Request: ${f.whichDemo} — ${f.name}${f.business ? " (" + f.business + ")" : ""}`.replace(/\s+/g, " "),
+      subject: (f.waitlist
+        ? `Waitlist: ${f.name}${f.business ? " (" + f.business + ")" : ""}`
+        : `Demo Access Request: ${f.whichDemo} — ${f.name}${f.business ? " (" + f.business + ")" : ""}`).replace(/\s+/g, " "),
       text,
       html,
     }),
