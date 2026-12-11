@@ -136,6 +136,10 @@ export default {
       url.hostname = "kronara.app";
       return Response.redirect(url.toString(), 301);
     }
+    // The workers.dev address is only for the dashboard's /api/sources call.
+    if (url.hostname.endsWith(".workers.dev") && url.pathname !== "/api/sources") {
+      return Response.redirect("https://kronara.app" + url.pathname + url.search, 301);
+    }
     if (url.pathname === "/api/demo-request") {
       if (request.method !== "POST") return json({ ok: false, error: "POST only" }, 405);
       try { return await demoRequest(request, env, ctx); }

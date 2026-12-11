@@ -3,6 +3,9 @@
   "name": "kronara-website",
   "main": "src/worker.js",
   "compatibility_date": "2026-09-26",
+  // workers.dev answers only /api/sources (the dashboard calls it there: Bot Fight
+  // Mode on kronara.app challenges server calls); every other page redirects to kronara.app.
+  "workers_dev": true,
   "routes": [
     { "pattern": "kronara.app", "custom_domain": true },
     { "pattern": "www.kronara.app", "custom_domain": true }
