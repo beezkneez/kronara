@@ -2566,7 +2566,23 @@
           setMsg('You\'re on the list! We\'ll be in touch soon.', true);
           return;
         } catch (err) { btn.disabled = false; }
-        window.location.href = fallback;
+        // Send failed: open the email app with what they typed, not the blank template.
+        const lines = [
+          'Hi Kronara team,', '',
+          "I'd like to join the waitlist.", '',
+          'Name: ' + data.name,
+          'Email: ' + data.email,
+          'Business name: ' + (data.business || '-'),
+          'Type of business: ' + (data.businessType || '-'),
+          'Number of locations: ' + (data.locations || '-'),
+          'Interested in the education portal? ' + data.education,
+          'Notes: ' + (data.notes || '-'),
+          ...(data.link ? ['Came from link: ' + data.link] : []),
+          '', 'Thanks!'
+        ].join('\n');
+        window.location.href = fallback.split('?')[0]
+          + '?subject=' + encodeURIComponent('Join the Kronara Waitlist')
+          + '&body=' + encodeURIComponent(lines);
         setMsg('Opening your email app — just hit send and you\'re on the list.', true);
       });
     })();
