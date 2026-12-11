@@ -7,6 +7,10 @@
     { "pattern": "kronara.app", "custom_domain": true },
     { "pattern": "www.kronara.app", "custom_domain": true }
   ],
+  // Where visitors come from (src/sources.js). Schema: migrations/.
+  "d1_databases": [
+    { "binding": "SOURCES", "database_name": "kronara-sources", "database_id": "afe375a2-1e97-46dc-91ca-d4d8f937dcfc", "migrations_dir": "migrations" }
+  ],
   "observability": {
     "enabled": true
   },

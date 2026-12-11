@@ -8,6 +8,10 @@
 //                   page falls back to opening the visitor's email app.
 //   DEMO_INBOX      optional, default admin@kronara.app
 //   DEMO_FROM       optional, default "Kronara Website <noreply@kronara.app>"
+//   SOURCES_KEY     secret the dashboard sends to read GET /api/sources (32+ chars)
+// D1 binding SOURCES: visit and lead counts by source (src/sources.js, migrations/).
+
+import { trackPage, leadSources, recordLead, sourcesReport } from "./sources.js";
 
 const MAX = { name: 120, email: 200, phone: 40, business: 160, size: 40, notes: 3000, short: 120 };
 
@@ -29,7 +33,7 @@ function throttled(ip) {
   return list.length > 5;
 }
 
-async function demoRequest(request, env) {
+async function demoRequest(request, env, ctx) {
   if (!env.RESEND_API_KEY) return json({ ok: false, error: "not configured" }, 503);
 
   // Only accept posts from our own pages.
@@ -73,7 +77,6 @@ async function demoRequest(request, env) {
     ["Locations", f.locations],
     ["Education portal", f.education],
     ["Notes", f.notes],
-    ["Came from link", f.link],
   ] : [
     ["Name", f.name],
     ["Email", f.email],
@@ -85,8 +88,11 @@ async function demoRequest(request, env) {
     ["Interested in", f.interests.join(", ")],
     ["Notes", f.notes],
     ["Heard about us", f.heard],
-    ["Came from link", f.link],
   ];
+  // Where they first came from (and most recently, if different): src/sources.js.
+  const src = leadSources(request);
+  rows.push(["Came from", src.first]);
+  if (src.last) rows.push(["Latest visit from", src.last]);
   const country = request.headers.get("CF-IPCountry") || "";
   const city = (request.cf && request.cf.city) || "";
   const where = [city, country].filter(Boolean).join(", ");
@@ -118,11 +124,12 @@ async function demoRequest(request, env) {
     console.error("Resend", res.status, (await res.text().catch(() => "")).slice(0, 300));
     return json({ ok: false, error: "send failed" }, 502);
   }
+  recordLead(env, ctx, f.waitlist ? "waitlist" : "demo", src, f.business);
   return json({ ok: true });
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     // One address for search engines: www.kronara.app -> kronara.app.
     if (url.hostname === "www.kronara.app") {
@@ -131,9 +138,16 @@ export default {
     }
     if (url.pathname === "/api/demo-request") {
       if (request.method !== "POST") return json({ ok: false, error: "POST only" }, 405);
-      try { return await demoRequest(request, env); }
+      try { return await demoRequest(request, env, ctx); }
       catch (e) { console.error("demo-request", e && e.stack || e); return json({ ok: false, error: "server error" }, 500); }
     }
-    return env.ASSETS.fetch(request);
+    if (url.pathname === "/api/sources") {
+      if (request.method !== "GET") return json({ ok: false, error: "GET only" }, 405);
+      try { return await sourcesReport(request, env, url); }
+      catch (e) { console.error("sources", e && e.stack || e); return json({ ok: false, error: "server error" }, 500); }
+    }
+    const res = await env.ASSETS.fetch(request);
+    try { return await trackPage(request, url, env, ctx, res); }
+    catch (e) { console.error("track", e && e.stack || e); return res; }
   },
 };
