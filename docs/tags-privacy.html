@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kronara Tags Privacy Policy</title>
+  <meta name="description" content="What the Kronara Tags Android app sends, what it keeps and what it never collects.">
+  <link rel="canonical" href="https://kronara.app/tags-privacy">
+  <meta name="theme-color" content="#070A0F">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script>
+    // Follow the app's theme choice (same localStorage keys). Anything that
+    // isn't the light theme gets the Kronara charcoal-and-gold treatment.
+    (function () {
+      try {
+        var t = localStorage.getItem('app_theme') || localStorage.getItem('aradia_theme') || 'kronara';
+        document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'kronara');
+      } catch (e) { document.documentElement.setAttribute('data-theme', 'kronara'); }
+    })();
+  </script>
+  <link rel="stylesheet" href="/brand.css">
+</head>
+<body>
+  <div class="container">
+    <div class="logo"><a class="lockup" href="/" aria-label="Kronara home"><img src="/assets/images/logo-customos.png" alt="Kronara — Custom OS"></a></div>
+    <h1>Kronara Tags Privacy Policy</h1>
+    <p class="updated">Last updated: December 14, 2026</p>
+
+    <p>Kronara Tags is an Android app operated by 1569534 Alberta Ltd., a company incorporated in Alberta, Canada ("we", "us", or "our"). Staff at studios that use Kronara use it to write the tags students tap to check in. This policy covers the app only. The <a href="/privacy">Kronara Privacy Policy</a> covers the rest of Kronara.</p>
+
+    <h2>1. What the App Doesn't Collect</h2>
+    <p>The app has no accounts, no ads and no tracking. It doesn't ask for or collect your name, email, location, contacts, photos or advertising ID.</p>
+
+    <h2>2. What the App Sends</h2>
+    <p>While you write a tag, the app talks to your own studio's Kronara server over an encrypted connection (HTTPS). It sends:</p>
+    <ul>
+      <li>a temporary code that shows you started from your studio's staff app;</li>
+      <li>the tag's serial number; and</li>
+      <li>a test reading of the finished tag, to check that it works.</li>
+    </ul>
+    <p>If you choose to turn on tags only for a location, the app sends that request too. The demo in the app sends nothing.</p>
+
+    <h2>3. What Your Studio's Server Keeps</h2>
+    <p>For each tag, your studio's server keeps the serial number, the location and room, the tag's security keys, when it was written, its tap count and last tap time, and the email of the staff account that pressed Write tag. That email comes from the staff app you were already signed in to, not from Kronara Tags. Your studio uses this list to run check-in and to rewrite its tags. We don't sell it or use it for advertising.</p>
+
+    <h2>4. What Stays on Your Phone</h2>
+    <p>The app doesn't save anything on your phone. A tag's keys are in memory only while the app is using them.</p>
+
+    <h2>5. Permissions</h2>
+    <ul>
+      <li><strong>NFC:</strong> to read and write tags.</li>
+      <li><strong>Internet:</strong> to reach your studio's server.</li>
+      <li><strong>Vibration:</strong> to tell you when a tag is done.</li>
+    </ul>
+
+    <h2>6. Keeping and Deleting Data</h2>
+    <p>Temporary codes stop working within 30 minutes. The list of tags is kept while your studio uses Kronara. To ask for tag records to be deleted, email us at the address below.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>Questions? Email <a href="mailto:hello@kronara.app">hello@kronara.app</a>.</p>
+
+    <p class="footnote">Kronara Tags is operated by 1569534 Alberta Ltd., Alberta, Canada.</p>
+
+    <a class="back" href="/">&larr; Back to Kronara</a>
+  </div>
+</body>
+</html>
