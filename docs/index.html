@@ -269,6 +269,7 @@
           <a href="#features" class="text-sm text-kronara-text-secondary hover:text-white transition-colors">Features</a>
           <a href="#screenshots" class="text-sm text-kronara-text-secondary hover:text-white transition-colors">See it</a>
           <a href="#security" class="text-sm text-kronara-text-secondary hover:text-white transition-colors">Security</a>
+          <a href="#about" class="text-sm text-kronara-text-secondary hover:text-white transition-colors">About</a>
           <a href="#pricing" class="text-sm text-kronara-text-secondary hover:text-white transition-colors">Pricing</a>
           <a href="#faq" class="text-sm text-kronara-text-secondary hover:text-white transition-colors">FAQ</a>
         </div>
@@ -308,6 +309,7 @@
         <a href="#features" class="text-lg text-kronara-text-secondary hover:text-white transition-colors mobile-link">Features</a>
         <a href="#screenshots" class="text-lg text-kronara-text-secondary hover:text-white transition-colors mobile-link">See it</a>
         <a href="#security" class="text-lg text-kronara-text-secondary hover:text-white transition-colors mobile-link">Security</a>
+        <a href="#about" class="text-lg text-kronara-text-secondary hover:text-white transition-colors mobile-link">About</a>
         <a href="#pricing" class="text-lg text-kronara-text-secondary hover:text-white transition-colors mobile-link">Pricing</a>
         <a href="#faq" class="text-lg text-kronara-text-secondary hover:text-white transition-colors mobile-link">FAQ</a>
         <hr class="border-kronara-ink-border my-2">
@@ -1779,7 +1781,7 @@
             <svg class="w-6 h-6 text-kronara-success" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"/></svg>
           </div>
           <h3 class="text-xl font-semibold text-white mb-3">Secure account access</h3>
-          <p class="text-kronara-text-secondary leading-relaxed">Accounts are protected by personal PINs, sessions expire automatically, and access to studio data is limited by role.</p>
+          <p class="text-kronara-text-secondary leading-relaxed">Accounts are protected by personal passwords, sessions expire automatically, and access to studio data is limited by role.</p>
         </div>
 
         <div class="feature-card bg-kronara-ink-light border border-kronara-ink-border rounded-2xl p-8 fade-in">
@@ -1794,6 +1796,45 @@
       <p class="text-center text-sm text-kronara-muted mt-12">
         🔒 Encrypted HTTPS everywhere &nbsp;·&nbsp; Protected by Cloudflare &nbsp;·&nbsp; Payments secured by Stripe (PCI-DSS Level 1)
       </p>
+    </div>
+  </section>
+
+  <!-- About / People Section -->
+  <section id="about" class="py-16 md:py-24 bg-kronara-ink-light/30 border-t border-kronara-ink-border relative">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 fade-in">
+        <h2 class="text-3xl md:text-5xl font-bold mb-6">
+          Real people,<br>
+          <span class="gradient-text font-display">running a real studio</span>
+        </h2>
+        <p class="text-kronara-text-secondary text-lg max-w-2xl mx-auto">
+          Kronara isn&rsquo;t a faceless app. It was built to run our own studio, and the people behind it answer for it.
+        </p>
+      </div>
+
+      <div class="grid gap-6">
+        <article class="bg-kronara-ink-card border border-kronara-ink-border rounded-2xl p-8 fade-in flex flex-col md:flex-row gap-6 md:gap-8">
+          <div class="shrink-0 flex md:block justify-center">
+            <div class="w-28 h-28 rounded-full bg-kronara-gold/15 border border-kronara-gold/40 flex items-center justify-center text-3xl font-display text-kronara-gold" aria-hidden="true">JB</div>
+          </div>
+          <div>
+            <h3 class="text-2xl font-semibold text-white">Jud Beasley</h3>
+            <p class="text-kronara-gold text-sm uppercase tracking-widest mb-4">Founder</p>
+            <div class="space-y-4 text-kronara-text-secondary leading-relaxed">
+              <p>Jud has owned and run Aradia for 15 years. He built Kronara to run it, and Aradia runs on Kronara every day, so every feature is used in a real studio before it reaches yours.</p>
+              <p>He holds a Computer Systems Technology diploma in Networking Engineering and Security Analysis from Mohawk College in Hamilton. During school he did a paid co-op at Manulife Financial, analysing and consolidating financial data. He&rsquo;s been building computers since he was 14, and as a teenager he built and ran a social networking site that grew to about 500 members.</p>
+              <p>Jud served with the Princess Patricia&rsquo;s Canadian Light Infantry (PPCLI), including a combat tour in Afghanistan in 2009. He&rsquo;s a licensed electrical journeyman, was a project manager for a commercial electrical contractor, and has served Edmonton as a professional firefighter for 8 years.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-2xl p-8 bg-gradient-to-r from-kronara-gold/15 to-kronara-copper/15 border border-kronara-ink-border fade-in">
+          <h3 class="text-xl font-semibold text-white mb-3">How Kronara is built</h3>
+          <p class="text-kronara-text-secondary leading-relaxed">
+            Like most software teams today, we use AI tools to help write code, which lets a small team build and fix things quickly. The tools don&rsquo;t decide what ships; we do. Every change runs through automated tests, then goes to a separate test copy of the app. It&rsquo;s used in our own studio before any other studio gets it, and we can hold a studio&rsquo;s updates on request. Behind that, the system is checked for security every night, backed up every night (we&rsquo;ve tested restoring those backups), and protected by Cloudflare. Payments go through Stripe, so Kronara never stores your card numbers. And when something does go wrong, you reach a real person.
+          </p>
+        </article>
+      </div>
     </div>
   </section>
 
