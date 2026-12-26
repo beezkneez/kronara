@@ -23,7 +23,7 @@ module.exports = {
         },
       },
       fontFamily: {
-        display: ['Playfair Display', 'serif'],
+        display: ['Montserrat', 'sans-serif'],
         body: ['Montserrat', 'sans-serif'],
       },
     },
