@@ -14,7 +14,7 @@ const flavours = [
     url: 'https://kronara.app/start',
     title: 'Kronara: Studio Software for Fitness & Dance Studios',
     desc: 'Booking, memberships, staff, payroll prep and your website in one calm system. Built by a studio owner to run his own three locations. $150 CAD a month.',
-    h1: 'Run your studio. <span>Not six apps.</span>',
+    h1: 'Teach the class. <span>We&rsquo;ll handle the back office.</span>',
     lede: 'Booking, memberships, your team, pay and your website in one system, built by a studio owner to run his own three locations.',
     heroImg: '/assets/screenshots/mobile-app-dark.webp',
     heroAlt: 'The Kronara member app: home screen, drop-in class list with spots left, and the member community feed',
