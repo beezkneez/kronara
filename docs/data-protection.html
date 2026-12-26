@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>How We Keep Your Data Safe - Kronara</title>
   <meta name="description" content="How Kronara protects business and member data: layered backups, an off-site copy with a separate provider, a standby site in Canada coming in 2027, and what happens if something goes wrong.">
-  <meta name="theme-color" content="#070A0F">
+  <meta name="theme-color" content="#0A0A0A">
   <link rel="canonical" href="https://kronara.app/data-protection">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -16,9 +16,9 @@
   <style>
     /* Kronara marketing palette (docs/index.html tailwind config). */
     :root {
-      --ink: #070A0F; --ink-header: #05070B; --ink-light: #0E141C; --line: #263241; --line-soft: #1A232E;
+      --ink: #0A0A0A; --ink-header: #070707; --ink-light: #131313; --line: #313131; --line-soft: #222222;
       --gold: #D9AE68; --gold-light: #F2E0AE; --green: #6FBF8E;
-      --text: #E9EDF3; --text-2: #AEB8C6; --muted: #8792A2;
+      --text: #EDEDED; --text-2: #B7B7B7; --muted: #919191;
       --serif: 'Montserrat', system-ui, sans-serif; --sans: 'Montserrat', system-ui, sans-serif;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -76,7 +76,7 @@
     .zone > header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--line-soft); }
     .zone > header h3 { font-size: 1.25rem; }
     .zone > header span { font-size: .82rem; color: var(--muted); }
-    .zone.main { background: linear-gradient(180deg, #121A24 0%, #0E141C 100%); border: 1px solid rgba(217,174,104,.35); box-shadow: 0 30px 70px -30px rgba(0,0,0,.8); }
+    .zone.main { background: linear-gradient(180deg, #191919 0%, #131313 100%); border: 1px solid rgba(217,174,104,.35); box-shadow: 0 30px 70px -30px rgba(0,0,0,.8); }
     .zone.out { border: 1px dashed rgba(111,191,142,.45); background: rgba(111,191,142,.03); }
     .zone.out > header span { color: var(--green); }
 
@@ -85,7 +85,7 @@
     .core p, .node p { font-size: .87rem; line-height: 1.55; color: var(--muted); }
     .layers { list-style: none; margin: 16px 0 0 10px; border-left: 1px solid rgba(217,174,104,.5); }
     .layers li { position: relative; padding: 12px 0 12px 22px; }
-    .layers li::before { content: ""; position: absolute; left: -4px; top: 21px; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px #10171F; }
+    .layers li::before { content: ""; position: absolute; left: -4px; top: 21px; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px #161616; }
     .layers b { display: block; font-weight: 600; color: var(--text); font-size: .95rem; }
     .layers span { font-size: .86rem; color: var(--muted); }
     .node { padding: 14px 0; border-top: 1px solid var(--line-soft); }
@@ -152,11 +152,11 @@
     /* print: a clean light document */
     @media print {
       @page { size: Letter; margin: 16mm 15mm; }
-      :root { --ink: #fff; --ink-light: #F7F5F0; --line: #D9D4C9; --line-soft: #E8E4DB; --text: #14171C; --text-2: #2B3038; --muted: #565D68; --gold: #7A5218; --gold-light: #7A5218; --green: #1E6B34; }
+      :root { --ink: #fff; --ink-light: #F7F5F0; --line: #D9D4C9; --line-soft: #E8E4DB; --text: #171717; --text-2: #303030; --muted: #5C5C5C; --gold: #7A5218; --gold-light: #7A5218; --green: #1E6B34; }
       html { color-scheme: light; }
       body { background: #fff; font-size: 10.5pt; }
-      h1, h2, h3, .core h4, .node h4, .layers b, .table td:first-child, .privacy h3 { color: #0B0D11; }
-      .bar { background: #0A0E14; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      h1, h2, h3, .core h4, .node h4, .layers b, .table td:first-child, .privacy h3 { color: #0D0D0D; }
+      .bar { background: #0E0E0E; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       .bar nav, footer { display: none; }
       .wrap { max-width: none; padding: 0; }
       .bar .wrap { padding: 0 18px; height: 64px; }

@@ -15,21 +15,21 @@
   --k-gold-dp:  #8A5F1F;
 
   /* dark (default) surfaces */
-  --bg:          #070A0F;
-  --surface:     #0E141C;
-  --card:        #111823;
-  --line:        #222C39;
-  --text:        #E9EDF3;
+  --bg:          #0A0A0A;
+  --surface:     #131313;
+  --card:        #171717;
+  --line:        #2B2B2B;
+  --text:        #EDEDED;
   --text-strong: #FFFFFF;
-  --muted:       #8792A2;
-  --code-bg:     #161F2B;
+  --muted:       #919191;
+  --code-bg:     #1E1E1E;
 
   --accent:      #D9AE68;
   --accent-soft: rgba(217, 174, 104, .12);
   --accent-line: rgba(217, 174, 104, .32);
 
   --ok:   #6FBF8E;  --ok-bg:   rgba(111, 191, 142, .10);
-  --info: #7FA9E0;  --info-bg: rgba(127, 169, 224, .10);
+  --info: #A4A4A4;  --info-bg: rgba(164, 164, 164, .10);
   --warn: #E0B44E;  --warn-bg: rgba(224, 180, 78, .10);
 
   --shadow: 0 6px 28px rgba(0, 0, 0, .45);
@@ -42,9 +42,9 @@
   --surface:     #FFFFFF;
   --card:        #FFFFFF;
   --line:        #E4E1D8;
-  --text:        #1A1D23;
+  --text:        #1D1D1D;
   --text-strong: #000000;
-  --muted:       #5C6470;
+  --muted:       #636363;
   --code-bg:     #F0EEE8;
 
   --accent:      #7A5218;
@@ -52,7 +52,7 @@
   --accent-line: rgba(122, 82, 24, .22);
 
   --ok:   #2E7D32;  --ok-bg:   rgba(46, 125, 50, .08);
-  --info: #1565C0;  --info-bg: rgba(21, 101, 192, .08);
+  --info: #5B5B5B;  --info-bg: rgba(91, 91, 91, .08);
   --warn: #8A6100;  --warn-bg: rgba(224, 180, 78, .14);
 
   --shadow: 0 4px 18px rgba(20, 18, 12, .10);
@@ -87,7 +87,7 @@ body {
 /* The wordmark is white, so on paper-white the lockup needs a dark plate
    drawn behind it. Dark themes need nothing. */
 [data-theme="light"] .logo .lockup {
-  background: #0A0E14;
+  background: #0E0E0E;
   border-radius: 14px;
   padding: 12px 18px;
   box-shadow: 0 4px 20px rgba(20, 18, 12, .18);

@@ -1,8 +1,8 @@
 /* Kronara blog: same palette and type as the trust pages (data-protection.html). */
 :root {
-  --ink: #070A0F; --ink-header: #05070B; --ink-light: #0E141C; --line: #263241; --line-soft: #1A232E;
+  --ink: #0A0A0A; --ink-header: #070707; --ink-light: #131313; --line: #313131; --line-soft: #222222;
   --gold: #D9AE68; --gold-light: #F2E0AE; --green: #6FBF8E;
-  --text: #E9EDF3; --text-2: #AEB8C6; --muted: #8792A2;
+  --text: #EDEDED; --text-2: #B7B7B7; --muted: #919191;
   --sans: 'Montserrat', system-ui, sans-serif;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }

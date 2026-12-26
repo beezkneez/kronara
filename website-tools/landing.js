@@ -71,7 +71,7 @@ function page(f) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${f.title}</title>
   <meta name="description" content="${f.desc}">
-  <meta name="theme-color" content="#070A0F">
+  <meta name="theme-color" content="#0A0A0A">
   <link rel="canonical" href="${f.url}">
   <meta property="og:type" content="website">
   <meta property="og:title" content="${f.title}">

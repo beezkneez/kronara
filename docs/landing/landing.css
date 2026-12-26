@@ -1,11 +1,11 @@
 /* Kronara landing pages (one per flavour). Calm by design: one idea per screen, one action. */
 :root {
-  --ink: #070A0F;
-  --ink-2: #0C1118;
-  --line: #1C2531;
-  --text: #E9EDF3;
-  --soft: #A9B3C1;
-  --muted: #7F8A9A;
+  --ink: #0A0A0A;
+  --ink-2: #101010;
+  --line: #242424;
+  --text: #EDEDED;
+  --soft: #B2B2B2;
+  --muted: #898989;
   --gold: #D9AE68;
   --gold-hi: #F2E0AE;
   --gold-ink: #140F06;
@@ -31,7 +31,7 @@ img { max-width: 100%; display: block; }
 .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
 
 /* Top bar: logo and the one action */
-.top { position: sticky; top: 0; z-index: 10; background: rgba(7, 10, 15, .86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid transparent; transition: border-color .3s; }
+.top { position: sticky; top: 0; z-index: 10; background: rgba(10, 10, 10, .86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid transparent; transition: border-color .3s; }
 .top.scrolled { border-bottom-color: var(--line); }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
 .top img { height: 40px; width: auto; }

@@ -23,7 +23,7 @@
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta name="theme-color" content="#070A0F">
+  <meta name="theme-color" content="#0A0A0A">
   <link rel="stylesheet" href="assets/tailwind.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -68,8 +68,8 @@
 
     /* Screenshot placeholder */
     .screenshot-placeholder {
-      background: linear-gradient(135deg, #0E141C 0%, #131B24 100%);
-      border: 2px dashed #263241;
+      background: linear-gradient(135deg, #131313 0%, #1A1A1A 100%);
+      border: 2px dashed #313131;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -79,8 +79,8 @@
 
     /* Video placeholder */
     .video-placeholder {
-      background: linear-gradient(135deg, #0E141C 0%, #131B24 100%);
-      border: 2px dashed #263241;
+      background: linear-gradient(135deg, #131313 0%, #1A1A1A 100%);
+      border: 2px dashed #313131;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -138,19 +138,19 @@
     @media (prefers-reduced-motion: reduce) { .ss-slide { transition: none; } }
 
     /* Demo request form */
-    .f-lb { display:block; font-size:.8rem; font-weight:600; color:#AEB8C6; margin-bottom:.35rem; }
+    .f-lb { display:block; font-size:.8rem; font-weight:600; color:#B7B7B7; margin-bottom:.35rem; }
     .f-lb .req { color:#D9AE68; }
     .f-in {
-      width:100%; background:#0E141C; border:1px solid #263241; border-radius:.65rem;
-      padding:.7rem .9rem; color:#E9EDF3; font-size:.95rem; transition:border-color .15s, box-shadow .15s;
+      width:100%; background:#131313; border:1px solid #313131; border-radius:.65rem;
+      padding:.7rem .9rem; color:#EDEDED; font-size:.95rem; transition:border-color .15s, box-shadow .15s;
     }
-    .f-in::placeholder { color:#5d6874; }
+    .f-in::placeholder { color:#676767; }
     .f-in:focus { outline:none; border-color:#D9AE68; box-shadow:0 0 0 3px rgba(217,174,104,.15); }
     .f-in.err { border-color:#E0736F; box-shadow:0 0 0 3px rgba(224,115,111,.15); }
-    select.f-in option { background:#0E141C; color:#E9EDF3; }
+    select.f-in option { background:#131313; color:#EDEDED; }
     .f-cb {
       appearance:none; -webkit-appearance:none; width:1.05rem; height:1.05rem; flex:0 0 auto;
-      border:1.5px solid #2A3644; border-radius:.3rem; background:#0E141C; cursor:pointer;
+      border:1.5px solid #343434; border-radius:.3rem; background:#131313; cursor:pointer;
       transition:background .15s, border-color .15s;
     }
     .f-cb:checked { background:#D9AE68; border-color:#D9AE68; }
@@ -159,7 +159,7 @@
       border:solid #140F06; border-width:0 2px 2px 0; transform:rotate(45deg);
     }
     .f-cb:focus-visible { outline:none; box-shadow:0 0 0 3px rgba(217,174,104,.25); }
-    .f-note { font-size:.78rem; color:#8792A2; margin-top:.35rem; }
+    .f-note { font-size:.78rem; color:#919191; margin-top:.35rem; }
 
     /* Ambient hero: aurora + slow drift + a ring that echoes the K mark */
     .aurora-wash {
@@ -222,14 +222,14 @@
 
     /* Scrollbar styling */
     ::-webkit-scrollbar { width: 8px; }
-    ::-webkit-scrollbar-track { background: #070A0F; }
-    ::-webkit-scrollbar-thumb { background: #263241; border-radius: 4px; }
+    ::-webkit-scrollbar-track { background: #0A0A0A; }
+    ::-webkit-scrollbar-thumb { background: #313131; border-radius: 4px; }
     ::-webkit-scrollbar-thumb:hover { background: #B8914A; }
 
     /* Focus, selection, skip link */
     :focus-visible { outline: 2px solid #D9AE68; outline-offset: 3px; border-radius: 4px; }
     ::selection { background: rgba(217, 174, 104, 0.35); color: #fff; }
-    .skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 100; padding: .75rem 1.25rem; border-radius: .5rem; background: #D9AE68; color: #070A0F; font-weight: 600; transition: top .2s; }
+    .skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 100; padding: .75rem 1.25rem; border-radius: .5rem; background: #D9AE68; color: #0A0A0A; font-weight: 600; transition: top .2s; }
     .skip-link:focus { top: 1rem; }
 
     /* Announcement bar */
@@ -241,7 +241,7 @@
     .mobile-menu {
       transform: translateX(100%);
       transition: transform 0.3s ease;
-      background-color: #0E141C;
+      background-color: #131313;
       box-shadow: -10px 0 40px rgba(0, 0, 0, 0.6);
     }
     .mobile-menu.open {
