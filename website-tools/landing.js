@@ -27,9 +27,9 @@ const flavours = [
         alt: 'The Kronara staff schedule: a month of classes colour-coded by type',
       },
       {
-        h: 'Your team runs on it too',
-        p: 'No more group texts to cover a shift, or adding up hours at the end of the pay period.',
-        li: ['Staff post and swap shifts themselves', 'Hours, class pay and commissions add up as they go', 'Payroll prep ready for you or your accountant'],
+        h: 'Staff schedules that build themselves',
+        p: 'No more chasing everyone&rsquo;s availability in a group chat and piecing next month together by hand. Hours of admin, back.',
+        li: ['Staff keep their availability up to date, from the app or their own calendar', 'A draft schedule from who&rsquo;s free, what they love teaching and the hours they want. You approve it', 'Shift swaps and fair weekend rotations without the texts', 'Hours and class pay add up for payroll as they go'],
         img: '/assets/screenshots/staff-shifts-dark.webp',
         alt: 'The Kronara staff shifts page with open shifts to claim',
       },
