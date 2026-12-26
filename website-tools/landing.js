@@ -1,0 +1,175 @@
+// Builds the calm landing pages, one per flavour, from one template.
+//   node website-tools/landing.js        -> writes docs/start.html (+ any flavours under docs/for/)
+// Each flavour only changes words and screenshots. Only claim what Kronara really does today.
+const fs = require('fs');
+const path = require('path');
+const DOCS = path.join(__dirname, '..', 'docs');
+
+const ICON_VIDEO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 10l4.55-2.28A1 1 0 0 1 21 8.62v6.76a1 1 0 0 1-1.45.9L15 14"/><rect x="3" y="6" width="12" height="12" rx="2"/></svg>';
+const ICON_CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+
+const flavours = [
+  {
+    out: 'start.html',
+    url: 'https://kronara.app/start',
+    title: 'Kronara: Studio Software for Fitness & Dance Studios',
+    desc: 'Booking, memberships, staff, payroll prep and your website in one calm system. Built by a studio owner to run his own three locations. $150 CAD a month.',
+    h1: 'Run your studio. <span>Not six apps.</span>',
+    lede: 'Booking, memberships, your team, pay and your website in one system, built by a studio owner to run his own three locations.',
+    heroImg: '/assets/screenshots/mobile-app-dark.webp',
+    heroAlt: 'The Kronara member app: home screen, drop-in class list with spots left, and the member community feed',
+    rows: [
+      {
+        h: 'Your whole schedule, in one view',
+        p: 'Drop-ins, multi-week courses, privates and workshops live side by side. Change a class and everyone booked hears about it.',
+        li: ['Courses and drop-ins on one calendar', 'Waitlists that fill the spot on their own', 'Memberships and class packs that count themselves'],
+        img: '/assets/screenshots/booking-schedule-dark.webp',
+        alt: 'The Kronara staff schedule: a month of classes colour-coded by type',
+      },
+      {
+        h: 'Your team runs on it too',
+        p: 'No more group texts to cover a shift, or adding up hours at the end of the pay period.',
+        li: ['Staff post and swap shifts themselves', 'Hours, class pay and commissions add up as they go', 'Payroll prep ready for you or your accountant'],
+        img: '/assets/screenshots/staff-shifts-dark.webp',
+        alt: 'The Kronara staff shifts page with open shifts to claim',
+      },
+      {
+        h: 'One link in your bio that books',
+        p: 'Front Door replaces Linktree. People from Instagram see your next classes with spots left, and one tap books.',
+        li: ['Live classes, passes, gift cards and parties', 'Questions answered on the spot', 'Every tap counted, plus a QR code for the front desk'],
+        img: '/assets/images/front-door-kronara.png',
+        alt: 'Front Door, the Kronara links page, on a phone',
+        phone: true,
+      },
+    ],
+  },
+];
+
+function rowHtml(r, i) {
+  const fig = `<figure class="rise${r.phone ? ' phone' : ''}"><img src="${r.img}" alt="${r.alt}" loading="lazy" decoding="async"></figure>`;
+  const copy = `<div class="copy">
+          <h2>${r.h}</h2>
+          <p>${r.p}</p>
+          <ul>${r.li.map(x => `<li>${ICON_CHECK}<span>${x}</span></li>`).join('')}</ul>
+        </div>`;
+  return `      <section class="row${i % 2 ? ' flip' : ''}">
+        ${copy}
+        ${fig}
+      </section>`;
+}
+
+function page(f) {
+  const ld = {
+    '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Kronara', applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Web, iOS, Android', description: f.desc, url: f.url,
+    offers: { '@type': 'Offer', price: '150', priceCurrency: 'CAD' },
+  };
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>${f.title}</title>
+  <meta name="description" content="${f.desc}">
+  <meta name="theme-color" content="#070A0F">
+  <link rel="canonical" href="${f.url}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="${f.title}">
+  <meta property="og:description" content="${f.desc}">
+  <meta property="og:url" content="${f.url}">
+  <meta property="og:image" content="https://kronara.app/assets/og-image.jpg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/landing/landing.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="application/ld+json">${JSON.stringify(ld)}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a href="/" aria-label="Kronara home"><img src="/assets/images/logo-customos.png" alt="Kronara"></a>
+      <a class="btn btn-gold btn-small" href="/book">${ICON_VIDEO}Book a free call</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>${f.h1}</h1>
+        <p class="lede">${f.lede}</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="/book">${ICON_VIDEO}Book a free video call</a>
+          <a class="link-quiet" href="/#features">See everything it does</a>
+        </div>
+        <p class="note">A real person shows you around. No pressure, no credit card.</p>
+      </div>
+      <div class="shot-hero rise"><img src="${f.heroImg}" alt="${f.heroAlt}" width="1920" height="1080" fetchpriority="high"></div>
+    </section>
+
+    <div class="rows wrap">
+${f.rows.map(rowHtml).join('\n')}
+    </div>
+
+    <section class="proof">
+      <div class="wrap">
+        <blockquote>
+          <p>&ldquo;Before Kronara, at Aradia, we spent <b>15+ hours a week</b> on these tasks alone.&rdquo;</p>
+          <footer><strong>Jud Beasley</strong>, owner of Aradia Fitness for 15 years &middot; Edmonton, St. Albert and Spruce Grove</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="price">
+      <div class="wrap">
+        <div class="box">
+          <div class="amount">$150<small>CAD / month</small></div>
+          <p class="what">Everything included, with unlimited staff. Extra locations are $50 a month each. Setup is a one-time fee, and we do the work.</p>
+          <p class="guarantee">If Kronara doesn&rsquo;t save you at least what you pay us over your first six months, we refund all of it, setup included.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="close">
+      <div class="wrap">
+        <h2>See it with a schedule like yours.</h2>
+        <p>Book a free video call and we&rsquo;ll walk you through Kronara set up for a studio like yours.</p>
+        <a class="btn btn-gold" href="/book">${ICON_VIDEO}Book a free video call</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>&copy; 2026 Kronara, operated by 1569534 Alberta Ltd.</span>
+      <nav aria-label="Footer"><a href="/">Home</a><a href="/blog/">Blog</a><a href="/security">Security</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/support">Support</a></nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var top = document.querySelector('.top');
+      var onScroll = function () { top.classList.toggle('scrolled', window.scrollY > 8); };
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      var els = document.querySelectorAll('.rise');
+      if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px -10% 0px' });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+  </script>
+</body>
+</html>
+`;
+}
+
+for (const f of flavours) {
+  const file = path.join(DOCS, f.out);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, page(f).replace(/\r?\n/g, '\r\n'));
+  console.log('wrote', path.relative(DOCS, file));
+}
