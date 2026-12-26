@@ -1,0 +1,75 @@
+/* Kronara blog: same palette and type as the trust pages (data-protection.html). */
+:root {
+  --ink: #070A0F; --ink-header: #05070B; --ink-light: #0E141C; --line: #263241; --line-soft: #1A232E;
+  --gold: #D9AE68; --gold-light: #F2E0AE; --green: #6FBF8E;
+  --text: #E9EDF3; --text-2: #AEB8C6; --muted: #8792A2;
+  --sans: 'Montserrat', system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { color-scheme: dark; -webkit-text-size-adjust: 100%; }
+body { background: var(--ink); color: var(--text-2); font: 400 17px/1.75 var(--sans); -webkit-font-smoothing: antialiased; }
+::selection { background: rgba(217,174,104,.35); color: #fff; }
+a { color: var(--gold); text-decoration: underline; text-decoration-color: rgba(217,174,104,.4); text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--gold); }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+strong { color: var(--text); font-weight: 600; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+.read { max-width: 70ch; }
+
+/* top bar */
+.bar { border-bottom: 1px solid var(--line-soft); background: var(--ink-header); }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; }
+.bar img { height: 52px; width: auto; display: block; }
+.bar .lockup { display: flex; text-decoration: none; }
+.bar nav { display: flex; gap: 28px; font-size: 14px; }
+.bar nav a { color: var(--text-2); text-decoration: none; }
+.bar nav a:hover, .bar nav a[aria-current] { color: #fff; }
+
+/* type */
+h1, h2, h3 { font-weight: 700; color: #fff; text-wrap: balance; }
+h1 { font-size: clamp(2.2rem, 4.8vw, 3.4rem); line-height: 1.1; letter-spacing: -.02em; }
+h1 em { font-style: normal; color: var(--gold); }
+h2 { font-size: clamp(1.45rem, 2.6vw, 1.85rem); line-height: 1.2; letter-spacing: -.01em; margin: 56px 0 14px; }
+h3 { font-size: 1.1rem; line-height: 1.35; }
+p + p { margin-top: 16px; }
+.kicker { font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-bottom: 18px; }
+.lede { font-size: 1.18rem; line-height: 1.65; color: var(--text); margin-top: 24px; }
+.byline { margin-top: 22px; font-size: .9rem; color: var(--muted); }
+.byline b { color: var(--text-2); font-weight: 600; }
+main { padding: 80px 0 0; }
+
+/* lists and tables inside a post */
+.post ul { margin: 14px 0 0 1.2em; }
+.post li + li { margin-top: 8px; }
+.post ul + p { margin-top: 16px; }
+.checks { width: 100%; border-collapse: collapse; font-size: .95rem; margin-top: 18px; }
+.checks th { text-align: left; font-size: .78rem; font-weight: 600; color: var(--muted); padding: 0 14px 10px 0; border-bottom: 1px solid var(--line); }
+.checks td { padding: 14px 14px 14px 0; border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+.checks td:first-child { color: #fff; font-weight: 600; }
+.checks .ok { color: var(--green); font-weight: 600; white-space: nowrap; }
+.aside { margin-top: 28px; border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 10px; background: var(--ink-light); padding: 18px 22px; font-size: .95rem; }
+.fine { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--line); font-size: .82rem; color: var(--muted); line-height: 1.6; }
+
+/* blog index */
+.posts { list-style: none; margin-top: 48px; border-top: 1px solid var(--line); }
+.posts li { padding: 28px 0; border-bottom: 1px solid var(--line-soft); }
+.posts time { font-size: .82rem; color: var(--muted); }
+.posts h2 { margin: 6px 0 8px; font-size: 1.45rem; }
+.posts h2 a { color: #fff; text-decoration: none; }
+.posts h2 a:hover { color: var(--gold-light); }
+.posts p { max-width: 68ch; }
+
+footer { margin-top: 96px; border-top: 1px solid var(--line-soft); padding: 26px 0 40px; font-size: .85rem; color: var(--muted); }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+footer nav a { color: var(--text-2); text-decoration: none; margin-left: 22px; }
+footer nav a:first-child { margin-left: 0; }
+footer nav a:hover { color: #fff; }
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .wrap { padding: 0 20px; }
+  .bar nav { gap: 14px; }
+  .bar img { height: 30px; }
+  main { padding-top: 52px; }
+  .checks th:nth-child(2), .checks td:nth-child(2) { display: none; }
+}
