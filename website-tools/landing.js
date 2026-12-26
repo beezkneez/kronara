@@ -37,16 +37,21 @@ const flavours = [
         h: 'One link in your bio that books',
         p: 'Front Door replaces Linktree. People from Instagram see your next classes with spots left, and one tap books.',
         li: ['Live classes, passes, gift cards and parties', 'Questions answered on the spot', 'Every tap counted, plus a QR code for the front desk'],
-        img: '/assets/images/front-door-kronara.png',
-        alt: 'Front Door, the Kronara links page, on a phone',
-        phone: true,
+        img: '/assets/images/front-door-kronara-full.png',
+        alt: 'Front Door for an example studio: a Boxing Day sale with a promo code, next classes with spots left, first class and pass offers, class types, events, privates, parties, gift cards, shop, ask a question, instructors, a custom link and newsletter sign-up',
+        scroll: true,
       },
     ],
   },
 ];
 
 function rowHtml(r, i) {
-  const fig = `<figure class="rise${r.phone ? ' phone' : ''}"><img src="${r.img}" alt="${r.alt}" loading="lazy" decoding="async"></figure>`;
+  const fig = r.scroll
+    ? `<figure class="rise"><div class="ps-wrap">
+            <div class="phone-scroll"><div class="ps-view" tabindex="0" role="region" aria-label="Front Door example. Scroll to see every item a studio can add."><img src="/assets/images/front-door-kronara-full.png" alt="${r.alt}" width="780" height="4040" loading="lazy" decoding="async"></div></div>
+            <span class="ps-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>Scroll to see everything you can add</span>
+          </div></figure>`
+    : `<figure class="rise${r.phone ? ' phone' : ''}"><img src="${r.img}" alt="${r.alt}" loading="lazy" decoding="async"></figure>`;
   const copy = `<div class="copy">
           <h2>${r.h}</h2>
           <p>${r.p}</p>
@@ -85,6 +90,7 @@ function page(f) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/landing/landing.css">
+  <link rel="stylesheet" href="/assets/phone-scroll.css">
   <script>document.documentElement.classList.add('js')</script>
   <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>
@@ -149,6 +155,7 @@ ${f.rows.map(rowHtml).join('\n')}
     </div>
   </footer>
 
+  <script src="/assets/phone-scroll.js" defer></script>
   <script>
     (function () {
       var top = document.querySelector('.top');
