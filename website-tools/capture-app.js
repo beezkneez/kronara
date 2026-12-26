@@ -59,7 +59,7 @@ const DESKTOP = {
   'booking-members': { as: 'admin', run: async p => { await p.evaluate(() => go('booking')); await wait(1200); await p.evaluate(() => switchStudioTab('members')); await wait(1800); await p.evaluate(() => { const sel = [...document.querySelectorAll('select')].find(x => x.offsetParent && [...x.options].some(o => o.value === 'attended_desc')); if (sel) { sel.value = 'attended_desc'; sel.dispatchEvent(new Event('change', { bubbles: true })); } }); } },
   'booking-passes': { as: 'admin', run: async p => { await p.evaluate(() => go('booking')); await wait(1200); await p.evaluate(() => switchStudioTab('products')); await wait(1800); await p.evaluate(() => { const h = [...document.querySelectorAll('body *')].find(e => e.offsetParent && !e.children.length && /How memberships and passes work/.test(e.textContent)); if (h) h.click(); }); } },
   'booking-events': { as: 'admin', run: async p => { await p.evaluate(() => go('booking')); await wait(1200); await p.evaluate(() => switchStudioTab('events')); } },
-  'booking-analytics': { as: 'admin', run: async p => { await p.evaluate(() => go('booking')); await wait(1200); await p.evaluate(() => switchStudioTab('studioanalytics')); } },
+  'booking-analytics': { as: 'admin', run: async p => { await p.evaluate(() => go('booking')); await wait(1200); await p.evaluate(() => { try { _anTab = 'dash'; } catch (e) {} bookingNav_('analyticshub'); }); await wait(2500); } },
   'admin-payroll': { as: 'admin', run: async p => { await p.evaluate(() => go('admin')); await wait(1000); await p.evaluate(() => openAdminItem_('payroll')); await wait(1500); await PREV_PERIOD(p); } },
   'staff-home': { as: 'staff', run: async p => { await p.evaluate(() => go('home')); await wait(1500); await PREV_PERIOD(p); } },
   'staff-reports': { as: 'staff', run: async p => { await p.evaluate(() => go('reports')); await wait(1500); await PREV_PERIOD(p); } },
@@ -123,6 +123,8 @@ async function shootApp(browser, name, spec, mode, viewport, mobile, scale) {
             const click = re => { const b = [...document.querySelectorAll('button')].find(x => x.offsetParent && re.test(x.textContent.trim())); if (b) b.click(); };
             click(/^.{0,3}Hide filters$/); click(/^List$/);
           }); await wait(900);
+          await page.evaluate(() => { const click = re => { [...document.querySelectorAll("button, a")].filter(x => x.offsetParent && re.test((x.textContent||"").trim())).forEach(b => b.click()); }; click(/^Later$/); click(/^(✕|×|x|Close)$/i); }); await wait(700);
+          await page.evaluate(() => { [...document.querySelectorAll("body *")].filter(e => /^(Tap your photo for your account|\d+ things? to fill in before you can book)/.test((e.textContent||"").trim()) && (e.textContent||"").length < 160).forEach(e => { let x = e; while (x.parentElement && (x.parentElement.textContent||"").length < 160) x = x.parentElement; x.style.display = "none"; }); }); await wait(300);
           await page.evaluate(CLEAN);
           await page.evaluate(() => { const hits = [...document.querySelectorAll('body *')].filter(e => /Please complete your/.test(e.textContent || '') && (e.textContent || '').length < 200); const d = hits.filter(e => ![...e.children].some(c => /Please complete your/.test(c.textContent || '')))[0]; if (d) { let x = d; while (x.parentElement && (x.parentElement.textContent || '').length < 200) x = x.parentElement; x.style.display = 'none'; } });
           await wait(300);
