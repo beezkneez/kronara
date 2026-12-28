@@ -9,6 +9,10 @@
 //   DEMO_INBOX      optional, default admin@kronara.app
 //   DEMO_FROM       optional, default "Kronara Website <noreply@kronara.app>"
 //   SOURCES_KEY     secret the dashboard sends to read GET /api/sources (32+ chars)
+//   REFERRAL_HOOK_URL     optional, https://start.kronara.app/r-api/site-lead
+//   REFERRAL_HOOK_SECRET  optional secret, the same as the dashboard's; with both
+//                   set, a demo request from a partner's link (?ref=CODE) is also
+//                   sent to the dashboard as that partner's lead.
 // D1 binding SOURCES: visit and lead counts by source (src/sources.js, migrations/).
 
 import { trackPage, leadSources, recordLead, sourcesReport } from "./sources.js";
@@ -31,6 +35,24 @@ function throttled(ip) {
   hits.set(ip, list);
   if (hits.size > 5000) hits.clear();
   return list.length > 5;
+}
+
+// A referral partner's code from their link: letters and numbers, 3 to 20.
+function refCode(v) {
+  const c = String(v == null ? "" : v).trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
+  return /^[A-Z0-9]{3,20}$/.test(c) ? c : "";
+}
+
+// Tell the dashboard about a lead from a partner's link, after the visitor
+// already has their answer. Never fails their request.
+function sendReferralLead(env, ctx, f) {
+  if (!env.REFERRAL_HOOK_URL || !env.REFERRAL_HOOK_SECRET) return;
+  const p = fetch(env.REFERRAL_HOOK_URL, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "x-kronara-hook": env.REFERRAL_HOOK_SECRET },
+    body: JSON.stringify({ code: f.ref, name: f.name, business: f.business, email: f.email, phone: f.phone, message: f.notes }),
+  }).then((r) => { if (!r.ok) console.error("referral hook", r.status); }).catch((e) => console.error("referral hook", e && e.message));
+  if (ctx && ctx.waitUntil) ctx.waitUntil(p);
 }
 
 async function demoRequest(request, env, ctx) {
@@ -66,6 +88,7 @@ async function demoRequest(request, env, ctx) {
     businessType: clip(d.businessType, MAX.short),
     locations: clip(d.locations, MAX.size),
     education: clip(d.education, MAX.size),
+    ref: refCode(d.ref),
   };
   if (!f.name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email)) return json({ ok: false, error: "name and email required" }, 400);
 
@@ -90,6 +113,7 @@ async function demoRequest(request, env, ctx) {
     ["Heard about us", f.heard],
   ];
   // Where they first came from (and most recently, if different): src/sources.js.
+  if (f.ref) rows.push(["Referred by", f.ref + " (referral partner)"]);
   const src = leadSources(request);
   rows.push(["Came from", src.first]);
   if (src.last) rows.push(["Latest visit from", src.last]);
@@ -125,6 +149,7 @@ async function demoRequest(request, env, ctx) {
     return json({ ok: false, error: "send failed" }, 502);
   }
   recordLead(env, ctx, f.waitlist ? "waitlist" : "demo", src, f.business);
+  if (f.ref) sendReferralLead(env, ctx, f);
   return json({ ok: true });
 }
 

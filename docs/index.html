@@ -2613,7 +2613,8 @@
           heard: val('dfHeard'),
           // A tagged link (kronara.app/?utm_source=instagram) says where the visit came from.
           link: (function () { try { const q = new URLSearchParams(location.search); return [q.get('utm_source'), q.get('utm_campaign')].filter(Boolean).join(' / '); } catch (e) { return ''; } })(),
-          source: 'kronara.app demo request'
+          source: 'kronara.app demo request',
+          ref: (window.kronaraRef && window.kronaraRef()) || ''
         };
 
         if (FORM_ENDPOINT) {
@@ -2701,6 +2702,7 @@
           business: val('wlBiz'), businessType: val('wlType'), locations: val('wlLocs'),
           education: get('wlEdu').checked ? 'Yes' : 'No',
           notes: val('wlNotes'), company_website: val('wl_company_website'),
+          ref: (window.kronaraRef && window.kronaraRef()) || '',
           link: (function () { try { const q = new URLSearchParams(location.search); return [q.get('utm_source'), q.get('utm_campaign')].filter(Boolean).join(' / '); } catch (x) { return ''; } })()
         };
         btn.disabled = true; setMsg('Sending…', true);
@@ -2832,6 +2834,7 @@
       document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.classList.contains('hidden')) close(); });
     })();
   </script>
+  <script src="/assets/ref.js"></script>
   <script src="/assets/phone-scroll.js" defer></script>
 </body>
 </html>
