@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tenants: show the front desk when you're in · Kronara</title><meta name="description" content="A Kronara help guide for tenants who rent space at a studio: letting the front desk know you're in, with a client or out by tapping the check-in sticker or from your portal, and syncing a Google, Outlook or Apple calendar so appointments show you as with a client. Only the times are shared."><link rel="icon" href="/favicon-32.png">
+<meta name="claude:search" content="A Kronara help guide for tenants who rent space at a studio: letting the front desk know you're in, with a client or out by tapping the check-in sticker or from your portal, and syncing a Google, Outlook or Apple calendar so appointments show you as with a client. Only the times are shared.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf9f6,#111111);--ink:light-dark(#161616,#efece6);--mut:light-dark(#5d5a55,#a9a49b);--line:light-dark(#e6e2da,#2a2a2a);--card:light-dark(#ffffff,#1a1a1a);--gold:#d9ae68;--gold2:light-dark(#9a6f2a,#e6c288);--night:#0e0e0f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5.4vw,54px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 12px}
+a{color:var(--gold2)}
+.band{padding-block:clamp(30px,5vw,68px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--night);color:#f3efe7}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:.02em;color:var(--gold);margin-bottom:clamp(22px,4vw,44px)}
+.brand svg{width:26px;height:26px}
+.lead{font-size:clamp(17px,1.8vw,19px);color:#d6d0c4;max-width:34em;margin-top:18px}
+.must{margin-top:24px;display:flex;gap:14px;align-items:flex-start;background:#1b1a17;border:1px solid #3a3326;border-radius:14px;padding:16px 18px;max-width:36em}
+.must b{color:var(--gold)}
+.must svg{flex:none;width:28px;height:28px;margin-top:2px}
+.phones{display:flex;justify-content:center;align-items:flex-end;gap:0;justify-self:center;width:100%;max-width:440px}
+.phone{width:56%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.phones .phone+.phone{margin-left:-12%;transform:translateY(28px)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{color:#f3efe7;text-decoration:none;border:1px solid #3d3d3d;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600}
+.jump a:hover,.jump a:focus-visible{border-color:var(--gold);color:var(--gold);outline:none}
+section+section{border-top:1px solid var(--line)}
+.sec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,4vw,56px)}
+.sec .intro p{color:var(--mut)}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--gold2);margin-bottom:10px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+ol.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--gold);color:#1a1408;font-weight:700;display:grid;place-items:center;font-size:16px}
+ol.steps p{margin:0;color:var(--mut);font-size:15.5px}
+.k{font-weight:700;color:var(--ink);white-space:nowrap}
+.ic{display:inline-block;vertical-align:-4px;width:20px;height:20px;margin:0 2px}
+.note{margin-top:14px;font-size:15px;color:var(--mut);border-left:3px solid var(--gold);padding:4px 0 4px 14px}
+.fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.fix div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.heroshot{justify-self:center;width:62%;max-width:300px;border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;box-shadow:0 30px 40px rgba(0,0,0,.55);margin:0}.heroshot img{display:block;width:100%}
+.fix .os{display:block;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2);margin-bottom:6px}
+.subh{font-size:19px;margin:26px 0 12px}.subh:first-child{margin-top:0}
+.fix p{color:var(--mut);font-size:15.5px;margin:0}
+.both{background:light-dark(#f1ede4,#18160f)}
+.both .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.apps{display:flex;gap:14px;flex-wrap:wrap}
+.app{flex:1 1 160px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:center}
+.app i{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--night);color:var(--gold);font-style:normal;font-weight:700;font-family:"Playfair Display",serif;font-size:20px}
+.app small{display:block;color:var(--mut);font-size:13.5px;line-height:1.35}
+footer{background:var(--night);color:#a9a49b;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+footer b{color:var(--gold)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),220px));gap:18px;margin-top:22px;justify-content:start}
+.shots figure{margin:0}
+.shots .fr{border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;background:#1c1c1e;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.shots img{display:block;width:100%;height:auto}
+.shots figcaption{font-size:14px;color:var(--mut);margin-top:10px;line-height:1.45}
+.shots figcaption b{color:var(--ink)}
+@media(max-width:600px){.app{flex-basis:100%}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.hero .wrap,.sec,.both .wrap{grid-template-columns:minmax(0,1fr)}.phones{max-width:340px}}
+</style></head><body>
+<header class="band hero"><div class="wrap"><div>
+<a class="brand" href="/help/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8" fill="none" stroke="#d9ae68" stroke-width="2.4"/><path d="M11 9v14M11 16l9-7M13.5 14l7 9" fill="none" stroke="#d9ae68" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Kronara help</span></a>
+<h1>Let the front desk know you're in</h1>
+<p class="lead">Front desk sees who's upstairs, who's with a client and who's gone, so they know who to send up and when to lock the doors. Tap the sticker, or let your calendar do it.</p>
+<div class="must"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z" fill="none" stroke="#d9ae68" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 20.5a2 2 0 0 0 4 0" fill="none" stroke="#d9ae68" stroke-width="1.8" stroke-linecap="round"/></svg><div><b>Only the times are shared.</b> If you sync a calendar, the studio reads when you're busy and nothing else: not what the appointment is, who it's with, where, or any notes.</div></div>
+<nav class="jump" aria-label="On this page"><a href="#tap">Tap the sticker</a><a href="#buttons">From your portal</a><a href="#calendar">Sync your calendar</a><a href="#off">Turning it off</a></nav>
+</div><figure class="heroshot"><img src="img/tenant-tap.webp" alt="You rent space here, with In the studio, With a client and Out buttons"></figure></div></header>
+<main>
+<section class="band" id="tap"><div class="wrap sec"><div class="intro"><span class="tag">Part one</span><h2>Tap the sticker</h2><p>The quickest way, using the studio's check-in sticker.</p></div><div><ol class="steps"><li><div><h3>Tap it: iPhone</h3><p>Unlock it and hold the <b>top edge</b> of the phone against the sticker for a second. A banner pops up at the top: tap it.</p></div></li><li><div><h3>Tap it: Android</h3><p>Unlock it and hold the <b>middle of the back</b> of the phone against the sticker. If nothing happens, turn on NFC: Settings, Connected devices (or Connections), <b>NFC</b>.</p></div></li><li><div><h3>Sign in the first time</h3><p>Use the email and password for your tenant portal. Your phone stays signed in after that.</p></div></li><li><div><h3>Pick how you are</h3><p>Under <span class='k'>You rent space here</span>, tap <span class='k'>In the studio</span>, <span class='k'>With a client</span> or <span class='k'>Out</span>. Add how long you'll be if you know.</p></div></li><li><div><h3>Leaving? Tap Out</h3><p>Front desk then knows you've gone. Everyone resets at the end of the studio day anyway.</p></div></li></ol><div class="shots"><figure><div class="fr"><img src="img/tenant-tap.webp" alt="The check-in page for a tenant: You rent space here, with In the studio, With a client and Out" width="390" height="844" loading="lazy"></div><figcaption><b>After a tap.</b> One button tells the front desk.</figcaption></figure></div></div></div></section>
+<section class="band" id="buttons"><div class="wrap sec"><div class="intro"><span class="tag">Part two</span><h2>From your portal</h2><p>No sticker handy? The same buttons are on your tenant portal, and on Home in the staff app if you're also on staff.</p></div><div><ol class="steps"><li><div><h3>Open your tenant portal</h3><p>Use the link the studio sent you. If you're on staff too, open Home in the staff app.</p></div></li><li><div><h3>Find <span class='k'>In the studio</span></h3><p>Tap <span class='k'>In the studio</span>, <span class='k'>With a client</span> or <span class='k'>Out</span>, and pick how long you'll be.</p></div></li></ol><div class="shots"><figure><div class="fr"><img src="img/tenant-status.webp" alt="The In the studio card with the three buttons, an until time, the Show the front desk switch and Sync your work calendar" width="390" height="844" loading="lazy"></div><figcaption><b>The In the studio card</b>, with the calendar sync below.</figcaption></figure></div></div></div></section>
+<section class="band" id="calendar"><div class="wrap sec"><div class="intro"><span class="tag">Part three</span><h2>Sync your calendar</h2><p>Optional. While one of your appointments is on, front desk sees <b>With a client</b> even if you don't tap.</p></div><div><ol class="steps"><li><div><h3>Open <span class='k'>Sync your work calendar</span></h3><p>On the In the studio card, tap <span class='k'>Set up</span>.</p></div></li><li><div><h3>Copy your calendar's link</h3><p><b>Google:</b> on a computer, Google Calendar, ⚙ Settings, your calendar under “Settings for my calendars”, <i>Integrate calendar</i>, copy <i>Secret address in iCal format</i>.<br><b>Outlook:</b> Settings, Calendar, Shared calendars, <i>Publish a calendar</i>, choose <i>Can view when I'm busy</i>, Publish, copy the <i>ICS</i> link.<br><b>Apple (iCloud):</b> in the Calendar app, share the calendar as a <i>Public Calendar</i> and copy the link.</p></div></li><li><div><h3>Paste it and tap <span class='k'>Connect</span></h3><p>It checks the link straight away. Once connected, front desk sees “With a client until 3:00” during an appointment, and can tap your name to see your busy times for the next 7 days: the times only.</p></div></li><li><div><h3>Change or stop it any time</h3><p>Tap <span class='k'>Change</span> to paste a new link, or <span class='k'>Disconnect</span>.</p></div></li></ol><div class="shots"><figure><div class="fr"><img src="img/tenant-calendar.webp" alt="Sync your work calendar opened, with the We only take the times note, the steps for Google, Outlook and Apple, and the Connect button" width="390" height="844" loading="lazy"></div><figcaption><b>Set up</b> shows the steps and the privacy note.</figcaption></figure></div></div></div></section>
+<section class="band" id="off"><div class="wrap sec"><div class="intro"><span class="tag">Part four</span><h2>Turning it off</h2><p>It's on unless you turn it off.</p></div><div><ol class="steps"><li><div><h3>Switch off <span class='k'>Show the front desk when I'm in</span></h3><p>It's on the In the studio card. Front desk then sees that you've opted out, so they won't expect updates from you.</p></div></li><li><div><h3>Changed your mind?</h3><p>Switch it back on. Nothing else needs setting up again, unless you disconnected your calendar.</p></div></li></ol></div></div></section>
+
+<section class="band both"><div class="wrap" style="display:block"><span class="tag">More help</span><p style="margin-top:8px"><a href="/help/" style="color:var(--gold2);font-weight:700">See every Kronara guide →</a></p></div></section>
+</main>
+<footer class="band"><div class="wrap"><span><b>Kronara</b> · runs your studio's staff and student apps</span><span>Still stuck? Ask Kora in the app, then tap Talk to a human.</span></div></footer>
+</body></html>
