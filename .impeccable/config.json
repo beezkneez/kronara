@@ -11,6 +11,12 @@
         ],
         "createdAt": "2026-12-03T14:25:37.620Z",
         "reason": "agent: rendered contrast check (computed fg/bg incl. alpha blending) passes every text node at 1280, 390 and print; static finding has no value to match"
+      },
+      {
+        "rule": "overused-font",
+        "value": "montserrat",
+        "createdAt": "2026-12-30T16:23:50.297Z",
+        "reason": "Kronara brand font: set in kronara-website brand.css, blog.css and the Tailwind config, used site-wide before this session"
       }
     ]
   }
