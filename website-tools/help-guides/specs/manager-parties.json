@@ -1,0 +1,63 @@
+{
+  "slug": "manager-parties",
+  "group": "Managers",
+  "title": "Parties: packages, bookings, party staff and the rotation",
+  "short": "Parties and party packages",
+  "search": "How managers set up party packages with rooms, setup and cleanup times and checklists, book a party on the Party Calendar, get party staff through first-claim or the shift rotation, and handle party requests from the website.",
+  "h1": "Parties",
+  "lead": "Set up the kinds of parties you run once, then book them on one calendar. The app holds the rooms, tells the staff, and gives them the setup and takedown lists.",
+  "must": "<b>The package does most of the work.</b> Rooms, setup and cleanup time, checklists, price and who can book it all come from the package. Get the packages right first, and every party booked from them is set up the same way.",
+  "jump": [["page", "The Parties page"], ["packages", "Packages"], ["book", "Book a party"], ["staff", "Party staff"], ["customer", "What the customer sees"]],
+  "heroImg": "img/manager-parties-1.webp",
+  "sections": [
+    { "id": "page", "tag": "Part one", "h": "The Parties page",
+      "intro": "<p>Everything for parties is on one page with tabs along the top. Only admins and <b>Party Admins</b> can open it. Your studio may need to turn on the Party Calendar.</p>",
+      "body": [
+        ["Open <span class='k'>Booking → 🎉 Parties</span>", "It opens on <span class='k'>Calendar</span>: the month, with every party on it. Pick a location from the list to see just that one."],
+        ["Use the tabs", "<span class='k'>Packages</span> holds the kinds of parties you run. <span class='k'>Coordinators</span>, <span class='k'>Party Staff</span> and <span class='k'>Rotation</span> decide who works them. <span class='k'>Stats</span> shows bookings and hours by month. <span class='k'>Settings</span> has test mode, CC emails and reminders."],
+        ["Website tabs", "If your studio takes party requests on its website, you’ll also see <span class='k'>Website requests</span> and <span class='k'>Confirmation message</span>."]
+      ],
+      "note": "Staff who work parties use <b>Scheduling → Party Calendar</b> instead. Its <span class='k'>Manage parties</span> button brings managers here.",
+      "shots": [["img/manager-parties-1.webp", "The Parties page on the Calendar tab, with New Party, Availability, Manage parties, Days I can't work, Parties I can teach and Drag Staff buttons above the month", "<b>Booking → Parties.</b> The calendar and its buttons."]] },
+    { "id": "packages", "tag": "Part two", "h": "Setting up party packages",
+      "intro": "<p>A package is one kind of party, for example a 1-hour pole party or a kids’ aerial party. Staff pick one when they book.</p>",
+      "body": [
+        ["Open <span class='k'>Packages</span>", "Tap <span class='k'>Edit ›</span> on a package, or <span class='k'>+ Add a package</span>. Packages named like “1 Hour Party Booking - Pole” are grouped under “1 Hour Party Booking”, one kind for each activity."],
+        ["Set the basics", "Set the <span class='k'>Price</span>, <span class='k'>Duration (min)</span>, <span class='k'>Includes (people)</span> and the price per <span class='k'>Extra person</span>. Tick the <span class='k'>Days available</span> and <span class='k'>Locations available</span> (none ticked means all). Switch on <span class='k'>Needs a party coordinator</span> for a party that needs a host for the whole time."],
+        ["Fill in the <span class='k'>Party template</span>", "Add <span class='k'>Setup before (min)</span> and <span class='k'>Cleanup after (min)</span>. For each room, choose <span class='k'>Not needed</span>, <span class='k'>Whole window</span> (held for setup, party and cleanup) or <span class='k'>Party time only</span>. Mark rooms <span class='k'>Either/or</span> when any one of them will do."],
+        ["Add the checklists", "Type the <span class='k'>Setup checklist</span> and <span class='k'>Takedown checklist</span>, one item per line. The staff working each party tick them off on the Party Calendar or on their Home that day."],
+        ["Tap <span class='k'>Done</span>, then <span class='k'>Save changes</span>", "Nothing is kept until you tap <span class='k'>Save changes</span> at the bottom of the list."]
+      ],
+      "note": "<span class='k'>Book online (website &amp; Kora)</span> lets your website and Kora offer the package, once it has a <span class='k'>Deposit</span>. <span class='k'>Can be booked</span> picks <b>Any open time (party staff claim it)</b> or <b>Only in 🟢 Available shifts</b>.",
+      "shots": [["img/manager-parties-2.webp", "An open package: its name, Book online and Needs a party coordinator switches, Can be booked set to Any open time, calendar colour, price 650 dollars, deposit 100 percent, 180 minutes, 10 people included, 70 dollars per extra person", "<b>A package.</b> Price, deposit, length and guests."],
+                ["img/manager-parties-3.webp", "The Party template part of a package: 30 minutes setup, 15 minutes cleanup, start times every 30 minutes, and each room with Not needed, Whole window and Party time only buttons", "<b>Party template.</b> Setup, cleanup and the rooms it holds."]] },
+    { "id": "book", "tag": "Part three", "h": "Booking a party",
+      "intro": "<p>Book a party yourself when a customer calls or emails.</p>",
+      "body": [
+        ["Tap <span class='k'>+ New Party</span>", "Or tap a day on the calendar. Keep <span class='k'>Party</span> picked at the top."],
+        ["Pick the date, place and package", "Choose the <span class='k'>Date</span>, <span class='k'>Studio location</span> and <span class='k'>Party package</span>. Give it a <span class='k'>Party name (optional)</span> and set the <span class='k'>Start time</span>; the end time fills in from the package."],
+        ["Choose the staff", "Pick the <span class='k'>Primary staff (instructor)</span>, who teaches the class part. If the package needs a coordinator, the app offers the party to your coordinators in order, or switch on <span class='k'>Manually assign coordinator</span> to pick one yourself."],
+        ["Tap <span class='k'>Save</span>", "The staff, the coordinator and your Party Admins are told. The shift goes straight onto their calendar unless you switch on <span class='k'>Require staff to acknowledge</span>."]
+      ],
+      "note": "Turn on <span class='k'>This party requires multiple room bookings</span> for a party that uses more than one room. <span class='k'>Custom reminders for this party</span> changes the reminders for just this one.",
+      "shots": [["img/manager-parties-4.webp", "The New Party Booking form filled in: a date, the South location, The Ultimate Party Package, a party name, 2 to 5 pm, a primary staff member and Requires coordinator switched on", "<b>New Party Booking.</b> Date, package, times and staff."]] },
+    { "id": "staff", "tag": "Part four", "h": "Getting staff for parties",
+      "intro": "<p>Add the people who work parties under <span class='k'>Party Staff</span>, and rank your hosts under <span class='k'>Coordinators</span>. Then a party gets its staff one of two ways, set by the package’s <span class='k'>Can be booked</span>.</p>",
+      "body": [
+        ["Any open time: first to claim it", "If a party is booked with nobody on it, every party staff member gets a push, and the first to tap <span class='k'>✋ Claim</span> gets it. You can also tap <span class='k'>📣 Ask party staff</span> on a party. If nobody claims it within 24 hours (4 hours when the party is within 3 days), the Party Admins are told."],
+        ["Only in shifts: the rotation", "Open <span class='k'>Rotation</span>. Under <span class='k'>Shifts</span>, tap <span class='k'>Add a shift</span> for each place and time staff are on, for example South, Saturday 12–4. Put that location’s party staff in order under <span class='k'>Whose turn</span>. Tick which parties can only be booked inside a shift."],
+        ["Let it build ahead", "Switch on <span class='k'>Build the party shifts automatically</span> and set how many <span class='k'>weeks ahead</span> (9 is about 2 months). Every morning it fills the shifts with 🟢 Available blocks, taking turns and skipping anyone who marked the day off. Tap <span class='k'>Preview</span> to check, then <span class='k'>Save and build now</span>."],
+        ["Staff mark the days they can’t work", "Party staff tap <span class='k'>Days I can&#39;t work</span> on the Party Calendar. If they’re already on a shift that day, it swaps to the next person. <span class='k'>Parties I can teach</span> lists which parties each person can run."]
+      ],
+      "note": "<span class='k'>A turn counts when</span> lets you choose: a turn is used when someone is put on a shift, or only when a party is actually booked in it." },
+    { "id": "customer", "tag": "Part five", "h": "What the customer sees",
+      "intro": "<p>If your studio takes party bookings on its website, customers can ask for a party themselves. Packages with <span class='k'>Book online</span> on are offered there, and Kora can answer questions about them.</p>",
+      "body": [
+        ["They send a request", "The customer picks a location, package, date and an open time, and fills in their details. Nothing is charged yet, and the time is held for them."],
+        ["You approve it", "It shows in <span class='k'>Website requests</span>. Tap <span class='k'>✓ Approve &amp; send payment link</span> to email them a link with 3 days to pay, or <span class='k'>Decline</span> to release the date. Anything you type when declining goes in their email."],
+        ["They pay and it’s booked", "Once they pay, the party goes onto the calendar by itself and they get a confirmation email. It includes your <b>Before your party</b> message, which you write under <span class='k'>Confirmation message</span>."]
+      ],
+      "alert": ["Requests release themselves", "A request nobody approves or declines is released after 7 days, and the customer is told. Party Admins get a reminder on day 5."] }
+  ],
+  "card": { "desc": "Set up party packages, book parties on one calendar, and get them staffed by first-claim or a rotation.", "img": "img/manager-parties-1.webp" }
+}

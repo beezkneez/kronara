@@ -1,0 +1,70 @@
+{
+  "slug": "staff-training",
+  "group": "Staff",
+  "title": "Staff training: signing up, your record and running a session",
+  "short": "Staff training",
+  "search": "How staff find and sign up for training sessions in the staff app, where completed training and certificates show up, and how trainers post sessions and mark attendance.",
+  "h1": "Staff training",
+  "lead": "Your studio posts training sessions in the app. You sign up in one tap, and once you’ve been, the training lands on your own record with a certificate.",
+  "must": "<b>Signing up isn’t the same as finishing.</b> A session only goes on your record once you check in when you arrive, or your trainer marks you as attended.",
+  "jump": [["find", "Finding a session"], ["signup", "Signing up and cancelling"], ["record", "Your training record"], ["trainers", "For trainers"]],
+  "heroImg": "img/staff-training-1.webp",
+  "sections": [
+    {
+      "id": "find",
+      "tag": "Part one",
+      "h": "Finding a training session",
+      "intro": "<p>Upcoming sessions you’re invited to are listed on one board.</p>",
+      "body": [
+        ["Open <span class='k'>Portal</span>", "Tap <span class='k'>Portal</span> in the bar at the bottom, then open <span class='k'>☰ Menu</span>."],
+        ["Go to <span class='k'>Education</span> → <span class='k'>Training Registration</span>", "You’ll see each upcoming session with its date, time, place and a short description."],
+        ["Check what it’s for", "If a session says <span class='k'>On the class calendar (hidden from students)</span>, you’ll check in to it like a class, and checking in is what completes it."],
+        ["Look back with <span class='k'>Past</span>", "Tap <span class='k'>Past</span> to see sessions that have already happened."]
+      ],
+      "note": "You only see sessions meant for you. Your studio can send a session to everyone, to people who teach certain things, or to people it names.",
+      "shots": [["img/staff-training-1.webp", "The Training Registration board in the staff app with one upcoming session and a Confirm my spot button", "<b>The training board.</b> Each session shows when and where it is."]]
+    },
+    {
+      "id": "signup",
+      "tag": "Part two",
+      "h": "Signing up and cancelling",
+      "intro": "<p>One tap books you in, and the same button takes you out again.</p>",
+      "body": [
+        ["Tap <span class='k'>Confirm my spot</span>", "This books you into the session. If the session is full, the app tells you and doesn’t book you in. Some sessions use an outside sign-up page instead: register there, then tap <span class='k'>I registered</span> so your studio knows."],
+        ["Add it to your calendar", "A box says <b>You’re marked down</b>. Tap <span class='k'>Google</span> or <span class='k'>Apple / Outlook</span> to put the session in your own calendar, then <span class='k'>Close</span>."],
+        ["Changed your mind?", "Tap the button again (it now says <span class='k'>✓ Booked in</span>) to give up your spot. You can also tap <span class='k'>Cancel my spot</span> on your training record, below."],
+        ["Running a session yourself?", "Tap <span class='k'>+ Propose a training</span>. It goes to your studio to approve first, and nobody is invited until it’s approved."]
+      ],
+      "shots": [["img/staff-training-2.webp", "A confirmation box reading You’re marked down, with Google and Apple / Outlook calendar buttons", "<b>You’re booked in.</b> Add it to your calendar straight away."]]
+    },
+    {
+      "id": "record",
+      "tag": "Part three",
+      "h": "Your training record",
+      "intro": "<p>Everything you’ve finished is kept in one place on your profile.</p>",
+      "body": [
+        ["Open <span class='k'>My Info</span>", "Tap your photo at the top right, then <span class='k'>My Info</span> → <span class='k'>Training &amp; Certs</span>."],
+        ["See what’s coming up", "Sessions you’re invited to show at the top under <span class='k'>Invitations &amp; upcoming</span>, with <span class='k'>Confirm my spot</span>, <span class='k'>Can’t make it</span> or <span class='k'>Cancel my spot</span>."],
+        ["Tap a finished training", "It opens to show who confirmed it (for example <b>Confirmed by</b> your trainer) and a <span class='k'>Certificate</span> button. If the training counts towards a certification your studio tracks, that certification is filled in for you."],
+        ["Add training you did elsewhere", "Tap <span class='k'>+ Add</span> to log a course or upload a certificate. It shows as self-reported, and your studio may need to approve a certificate."]
+      ],
+      "note": "New instructors may also see <span class='k'>Shadow shifts</span> here: unpaid classes you teach alongside a mentor, with their feedback afterwards.",
+      "shots": [["img/staff-training-3.webp", "My Info, Training and Certs tab, showing a finished training confirmed by the trainer with a Certificate button", "<b>Your record.</b> Finished training, who confirmed it, and your certificate."]]
+    },
+    {
+      "id": "trainers",
+      "tag": "Part four",
+      "h": "For trainers: posting a session and marking attendance",
+      "intro": "<p><b>Only trainers see this.</b> A trainer is anyone your studio has given <b>Training sign-ups</b> with write access (Staff → Team → Quick Permissions, under Education), plus your studio’s admins. With read access only, you can see who has signed up but can’t change anything.</p>",
+      "body": [
+        ["Tap <span class='k'>+ Add training</span>", "It’s at the top of <span class='k'>Training Registration</span>. Give the session a title, date, start and end time and a location. Pick the training it completes in <span class='k'>Which training does this session complete?</span>, or leave it as a one-off."],
+        ["Choose who’s invited", "Leave <span class='k'>Invite ALL staff</span> on, or turn it off to pick roles or name people. Turn on <span class='k'>Add to the class calendar</span> so staff can confirm a seat and check in, then tap <span class='k'>Post</span>."],
+        ["See who’s coming", "Each session lists <span class='k'>Registered</span> with everyone who signed up. Use <span class='k'>Edit</span> to change it, or <span class='k'>Delete</span> to move it to <span class='k'>Archived</span>."],
+        ["Tap <span class='k'>Mark attended</span>", "Do this for each person who came. It goes on their record with a certificate straight away. Tapped the wrong person? Tap <span class='k'>✓ Attended</span> again to undo it."]
+      ],
+      "note": "Sessions put forward by staff wait under Staff → Team → Training &amp; Certs → <span class='k'>Sessions</span> → <span class='k'>Awaiting approval</span>. Approve one, or suggest a different time or place.",
+      "shots": [["img/staff-training-4.webp", "A trainer’s view of a session with Edit and Delete buttons and a Registered list with a Mark attended button", "<b>Trainer view.</b> Only trainers see Edit, Delete and Mark attended."]]
+    }
+  ],
+  "card": { "desc": "Sign up for training, find your certificates, and (for trainers) post sessions and mark who came.", "img": "img/staff-training-1.webp" }
+}

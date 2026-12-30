@@ -1,0 +1,61 @@
+{
+  "slug": "manager-selling",
+  "group": "Managers",
+  "title": "Selling from the staff app: passes, memberships and the shop counter",
+  "short": "Selling passes and shop items",
+  "search": "How managers sell a pass or paid-upfront membership to a student from the staff app, with discounts, staff-only promos, someone else paying, gifts on a chosen day and gift cards, how to ring up shop products at the counter for cash or the card terminal, and where each sale shows up afterwards.",
+  "h1": "Selling from the staff app",
+  "lead": "Sell a pass or membership straight from a student’s page, or ring up shop items at the desk. The app works out tax and fees, takes or records the payment, and files the sale where it belongs.",
+  "must": "<b>Nothing is sold until you press the last button.</b> Filling in the form is safe. A sale only happens when you tap <span class='k'>Sell</span> or <span class='k'>Complete sale</span>, and a card sale only finishes once the card goes through.",
+  "jump": [["open", "Selling a pass"], ["gift", "Someone else paying, or a gift"], ["pay", "Taking the payment"], ["counter", "Shop items at the counter"], ["after", "Where sales show up"]],
+  "heroImg": "img/manager-selling-2.webp",
+  "sections": [
+    { "id": "open", "tag": "Part one", "h": "Selling a pass or membership",
+      "intro": "<p>It starts on the student’s own page.</p>",
+      "body": [
+        ["Open the student", "Tap <span class='k'>Booking</span>, then <span class='k'>Students</span>, and open the student. Go to the <span class='k'>Memberships &amp; Passes</span> tab."],
+        ["Tap <span class='k'>Sell a pass or membership</span>", "It sits under the two <b>Grant</b> buttons. Grant gives something for free; Sell charges for it."],
+        ["Pick <span class='k'>What they’re buying</span>", "You’ll see one-time passes and paid-upfront memberships, including staff-only ones that students can’t buy in the app (a staff-only promo, for example). A membership that renews every month is bought by the student in the app instead."],
+        ["Add a discount or a start date if you need one", "Under <span class='k'>Discount</span>, choose <span class='k'>% off</span> or <span class='k'>$ off</span>, enter the amount, and say why (for example “Christmas promo”). The app won’t sell without a reason. Under <span class='k'>Starts</span>, choose <span class='k'>Today</span> or <span class='k'>On a date</span>."]
+      ],
+      "note": "You need edit access to Students to sell. If you don’t see the Sell button, ask whoever manages permissions at your studio.",
+      "shots": [["img/manager-selling-1.webp", "A student's Memberships and Passes tab with Grant a membership, Grant a pass or package and Sell a pass or membership buttons", "<b>The Sell button.</b> On the student’s Memberships &amp; Passes tab."]] },
+    { "id": "gift", "tag": "Part two", "h": "Someone else paying, or a gift",
+      "intro": "<p>For a partner, a parent or a friend buying it for the student.</p>",
+      "body": [
+        ["Switch on <span class='k'>Someone else is paying</span>", "Enter <span class='k'>Their name</span> and <span class='k'>Their email</span>. The receipt goes to them, not the student."],
+        ["Switch on <span class='k'>It’s a gift</span>", "Fill in <span class='k'>From</span>, pick a <span class='k'>Theme</span> (Christmas, Birthday, Thank you and more) and add <span class='k'>A note for them</span> if you like."],
+        ["Choose <span class='k'>How they get it</span>", "<span class='k'>We email it to them</span> sends the student a gift email. <span class='k'>We’ll print it (no email)</span> gives you a page to print after the sale."],
+        ["Pick the <span class='k'>Gift day</span>", "<span class='k'>Right away</span>, or <span class='k'>On a date</span>. On a date, the email goes at 9am that day and the gift stays a surprise in their app until then. If you didn’t set a start date, it starts on the gift day too, so it can’t be used before they hear about it."]
+      ],
+      "shots": [["img/manager-selling-2.webp", "The Sell a pass or membership form with a 1-year paid-upfront membership chosen, Someone else is paying and It's a gift switched on, and a Christmas theme", "<b>A gift from someone else.</b> Their name and email for the receipt, then the gift details."]] },
+    { "id": "pay", "tag": "Part three", "h": "Taking the payment",
+      "intro": "<p>The total updates as you go: price, discount, tax and any service fee.</p>",
+      "body": [
+        ["Use a gift card first, if they have one", "Type the code under <span class='k'>Gift cards</span> and tap <span class='k'>Apply</span>. It comes off the total, and the rest shows as <span class='k'>Still to pay</span>."],
+        ["Choose <span class='k'>How they’re paying</span>", "<span class='k'>Card on file</span> (shown when the payer has a saved card), <span class='k'>Card over the phone (type it in)</span>, <span class='k'>Email them a pay link</span>, or one of the <span class='k'>Front desk</span> options: E-transfer, Cash, Debit, Credit card (desk machine) or Other."],
+        ["Tap the button", "It reads <span class='k'>Sell · $…</span>, <span class='k'>Next: type the card · $…</span> or <span class='k'>Email the pay link · $…</span>. Over the phone, a card form opens in the popup; type the card they read out. Front desk options record money you’ve already taken at the desk."],
+        ["Pay link sent?", "The sale finishes by itself once they pay. Until then, open Sell on that student again and you’ll see it under <span class='k'>Waiting for payment</span>, where you can copy the link, <span class='k'>Resend</span> it or <span class='k'>Cancel</span> it. A link works for 23 hours."]
+      ],
+      "alert": ["Check before trying again", "If you see an error after tapping Sell, look at the student’s page before you try again, so you don’t sell it twice."],
+      "shots": [["img/manager-selling-3.webp", "The bottom of the sell form showing the gift day, the gift card box, the total with GST and service fee, How they're paying set to Front desk: E-transfer, and the Sell button", "<b>The total and the pay step.</b> Pick how they’re paying, then tap Sell."]] },
+    { "id": "counter", "tag": "Part four", "h": "Shop items at the counter",
+      "intro": "<p>For someone buying shop products at the desk. They don’t need the app.</p>",
+      "body": [
+        ["Open <span class='k'>Sell at the counter</span>", "Tap <span class='k'>Booking</span>, then <span class='k'>Storefronts</span>, then the <span class='k'>Sell at the counter</span> button."],
+        ["Pick the boutique and add items", "If your studio sells at more than one location, choose <span class='k'>Which boutique?</span> first; stock is counted per location. Search or filter by storefront, then tap <span class='k'>Add</span> next to each item. On a phone the product list is below <span class='k'>This sale</span>."],
+        ["Choose <span class='k'>Paid by</span>", "<span class='k'>Cash</span>, or <span class='k'>Card on the terminal</span>. Take the card on your own card machine; the app records the sale but doesn’t run the machine."],
+        ["Tap <span class='k'>Complete sale</span>", "Add a <span class='k'>Buyer name</span> and an email for a receipt if you like (a receipt only goes if that shop has receipt emails on). The app can’t sell more than is in stock."]
+      ],
+      "note": "Front desk staff and anyone with edit access to Storefronts can sell at the counter. Your studio needs the shop switched on.",
+      "shots": [["img/manager-selling-4.webp", "Sell at the counter with a chalk bag and a hair scrunchie in This sale, the total with tax, Paid by set to Card on the terminal, and the Complete sale button", "<b>Counter sale.</b> Items, total, how they paid, then Complete sale."]] },
+    { "id": "after", "tag": "Part five", "h": "Where sales show up",
+      "intro": "<p>Every sale is filed for you.</p>",
+      "body": [
+        ["Pass and membership sales", "The pass appears on the student’s <span class='k'>Memberships &amp; Passes</span> tab and the payment on <span class='k'>Transaction History</span>. It also counts in <span class='k'>Sales &amp; Refunds</span>. The payer gets a receipt by email."],
+        ["Printing a gift", "After a gift sale, tap <span class='k'>Print the gift</span> or <span class='k'>Copy the gift link</span>. The link is also in the receipt email."],
+        ["Counter sales", "They show on <span class='k'>Storefronts</span> → <span class='k'>Orders</span> marked <span class='k'>Bought at the counter</span>, never in the pickup queue. Stock goes down straight away, and the shop owner’s share lands in <span class='k'>Settlement</span>, just like an app sale."]
+      ] }
+  ],
+  "card": { "desc": "Sell passes, memberships and gifts from a student’s page, and ring up shop items at the counter.", "img": "img/manager-selling-2.webp" }
+}

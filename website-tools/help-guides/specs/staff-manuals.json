@@ -1,0 +1,51 @@
+{
+  "slug": "staff-manuals",
+  "group": "Staff",
+  "title": "Manuals: reading your studio’s manuals and policies",
+  "short": "Manuals and policies",
+  "search": "How staff find, search, read, bookmark and favourite their studio’s teaching manuals in the Kronara staff app, keep private notes, and acknowledge studio policies.",
+  "h1": "Manuals",
+  "lead": "Your studio’s teaching manuals live in the staff app, so you can read them on your phone before class. You can search them, bookmark pages, star favourites and keep your own notes.",
+  "must": "<b>You only see manuals for what you teach.</b> If the list is empty or a manual is missing, check Profile → What I Teach, or ask a manager to add the class style.",
+  "jump": [["find", "Finding manuals"], ["read", "Reading a manual"], ["policies", "Policies to acknowledge"]],
+  "heroImg": "img/staff-manuals-1.webp",
+  "sections": [
+    {
+      "id": "find", "tag": "Part one", "h": "Finding manuals",
+      "intro": "<p>Manuals are in the Education part of the Portal.</p>",
+      "body": [
+        ["Open <span class='k'>Manuals</span>", "On a phone, tap <span class='k'>Portal</span> at the bottom, then <span class='k'>☰ Menu</span> → <span class='k'>🎓 Education</span> → <span class='k'>Manuals</span>. Your studio may have given Education its own name."],
+        ["Search", "Type in <span class='k'>Search manuals…</span>. It looks at titles, descriptions and categories."],
+        ["Filter and sort", "Tap a category button such as a class style to see only those manuals, or <span class='k'>All</span> for everything. The list next to the search box sorts <span class='k'>A–Z</span>, <span class='k'>Z–A</span>, <span class='k'>Newest</span> or <span class='k'>Oldest</span>."],
+        ["Star your favourites", "Tap the <span class='k'>☆</span> on a manual to save it. All your starred manuals and videos are together under <span class='k'>Favourites</span>."]
+      ],
+      "note": "Manuals are shared by what you teach. A manual in the “Routines” category is shown to everyone.",
+      "shots": [["img/staff-manuals-1.webp", "The Manuals page on a phone with a search box, sort list, category buttons and a list of manuals with stars", "<b>Manuals.</b> Search, filter by category, and star the ones you use most."]]
+    },
+    {
+      "id": "read", "tag": "Part two", "h": "Reading a manual",
+      "intro": "<p>Tap a manual to open it full screen.</p>",
+      "body": [
+        ["Scroll through the pages", "The bar at the top shows which page you’re on, for example <span class='k'>Page 1/12</span>."],
+        ["Tap <span class='k'>🔖 Bookmark this page</span>", "Your bookmarks show as buttons in the same bar, so you can jump straight back to that page next time. Tap the ✕ on a bookmark to remove it."],
+        ["Keep notes with <span class='k'>📝 Notes</span>", "Opens <span class='k'>My notes</span>. Only you can see them, and they save when you tap away from the box."],
+        ["Watch the videos and lesson plan", "If the manual has videos, pick one from <span class='k'>🎬 Related videos</span>. If it has a lesson plan, tap <span class='k'>📋 Lesson plan</span> to see it week by week."],
+        ["Close it", "Tap <span class='k'>← Back</span> or <span class='k'>✕ Close</span> to go back to the list."]
+      ],
+      "note": "If a manual isn’t a PDF, you’ll see a <span class='k'>Download file</span> button instead of the pages.",
+      "shots": [["img/staff-manuals-2.webp", "A manual open on a phone with Back, Notes and Close buttons, the page count, Bookmark this page, the manual page and a My notes box below", "<b>Reading a manual.</b> Bookmark pages and keep private notes."]]
+    },
+    {
+      "id": "policies", "tag": "Part three", "h": "Policies to acknowledge",
+      "intro": "<p>Manuals don’t need signing. Studio policies do. They’re in your Profile, not in Education.</p>",
+      "body": [
+        ["Open <span class='k'>Policies</span>", "Tap your photo at the top right to open your Profile, go to <span class='k'>My Info</span> and tap <span class='k'>Policies</span>."],
+        ["Find the ones waiting for you", "A policy you haven’t signed has an orange edge and says <span class='k'>Needs acknowledgment</span>. Tap <span class='k'>📄 View PDF</span> to read the full document if there is one."],
+        ["Tap <span class='k'>Read & Acknowledge</span>", "Type your full name to confirm you’ve read and understood it, then tap <span class='k'>Acknowledge</span>. It changes to <span class='k'>✓ Acknowledged</span>."]
+      ],
+      "note": "Once you acknowledge a policy it stays acknowledged. Your studio can see who has signed each one.",
+      "shots": [["img/staff-manuals-3.webp", "The Policies page in Profile showing one policy marked Needs acknowledgment with View PDF and Read and Acknowledge buttons, and one marked Acknowledged", "<b>Policies.</b> Read it, type your name, and it’s marked Acknowledged."]]
+    }
+  ],
+  "card": { "desc": "Find, search and read your studio’s manuals, bookmark pages, keep notes and sign policies.", "img": "img/staff-manuals-1.webp" }
+}

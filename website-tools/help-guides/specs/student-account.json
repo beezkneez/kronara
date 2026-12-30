@@ -1,0 +1,73 @@
+{
+  "slug": "student-account",
+  "group": "Students",
+  "title": "Your account in the booking app",
+  "short": "Your account and settings",
+  "search": "How to find your account menu in the booking app, change your password, sign in with a code, add an emergency contact and health form, sign the waiver, add your children and change the text size.",
+  "h1": "Your account",
+  "lead": "Everything about you lives behind your picture at the top of the booking app: your details, your password, your emergency contact, your family and more. Here’s where each thing is.",
+  "must": "<b>Use your full legal name.</b> Your studio may ask you to sign the waiver with the exact full legal name on your account. If the names don’t match, the waiver won’t go through, so set it right in <span class='k'>About you</span> first.",
+  "jump": [["menu", "Your account menu"], ["signin", "Password and sign-in"], ["health", "Emergency and health"], ["waiver", "Signing the waiver"], ["family", "Family"]],
+  "heroImg": "img/student-account-1.webp",
+  "sections": [
+    {
+      "id": "menu", "tag": "Part one", "h": "Your account menu",
+      "intro": "<p>One tap on your picture opens everything about your account.</p>",
+      "body": [
+        ["Tap your picture", "Your photo (or your first initial, if you haven’t added one) is at the top right of the screen, with a small arrow under it. Tap it to open your account menu."],
+        ["Pick a page", "You’ll see <span class='k'>About you</span>, <span class='k'>Sign-in &amp; security</span>, <span class='k'>Emergency &amp; health</span>, <span class='k'>Memberships &amp; Passes</span>, <span class='k'>My calendar</span>, <span class='k'>Referrals</span>, <span class='k'>Payments &amp; wallet</span>, <span class='k'>Family</span> and <span class='k'>Notifications &amp; preferences</span>. Tap one to open it."],
+        ["Update <span class='k'>About you</span>", "Your <b>full legal name</b> (first and last, as on your ID), a <b>preferred name</b> if you go by something else, your phone, birthday and pronouns. Instructors and other students see your preferred name; your legal name stays on receipts and waivers. Tap <span class='k'>Save</span> when you’re done."],
+        ["Make the text bigger or smaller", "At the bottom of the menu, next to <span class='k'>Text size</span>, tap <span class='k'>A+</span> for larger text or <span class='k'>A−</span> for smaller. It changes right away."]
+      ],
+      "note": "Your studio may turn the Referrals page off. If you don’t see it, they aren’t running referrals.",
+      "shots": [["img/student-account-1.webp", "The account menu open under the picture at the top right, listing About you, Sign-in and security, Emergency and health, Family and more, with Text size and Log out at the bottom", "<b>Your account menu.</b> Tap your picture to open it."]]
+    },
+    {
+      "id": "signin", "tag": "Part two", "h": "Password and sign-in",
+      "intro": "<p>Change your email, set a short username, or pick a new password.</p>",
+      "body": [
+        ["Open <span class='k'>Sign-in &amp; security</span>", "Tap your picture, then <span class='k'>Sign-in &amp; security</span>."],
+        ["Change your password", "Under <span class='k'>Change password</span>, type your current password, then your new one twice. It needs at least 8 characters, with a capital letter, a number and a symbol. Tap <span class='k'>Update password</span>. If you signed in with Google and never set a password, leave the current password box empty."],
+        ["Optional: a login username", "Type something short under <span class='k'>Login username</span> and tap <span class='k'>Save username</span>. You can then sign in with it instead of your email. It’s not the name other students see in Community."],
+        ["Forgot your password? Sign in with a code", "On the sign-in screen, type your email or username, then tap <span class='k'>Email me a code</span> (or <span class='k'>Text me a code</span>). Type the 6 digits under <span class='k'>Sign-in code</span> and tap <span class='k'>Sign in with code</span>. A code works once, for 10 minutes. You can also tap <span class='k'>Forgot password?</span> to set a new one."]
+      ],
+      "note": "Your studio chooses whether sign-in codes are offered. Codes by text only show if your studio has texting set up.",
+      "shots": [["img/student-account-2.webp", "The Sign-in and security page with the login username box and the Change password section: current password, new password and confirm boxes, and the Update password button", "<b>Sign-in &amp; security.</b> Change your password here."]]
+    },
+    {
+      "id": "health", "tag": "Part three", "h": "Emergency contact and health form",
+      "intro": "<p>Your studio needs to know who to call, and may ask about your health before your first class.</p>",
+      "body": [
+        ["Open <span class='k'>Emergency &amp; health</span>", "Tap your picture, then <span class='k'>Emergency &amp; health</span>."],
+        ["Add your emergency contact", "Fill in <span class='k'>Emergency contact name</span>, <span class='k'>Emergency contact phone</span> and, if you like, <span class='k'>Relationship</span>. Tap <span class='k'>Save</span>."],
+        ["Fill in the health form", "Tap <span class='k'>Open Par-Q form</span> to answer the short health questionnaire. You can open it again later to update your answers."]
+      ],
+      "note": "If anything your studio needs is missing when you book, a <span class='k'>Before your first class</span> box asks for it. You only do it once."
+    },
+    {
+      "id": "waiver", "tag": "Part four", "h": "Signing the waiver",
+      "intro": "<p>Most studios ask you to sign a waiver once, before your first class.</p>",
+      "body": [
+        ["It opens by itself", "When a waiver is needed, it pops up as you book (titled <span class='k'>Please sign to continue</span>). Read it through."],
+        ["Tick to agree", "Tick <span class='k'>I have read and agree to the terms above.</span> You can also untick the photo and video box if you’d rather not be in the studio’s photos."],
+        ["Sign", "Choose <span class='k'>Draw</span> to sign with your finger, or <span class='k'>Type</span> to type it. Then type your name in <span class='k'>Full legal name</span>."],
+        ["Use the name on your account", "If your studio has this turned on, the name must match the full legal name on your account, shown just above the box. If it isn’t right, tap <span class='k'>Fix it in Profile</span>, correct it, and come back."],
+        ["Tap <span class='k'>Sign &amp; continue</span>", "Your booking carries on where you left off."]
+      ],
+      "shots": [["img/student-account-3.webp", "The Please sign to continue waiver box with the agree tick, the Draw and Type tabs, a typed signature, the note naming the legal name on the account, and the Sign and continue button", "<b>The waiver.</b> Sign with the full legal name on your account."]]
+    },
+    {
+      "id": "family", "tag": "Part five", "h": "Family: booking for your children",
+      "intro": "<p>Add your kids once, then book them into classes that allow children.</p>",
+      "body": [
+        ["Open <span class='k'>Family</span>", "Tap your picture, then <span class='k'>Family</span>."],
+        ["Tap <span class='k'>Add a child</span>", "Enter your child’s full legal name and date of birth. Add their own email only if they have one (they’ll be copied on updates about them). Tap <span class='k'>Save</span>."],
+        ["Sign their waiver", "Your studio may ask you to sign your child’s waiver right away or when you first book them. You sign it with <b>your own</b> full legal name, as their parent or guardian."],
+        ["Book for them", "On the schedule, pick your child in the <span class='k'>Book for:</span> list, then book as usual. Set it back to <span class='k'>Book for: myself</span> to book your own classes."]
+      ],
+      "note": "Emails about your children still come to you. Once a child turns 18, a <span class='k'>Convert to independent account</span> button lets them have their own account.",
+      "shots": [["img/student-account-4.webp", "The Add a child box with fields for the child's full legal name, date of birth and optional email, and Cancel and Save buttons", "<b>Add a child.</b> Then pick them in Book for."]]
+    }
+  ],
+  "card": { "desc": "Your account menu, password and sign-in codes, emergency contact, waivers, family and text size.", "img": "img/student-account-1.webp" }
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "staff-onboarding",
+  "group": "Staff",
+  "title": "Your onboarding checklist: getting set up as new staff",
+  "short": "Your onboarding checklist",
+  "search": "How the new staff onboarding checklist works: where to find it, what the items are, which ones tick themselves and which a manager ticks for you.",
+  "h1": "Your onboarding checklist",
+  "lead": "When you join, your studio gives you a checklist of things to set up: your profile, your paperwork and your first steps. Most items tick themselves the moment you do them.",
+  "must": "<b>You can’t tick items yourself.</b> An item either ticks itself when you really do it, or a manager ticks it for you. If an item won’t tick, go and do the thing it asks for. Tapping it won’t work.",
+  "jump": [["find", "Find it"], ["auto", "Items that tick themselves"], ["manager", "Items a manager ticks"], ["dates", "Due dates and reminders"]],
+  "heroImg": "img/staff-onboarding-1.webp",
+  "sections": [
+    { "id": "find", "tag": "Part one", "h": "Finding your checklist",
+      "intro": "<p>Your checklist lives in the Portal. Your studio picks what’s on it, so yours may look a little different.</p>",
+      "body": [
+        ["Tap <span class='k'>Portal</span>", "It’s on the bar at the bottom of the staff app."],
+        ["Open <span class='k'>My Info</span> → <span class='k'>Checklist</span>", "Use the <span class='k'>☰ Menu</span> button to open the menu on a phone. You’ll see <b>My Onboarding Checklists</b>, with a percentage and a progress bar."],
+        ["Read it from top to bottom", "Items are grouped under headings like <b>Your profile</b>, <b>Paperwork</b> and <b>Getting started</b>. Each one says how it gets ticked."],
+        ["Sign any policies at the top", "If your studio has policies for you to sign, they show first under <span class='k'>Policies to Acknowledge</span>. Tap <span class='k'>Read &amp; Acknowledge</span> and type your full name to sign."]
+      ],
+      "note": "Your studio may also show a short <b>Finish setting up</b> list on your Home screen, with the things you can do yourself. <span class='k'>See your whole checklist ›</span> takes you back here.",
+      "shots": [["img/staff-onboarding-1.webp", "My Onboarding Checklists in the Portal: a checklist at 11% with profile items, each with a due date, the line Ticks itself when you… and a Do it now button", "<b>Your checklist.</b> Each item shows its due date and how it gets ticked."]] },
+    { "id": "auto", "tag": "Part two", "h": "Items that tick themselves",
+      "intro": "<p>Most items are linked to something in the app. Do that thing and the item ticks on its own, usually within a few minutes.</p>",
+      "body": [
+        ["Read the grey line under the item", "It tells you what to do, for example <b>Ticks itself when you add your phone number.</b>"],
+        ["Tap <span class='k'>Do it now →</span>", "It takes you straight to the right place in the app: your profile, <b>Contract</b>, <b>Tax &amp; Banking</b>, <b>Policies</b>, <b>Training &amp; Certs</b>, staff chat and so on."],
+        ["Do the thing", "Add the photo, sign the contract, send in your tax and banking info, upload your certificate. Then come back: the item shows a locked tick."],
+        ["Training items: tap <span class='k'>I’ve done this ✓</span>", "Some training items have this button. Tapping it puts the training on your record, and the item ticks."]
+      ],
+      "note": "Common items that tick themselves: profile photo, bio, phone number, birthday, emergency contact, changing your temporary password, turning on notifications, signing your contract, tax and banking info, every policy acknowledged, the Employee Handbook, a First Aid certificate, your first staff chat message and ordering business cards. Some, like <b>Finish your shadow shifts</b>, <b>Teach your first class</b> or <b>Finish your probation hours</b>, tick themselves later as you work. Those don’t have a button.",
+      "shots": [] },
+    { "id": "manager", "tag": "Part three", "h": "Items a manager ticks",
+      "intro": "<p>Some things can’t be checked by the app, like a studio tour or getting your keys. A manager ticks those for you.</p>",
+      "body": [
+        ["Look for <b>A manager ticks this off for you.</b>", "That line means there is nothing to tap. Do the thing with your manager."],
+        ["Remind your manager if it’s done", "Once they tick it, you’ll see a tick and who ticked it, with the date."],
+        ["Look for N/A", "If an item doesn’t apply to you, a manager can mark it <b>N/A</b>. It greys out and no longer counts toward your percentage."]
+      ],
+      "shots": [["img/staff-onboarding-2.webp", "The Getting started part of the checklist: a studio tour item that says A manager ticks this off for you, items that tick themselves, and two finished items with a locked tick and by system", "<b>Getting started.</b> Finished items are crossed out with a locked tick."]] },
+    { "id": "dates", "tag": "Part four", "h": "Due dates and reminders",
+      "intro": "<p>Items can have a due date, counted from your start date.</p>",
+      "body": [
+        ["Check the <b>Due</b> label", "It’s next to the item’s name. Overdue items are counted at the top of the checklist."],
+        ["Watch for a push notification", "On the day an item is due, or if it’s overdue, the staff app sends you a push: <b>Onboarding item due today</b> or <b>Onboarding item overdue</b>. Tap it to open your checklist."],
+        ["Turn it off if you like", "Go to your profile → <span class='k'>Alerts</span> and switch off <span class='k'>Onboarding due dates</span>."]
+      ],
+      "note": "If an item is a week overdue, the people your studio chose may be told, so they can help you finish it.",
+      "shots": [] }
+  ],
+  "card": { "desc": "What’s on your new staff checklist, which items tick themselves and which a manager ticks.", "img": "img/staff-onboarding-1.webp" }
+}

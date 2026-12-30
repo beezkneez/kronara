@@ -1,0 +1,59 @@
+{
+  "slug": "staff-storefront",
+  "group": "Staff",
+  "title": "Your own store: asking for it and setting it up",
+  "short": "Your own store",
+  "search": "How staff ask for their own store in the studio app, set it up with products, prices and photos while it waits for approval, see how they get paid, and handle orders and pickup.",
+  "h1": "Your own store",
+  "lead": "Sell what you make or source to students in the booking app. Ask for a store, set it up straight away, and it goes live once your studio approves it.",
+  "must": "<b>Students see nothing until your studio approves the store.</b> You can add products and switch them to Public while you wait; they appear the moment it’s approved.",
+  "jump": [["ask", "Asking for a store"], ["guide", "Getting started"], ["products", "Adding products"], ["paid", "Getting paid and alerts"], ["orders", "Orders and pickup"]],
+  "heroImg": "img/staff-storefront-1.webp",
+  "sections": [
+    { "id": "ask", "tag": "Part one", "h": "Asking for a store",
+      "intro": "<p>It starts on Booking → My Store.</p>",
+      "body": [
+        ["Open <span class='k'>My Store</span>", "Tap <span class='k'>Booking</span>, then <span class='k'>My Store</span> in the menu. If you don’t have a store yet, you’ll see the <span class='k'>Open your own store</span> card."],
+        ["Name it and say what you’ll sell", "Fill in <span class='k'>Store name</span> and, in a line or two, <span class='k'>What you’ll sell</span> (what it is and roughly what it costs)."],
+        ["Tap <span class='k'>Ask for my store</span>", "The people who look after storefronts get a notification. Your store is created right away with a <span class='k'>Waiting for approval</span> note at the top."],
+        ["If it isn’t approved", "You’ll see <span class='k'>Not approved yet</span> with the studio’s reason. Make the changes, then tap <span class='k'>Ask again</span>."]
+      ],
+      "note": "One store per person. If you don’t see the card, your studio has store requests or the shop switched off, or you don’t have the Booking area; ask a manager. If you see <span class='k'>You don’t have a store</span> instead, your studio sets stores up itself.",
+      "shots": [["img/staff-storefront-1.webp", "My Store page with the Open your own store card: store name, what you'll sell and the Ask for my store button", "<b>Ask for your store.</b> A name and a line about what you’ll sell."]] },
+    { "id": "guide", "tag": "Part two", "h": "The Getting started list",
+      "intro": "<p>My Store opens with a checklist that ticks itself as you go. You can’t tick a step by hand.</p>",
+      "body": [
+        ["Follow the six steps", "<span class='k'>Ask for your store</span>, <span class='k'>Add your first product</span>, <span class='k'>Add a photo</span>, <span class='k'>Switch a product to Public</span>, <span class='k'>Check how you’re paid and your alerts</span>, and <span class='k'>Approved by the studio</span>."],
+        ["Tap a step to open it", "Each one has a short how-to and a button that takes you to the right place, like <span class='k'>Add product</span> or <span class='k'>Open Settings</span>. The next step to do opens by itself."],
+        ["See it as students will", "Tap <span class='k'>Preview my store</span> to see your Public products the way students see them."],
+        ["Hide it when you’re done", "Tap <span class='k'>Hide this guide</span>. The <span class='k'>How my store works</span> link at the top brings it back."]
+      ],
+      "shots": [["img/staff-storefront-2.webp", "My Store waiting for approval, with the Getting started checklist showing 2 of 6 steps done", "<b>Getting started.</b> Steps tick themselves from what you’ve actually done."]] },
+    { "id": "products", "tag": "Part three", "h": "Adding products, prices and photos",
+      "intro": "<p>Everything is on the <span class='k'>Products</span> tab.</p>",
+      "body": [
+        ["Tap <span class='k'>Add product</span>", "Fill in <span class='k'>Product name</span>, <span class='k'>Category</span>, <span class='k'>Pickup location</span>, <span class='k'>Price (CAD)</span> and <span class='k'>Quantity</span>. <span class='k'>Your split on one sale</span> shows what the buyer pays and what you receive."],
+        ["Leave <span class='k'>Track inventory</span> on", "The product then stops selling when you run out. For sizes or colours, switch on <span class='k'>Comes in different options</span>; each combination gets its own stock."],
+        ["Save, then add photos", "Tap <span class='k'>Save product</span>, then <span class='k'>Upload image</span>. You can add up to 6 photos per product."],
+        ["Switch on <span class='k'>Public</span>", "Only Public products show to students, so check the price and photos first."]
+      ],
+      "shots": [["img/staff-storefront-3.webp", "Add product form with name, category, pickup location, price, the split on one sale, quantity, Track inventory and Public switches", "<b>Add a product.</b> The split updates as you type the price."]] },
+    { "id": "paid", "tag": "Part four", "h": "Getting paid and your alerts",
+      "intro": "<p>Your studio sets your commission and how you’re paid when it approves your store.</p>",
+      "body": [
+        ["Check <span class='k'>Tax &amp; Fees</span>", "It shows the GST added at checkout, the card fee (or <b>paid by the buyer</b>), the studio’s commission and your share."],
+        ["See how you’re paid", "Under <span class='k'>Settings</span> → <span class='k'>Payouts</span>: with your payroll pay, by direct deposit, or by e-Transfer. Your studio sets this; ask them if you’d like it changed."],
+        ["Choose your alerts", "In <span class='k'>Settings</span>, pick <span class='k'>Push</span> and <span class='k'>Email</span> for <span class='k'>New sale</span>, <span class='k'>Low stock</span> and <span class='k'>Questions from students</span>, then tap <span class='k'>Save settings</span>. That ticks the step in Getting started."],
+        ["Track your money", "<span class='k'>Sales &amp; payouts</span> lists every sale, what you earn on it and whether it has been paid out yet."]
+      ],
+      "shots": [["img/staff-storefront-4.webp", "My Store Settings tab with Push and Email switches for New sale, Low stock and Questions from students", "<b>Settings.</b> Your alerts, buyer receipts and pickup wording."]] },
+    { "id": "orders", "tag": "Part five", "h": "Orders, questions and pickup",
+      "intro": "<p>Buyers pay in the booking app and collect in person.</p>",
+      "body": [
+        ["Keep your stock at the pickup spot", "Buyers collect from the store’s pickup location. Keep your items there, labelled. You can add your own <span class='k'>Pickup instructions</span> in Settings, or leave it blank to use the studio’s wording."],
+        ["Mark an order ready", "In <span class='k'>Sales &amp; payouts</span>, change the order’s pickup from <span class='k'>Awaiting</span> to <span class='k'>Ready</span>. The buyer gets a ready-for-pickup notification. Set it to <span class='k'>Picked up</span> once it’s collected."],
+        ["Answer questions", "Students ask from your shop in the booking app. Answer on the <span class='k'>Questions</span> tab; your answer goes back to them by notification and email."]
+      ] }
+  ],
+  "card": { "desc": "Ask for your own store, set up products and photos, and handle orders and pickup.", "img": "img/staff-storefront-2.webp" }
+}

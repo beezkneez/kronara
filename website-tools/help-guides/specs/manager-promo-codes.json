@@ -1,0 +1,51 @@
+{
+  "slug": "manager-promo-codes",
+  "group": "Managers",
+  "title": "Promo codes: making codes, staff codes and the Check page",
+  "short": "Promo codes for managers",
+  "search": "How managers create promo codes in the Kronara staff app: percent or dollar off, which items a code works on, use limits and end dates, staff codes and bonuses, legacy code templates, and reviewing flagged code uses on the Check tab.",
+  "h1": "Promo codes",
+  "lead": "Make discount codes for memberships, passes, courses and event tickets. Link a code to a staff member to give them their own code, and pay them a bonus when it’s used if you like.",
+  "must": "<b>With “Apply to all products” off, a code works only on the items you tick.</b> Anywhere else it’s refused at checkout: no discount and no bonus.",
+  "jump": [["create", "Making a code"], ["items", "What a code works on"], ["staff", "Staff codes and templates"], ["check", "The Check tab"]],
+  "heroImg": "img/manager-promo-codes-1.webp",
+  "sections": [
+    { "id": "create", "tag": "Part one", "h": "Making a code",
+      "intro": "<p>Only people with the Promo Codes part of Booking in their role can open this page.</p>",
+      "body": [
+        ["Open <span class='k'>Booking</span>, then <span class='k'>Promo Codes</span>", "It’s in the side menu under <b>Sell &amp; Promote</b>. The page opens on <span class='k'>➕ Create</span>."],
+        ["Type the <span class='k'>Code</span> and pick a <span class='k'>Type</span>", "Choose <b>% off</b> or <b>$ off</b>, then the amount. This is the fallback discount for any ticked item that doesn’t set its own."],
+        ["Set the limits", "<span class='k'>Max uses</span> takes a total <b>per promo</b> and a limit <b>per person</b>. Leave them blank for no limit. Add a <span class='k'>Valid until</span> date if the code should stop."],
+        ["Check <span class='k'>Active</span> and <span class='k'>Once per item, per person</span>", "Turn <b>Active</b> off to pause a code without deleting it. <b>Once per item</b> stops someone using the code twice on the same course, pass or membership."],
+        ["Tap <span class='k'>Add code</span>", "It appears under <span class='k'>📋 List</span>, where you can <span class='k'>Edit</span> it or <span class='k'>Duplicate</span> it to start a new code with the same setup."]
+      ],
+      "shots": [["img/manager-promo-codes-1.webp", "The Add a promo code form filled in with SPRING20, 20% off, 50 uses and 1 per person", "<b>Add a promo code.</b> The tabs along the top lead to everything else."]] },
+    { "id": "items", "tag": "Part two", "h": "What a code works on",
+      "body": [
+        ["Decide on <span class='k'>Apply to all products</span>", "On: the code works on everything. Off: it works <b>only</b> on the items you tick below, and a green note tells you how many."],
+        ["Tick the items", "Use the tabs (<b>Memberships</b>, <b>Classes</b>, <b>Products</b>, <b>Events</b>) or the search box. Each ticked item can have its own <b>discount</b>, and its own staff bonus in the <b>pays $</b> box."],
+        ["Read the note on memberships", "On a membership, the discount comes off the <b>first payment only</b>. The app spells out what that means for that plan, so “half off the first month” on a two-week plan is 100% here."],
+        ["Optional: <span class='k'>Membership choice discount</span>", "Lets the buyer pick one perk on chosen memberships: money off their second payment, or a free month later on."]
+      ],
+      "shots": [["img/manager-promo-codes-2.webp", "Apply to all products turned off, with two memberships ticked and the first-payment note", "<b>Items this code works on.</b> Blank boxes use the code’s own discount."]] },
+    { "id": "staff", "tag": "Part three", "h": "Staff codes and templates",
+      "intro": "<p>A staff code is a normal code with a staff member in <span class='k'>Linked staff</span>.</p>",
+      "body": [
+        ["Link a staff member", "Type their name in <span class='k'>Linked staff</span>. Turn on <span class='k'>Pay staff a bonus when used</span> to add a set amount to their payroll each time it’s used."],
+        ["Give everyone a code at once with <span class='k'>📐 Templates</span>", "A template is a saved setup with no code of its own. Tap <span class='k'>Apply to staff…</span>, pick people, then <span class='k'>Apply</span>. Each person gets a code named after their first name."],
+        ["Keep old codes working with legacy templates", "If your studio had codes like NAME15 or NAME25, make a template with <span class='k'>Legacy code</span> on and an <span class='k'>Ending</span> (for example 15). When you apply another template, turn on <span class='k'>Include legacy promo codes</span> to add those for each person too."],
+        ["Fill in the gaps", "<span class='k'>🎁 Give codes to staff without one…</span> on the List or Templates tab hands codes to anyone still missing one."]
+      ],
+      "note": "<span class='k'>💸 Bonuses</span> shows pending staff bonuses, which go to payroll after their pay period ends. <span class='k'>🏆 Leaderboard</span> shows code use counts only.",
+      "shots": [["img/manager-promo-codes-3.webp", "The Apply Instructor to staff box with two staff picked and Include legacy promo codes on", "<b>Apply a template.</b> Legacy codes come along when the switch is on."]] },
+    { "id": "check", "tag": "Part four", "h": "The Check tab",
+      "intro": "<p>Staff code uses that look wrong are flagged here. <b>Nothing is blocked</b>: the student still got the discount.</p>",
+      "body": [
+        ["Open <span class='k'>🚩 Check</span>", "The tab shows a count when something needs a look. It covers the last year."],
+        ["Read why it was flagged", "Each entry shows the student, the code, the item, whose code it was and how much came off. The red line says why: they’d <b>already used a staff code on this</b>, or <b>had already taken this course</b> (here or in imported class history)."],
+        ["Sort it out, then tap <span class='k'>Looks fine</span>", "Talk to the student or staff member if you need to. <span class='k'>Looks fine</span> clears the flag. When it’s empty you’ll see <b>Nothing to check</b>."]
+      ],
+      "shots": [["img/manager-promo-codes-4.webp", "The Check tab with two flagged code uses and Looks fine buttons", "<b>Flagged, not blocked.</b> Example entries shown."]] }
+  ],
+  "card": { "desc": "Make % or $ off codes, choose what they work on, give staff their own codes, and review flagged uses.", "img": "img/manager-promo-codes-1.webp" }
+}

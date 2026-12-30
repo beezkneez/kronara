@@ -1,0 +1,73 @@
+{
+  "slug": "student-passes-memberships",
+  "group": "Students",
+  "title": "Buying passes and memberships in the booking app",
+  "short": "Passes, packages and memberships",
+  "search": "How to buy a class pass, package or membership in your studio's booking app, use a promo code at checkout, see what you have, and pause or cancel a membership.",
+  "h1": "Passes and memberships",
+  "lead": "Buy a pass, package or membership right in the booking app, then keep an eye on your credits, your next payment and any pause from one page.",
+  "must": "<b>The price on the list is before tax and fees.</b> A pass shows its price with <span class='k'>+ GST/fees</span> after it. The exact total, with GST and the service fee added, shows before you pay.",
+  "jump": [["buy", "Buying"], ["checkout", "Checkout and promo codes"], ["mine", "What you have"], ["pause", "Pausing"], ["cancel", "Cancelling"]],
+  "heroImg": "img/student-passes-memberships-1.webp",
+  "sections": [
+    {
+      "id": "buy", "tag": "Part one", "h": "Picking a pass or membership",
+      "intro": "<p>Everything your studio sells online is on one page.</p>",
+      "body": [
+        ["Tap <span class='k'>Buy</span>", "It’s in the bar at the bottom of the app. In the menu it’s under <b>Buy</b> → <span class='k'>Passes/Memberships</span>."],
+        ["Narrow the list if you like", "Tap <span class='k'>Memberships</span> or <span class='k'>Passes</span> at the top. Anything your studio wants you to see first sits under <span class='k'>Featured</span>."],
+        ["Read the price", "Each card shows the price as the studio set it, with <span class='k'>+ GST/fees</span> after it (or just <span class='k'>+ GST</span> or <span class='k'>+ fees</span>). A membership also shows how often it’s paid, for example <b>/ month</b>."],
+        ["Tap <span class='k'>Buy</span> on the one you want", "A box opens with the full description. If the studio added important info, tick <span class='k'>I’ve read this</span>. <span class='k'>Total today</span> shows the real amount, with the service fee and GST spelled out. Then tap <span class='k'>Continue to checkout →</span>."]
+      ],
+      "note": "A pass that says <b>Already bought</b> can only be bought once (or a set number of times) per student.",
+      "shots": [["img/student-passes-memberships-1.webp", "The Buy page in the booking app, filtered to Passes, showing a 10 class pass at $250.00 + GST/fees with a Buy button", "<b>The Buy tab.</b> Prices show before GST and fees."]]
+    },
+    {
+      "id": "checkout", "tag": "Part two", "h": "Checkout and promo codes",
+      "intro": "<p>The second step, <b>Review your order</b>, is where discounts come off and you pay.</p>",
+      "body": [
+        ["Add a promo code", "Under <span class='k'>Discounts</span>, type it in <span class='k'>Promo code</span> and tap <span class='k'>Apply</span>. The discount shows as its own line in the total. A code only works on what the studio set it up for."],
+        ["Use your wallet or a gift card", "If you have money in your wallet, the <span class='k'>Use store credit</span> switch spends it first. You can also type a <span class='k'>Gift card code</span>, or tap <span class='k'>Apply</span> next to a gift card already on your account."],
+        ["Check the total", "You’ll see <span class='k'>Subtotal</span>, any promo, the <span class='k'>Service fee</span>, <span class='k'>GST</span> and what your wallet paid, then <span class='k'>You pay today</span>. <span class='k'>Pay with</span> shows the card that will be charged."],
+        ["Agree and pay", "Read the refund policy or agreement if there is one, tick <span class='k'>I understand what I am purchasing…</span>, then tap <span class='k'>Pay</span>. With no card saved yet, the button says <span class='k'>Add card and pay</span>."]
+      ],
+      "note": "Some memberships offer extra choices here: a later start date, or paying future payments from your bank account. Your studio decides which ones show.",
+      "shots": [["img/student-passes-memberships-3.webp", "The Review your order step with Promo code and Gift card code boxes, a Use store credit switch, and a total listing subtotal, service fee, GST and You pay today", "<b>Review your order.</b> Promo codes, gift cards and wallet money all come off here."]]
+    },
+    {
+      "id": "mine", "tag": "Part three", "h": "Seeing what you have and your renewals",
+      "intro": "<p>Your memberships and passes live on their own page.</p>",
+      "body": [
+        ["Open <span class='k'>Memberships &amp; Passes</span>", "Tap your photo at the top, then <span class='k'>Memberships &amp; Passes</span>."],
+        ["Check a membership", "Each one shows <b>Next payment</b>, the amount and the date, with the GST and service fee inside it. The tag on the right shows <b>Unlimited</b> or how many credits are left."],
+        ["Check a pass or package", "Under <span class='k'>Passes &amp; packages</span> you see the credits left and when it expires. Old ones are behind <span class='k'>Show previous passes &amp; memberships</span>."],
+        ["Let it renew", "A membership renews by itself on its payment date, on your card on file. If a payment doesn’t go through, the card says so in red with a <span class='k'>Pay now</span> button."]
+      ],
+      "note": "Some passes can be refunded in the app for a short time after you buy them. When yours can, it shows <b>Refundable until</b> a date and a <span class='k'>Refund this pass</span> button.",
+      "shots": [["img/student-passes-memberships-4.webp", "The Memberships and Passes page showing a monthly membership with its next payment, a Request a pause button, a free pause days line and a Cancel my membership button", "<b>Memberships &amp; Passes.</b> Next payment, pauses and cancelling, all on the card. Sample membership shown."]]
+    },
+    {
+      "id": "pause", "tag": "Part four", "h": "Pausing a membership",
+      "intro": "<p>Going away? You can ask to pause a membership. Your studio decides which memberships can be paused, so you may not see the button.</p>",
+      "body": [
+        ["Tap <span class='k'>Request a pause</span>", "It’s on your membership in <span class='k'>Memberships &amp; Passes</span>."],
+        ["Pick your dates", "Choose the <span class='k'>First day of the pause</span>, then either <span class='k'>How long</span> (in weeks or days) or the <span class='k'>Last day of the pause</span>. The box works out when you’re back."],
+        ["Check the price", "Each year includes some free pause days. Beyond those, it’s a weekly fee plus taxes and fees. The box shows exactly how many free days you’d use and what each paid week costs. Each paid week is charged on its own first day."],
+        ["Send it", "Tap <span class='k'>Send request</span>. It shows as waiting until the studio approves, and <span class='k'>Withdraw request</span> takes it back. If your studio doesn’t need to approve pauses, the button says <span class='k'>Pause my membership</span> instead."]
+      ],
+      "note": "Before it starts you can tap <span class='k'>Cancel this pause</span>. While paused, <span class='k'>End my pause</span> brings your membership back straight away, and paid weeks that haven’t started aren’t charged. Tap the <b>Pauses</b> line to see your free days and past pauses.",
+      "shots": [["img/student-passes-memberships-2.webp", "The Request a pause box with first day, how long in weeks, last day, and a summary showing 28 free days then one paid week and the date it is charged", "<b>Request a pause.</b> The price shows before you send it."]]
+    },
+    {
+      "id": "cancel", "tag": "Part five", "h": "Cancelling a membership",
+      "intro": "<p>You can only cancel in the app if your studio has allowed it for that membership.</p>",
+      "body": [
+        ["Tap <span class='k'>Cancel my membership</span>", "It’s at the bottom of the membership’s card in <span class='k'>Memberships &amp; Passes</span>."],
+        ["Read what happens", "The box shows how much notice the membership needs, which payments are still taken, and the day it ends. You can keep booking until then."],
+        ["Confirm", "Tap <span class='k'>Yes, cancel it</span>, or <span class='k'>Keep it</span> to back out. Changed your mind later? Tap <span class='k'>Keep my membership</span> any time before the end date."]
+      ],
+      "alert": ["No cancel button?", "There isn’t one during a commitment term, or on a membership your studio hasn’t opened to this. Contact your studio and they’ll cancel it for you under their policy."]
+    }
+  ],
+  "card": { "desc": "Buy a pass or membership, use a promo code, and pause or cancel a membership.", "img": "img/student-passes-memberships-1.webp" }
+}

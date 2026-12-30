@@ -1,0 +1,61 @@
+{
+  "slug": "manager-add-classes",
+  "group": "Managers",
+  "title": "Adding classes and courses to the schedule",
+  "short": "Adding classes to the schedule",
+  "search": "How managers add a one-off class, a repeating class or a multi-week course to the studio schedule, choose the class type, instructor, room, capacity and price, then edit, move or cancel a class, and check class setup for warnings.",
+  "h1": "Adding classes to the schedule",
+  "lead": "Every class on the schedule is made from a class type. Pick what you’re adding, fill in when, where and who, preview the dates, and it’s on the calendar for students to book.",
+  "must": "<b>Nothing is added until you tap <span class='k'>Submit &amp; add to calendar</span>.</b> <span class='k'>Preview dates →</span> only shows you the dates first.",
+  "jump": [["start", "Starting a new class"], ["details", "Who, when and where"], ["repeat", "Repeats, courses and price"], ["change", "Editing, moving and cancelling"], ["check", "Class setup check"]],
+  "heroImg": "img/manager-add-classes-2.webp",
+  "sections": [
+    { "id": "start", "tag": "Part one", "h": "Starting a new class",
+      "intro": "<p>Go to <span class='k'>Booking</span> → <span class='k'>Schedule</span>.</p>",
+      "body": [
+        ["Tap <span class='k'>➕ Add New class</span>", "You’ll see <span class='k'>What are you adding?</span>"],
+        ["Pick the kind", "<span class='k'>Drop-in class</span> for classes students book one at a time, <span class='k'>Course / Session</span> for a series they enrol in once, or <span class='k'>Workshop</span>, <span class='k'>Studio slot</span> and the staff-only kinds."],
+        ["Not allowed to add classes?", "You’ll only see <span class='k'>Request a class</span>. It sends your idea to the Requests calendar for a manager to approve."]
+      ],
+      "note": "Only people who can edit the Schedule in Booking can add classes. Tap <span class='k'>Change</span> next to the page title to go back and pick a different kind.",
+      "shots": [["img/manager-add-classes-1.webp", "What are you adding? pop-up listing Drop-in class, Course / Session, Workshop, Studio slot, Instructor class and more", "<b>What are you adding?</b> The list of class types on the next page only shows that kind."]] },
+    { "id": "details", "tag": "Part two", "h": "Who, when and where",
+      "intro": "<p>Most of the form fills in from the class type. Change only what’s different.</p>",
+      "body": [
+        ["Choose the <span class='k'>Class type</span>", "Its length, capacity, price and rules fill in. <span class='k'>Class name</span> defaults to the class type; type your own to rename this class only. If the type doesn’t exist yet, tap <span class='k'>+ New class type</span>."],
+        ["Pick the <span class='k'>Instructor</span>", "Switch on <span class='k'>Share with another instructor</span> if two people take turns teaching it."],
+        ["Set the <span class='k'>Start date</span> and <span class='k'>Time</span>", "Then check <span class='k'>Capacity</span> and <span class='k'>Minimum to run</span>, or leave them on the defaults."],
+        ["Choose <span class='k'>Location</span> and <span class='k'>Room</span>", "The room you pick is used for every date. After the preview you can change the room on a single date."]
+      ],
+      "shots": [["img/manager-add-classes-2.webp", "Add a class form with class type, class name, instructor, start date, time, capacity and minimum to run filled in", "<b>The form.</b> Pick a class type and most of it fills in."]] },
+    { "id": "repeat", "tag": "Part three", "h": "One-off classes, repeats, courses and price",
+      "intro": "<p>The same form makes a single class or a whole series.</p>",
+      "body": [
+        ["Choose how often it runs", "Under <span class='k'>Single class or repeats</span> (called <span class='k'>Course length</span> for a course), pick <span class='k'>Single class</span>, <span class='k'>Repeat weekly</span>, <span class='k'>Repeat every 2 weeks</span> or <span class='k'>Repeat monthly</span>, then the <span class='k'>Number of classes</span>. For two days a week, switch on <span class='k'>Runs on more than one day per week</span>."],
+        ["Check the price", "For a course, <span class='k'>Course price ($)</span> fills in from the class type or your studio’s default pricing; type your own to change it for this course only. Switch on <span class='k'>Allow drop-ins</span> to let students book single classes of the course too."],
+        ["Tap <span class='k'>Preview dates →</span>", "Every date is listed. Holidays and closures are skipped and an extra week is added to keep your count. Change a date or room, or switch on <span class='k'>Skip</span> for a week."],
+        ["Tap <span class='k'>Submit &amp; add to calendar</span>", "The classes appear on the schedule. Tap <span class='k'>Edit details</span> instead to go back to the form."]
+      ],
+      "note": "Further down the form you’ll find make-up and cancellation rules, the waitlist, priority booking for members, and <span class='k'>Make this class private / hidden</span> for classes only staff can assign.",
+      "shots": [["img/manager-add-classes-3.webp", "Add a course form showing location and room, Repeat weekly with 6 classes, course price of 180 and Allow drop-ins", "<b>Repeats and price.</b> A 6-week course, once a week."], ["img/manager-add-classes-4.webp", "Preview of 6 weekly dates, each with its own room and a Skip switch, and the Submit and add to calendar button", "<b>Preview.</b> Check every date before you submit."]] },
+    { "id": "change", "tag": "Part four", "h": "Editing, moving and cancelling a class",
+      "intro": "<p>Tap a class on the schedule to open it.</p>",
+      "body": [
+        ["Tap <span class='k'>✏️ Edit class</span>", "Choose <span class='k'>Just this class</span> or <span class='k'>This class and later weeks</span>, make your change and tap <span class='k'>Save changes</span>. Bookings stay as they are, and students and the instructor are told about changes that affect them."],
+        ["Move it to another day", "Tap <span class='k'>⋯ More</span>, then <span class='k'>📅 Postpone / move this class</span>. For the rest of a course, use <span class='k'>⏭️ Postpone / move series</span>. <span class='k'>🚪 Move room</span> and <span class='k'>🧑‍🏫 Swap instructor</span> are in the same menu."],
+        ["Cancel it", "In <span class='k'>⋯ More</span>, tap <span class='k'>Cancel class</span> (or <span class='k'>Cancel whole course</span>). Everyone booked is told by email, push and text, and anyone who used a pass or credit gets it back. You can add a reason students will see."],
+        ["Choose what paying students get", "If anyone paid for the class, pick <span class='k'>A class credit</span> or <span class='k'>Their money back</span> before you can cancel."]
+      ],
+      "note": "A class that has already finished is locked so it can’t be edited, unless your studio has switched that lock off. To add the same class on another date, use <span class='k'>⧉ Duplicate class</span> in <span class='k'>⋯ More</span>.",
+      "alert": ["Changing priority booking tells no one", "If you change who can book early, students aren’t notified. Tell your members yourself if they need to know."] },
+    { "id": "check", "tag": "Part five", "h": "The Class setup check page",
+      "intro": "<p>One page that flags class types and passes that look unfinished. It only shows things; it doesn’t change anything.</p>",
+      "body": [
+        ["Open <span class='k'>✅ Class setup check</span>", "It’s in the Booking menu under <b>Classes &amp; Scheduling</b>. The <span class='k'>Class types</span> tab lists everything on the schedule."],
+        ["Start with <span class='k'>Needs a look</span>", "You’ll see warnings like <b>No description</b>, <b>No photo</b>, <b>No category</b>, a level class with no prerequisite, or two class types that look like the same class."],
+        ["Use the other filters", "<span class='k'>Suggested to new students</span> and <span class='k'>Missing info</span> narrow the list. Switch on <span class='k'>Include class types with nothing scheduled</span> to see the rest."],
+        ["Tap a row to fix it", "It opens that class type in Class Types. The <span class='k'>Passes &amp; memberships</span> tab does the same for passes, such as one sold online with no description."]
+      ] }
+  ],
+  "card": { "desc": "Add one-off classes, repeating classes and courses, then edit, move or cancel them.", "img": "img/manager-add-classes-1.webp" }
+}

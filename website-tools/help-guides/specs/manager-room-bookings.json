@@ -1,0 +1,74 @@
+{
+  "slug": "manager-room-bookings",
+  "group": "Managers",
+  "title": "Room bookings: renting rooms to students and outside instructors",
+  "short": "Room bookings and rentals",
+  "search": "How managers set up room rentals in the Kronara staff app: rooms and hourly rates for students, approving room booking requests, room checklists signed off with the studio tag, and outside instructors who rent the studio to teach.",
+  "h1": "Room bookings",
+  "lead": "Let students rent a room by the hour, approve each request, and make sure every room is left tidy with a checklist people tick before they sign out. Outside instructors who rent the studio to teach their own classes are set up here too.",
+  "must": "<b>Approving a request charges the student’s saved card.</b> Nothing is booked or charged until you tap <span class='k'>Approve</span>. A request nobody decides before its start time expires by itself.",
+  "jump": [["setup", "Rooms and rates"], ["requests", "Approving requests"], ["checklists", "Room checklists"], ["outside", "Outside instructors"], ["calendar", "On the calendar"]],
+  "heroImg": "img/manager-room-bookings-1.webp",
+  "sections": [
+    {
+      "id": "setup", "tag": "Part one", "h": "Rooms and rates",
+      "intro": "<p>Pick which rooms students can rent and what they pay per hour. Your studio may need to turn on room booking first; if you don’t see <span class='k'>🚪 Room Bookings</span> in the Booking menu, it isn’t switched on.</p>",
+      "body": [
+        ["Open <span class='k'>Booking</span> → <span class='k'>🚪 Room Bookings</span> → <span class='k'>Rooms &amp; rates</span>", "On a phone, tap <span class='k'>Booking</span> at the bottom, then <span class='k'>☰ Menu</span>. If students can’t rent a room yet, tap <span class='k'>Turn on room rentals</span>."],
+        ["Tick the rooms students can book", "Each room opens up when you tick it. Add a <span class='k'>Description for students</span> (what’s in the room), a <span class='k'>Member price / hour</span> and a <span class='k'>Non-member price / hour</span>. Rooms come from <span class='k'>📍 Locations &amp; Rooms</span>; add a missing room there first."],
+        ["Set the lengths and gaps", "Choose the <span class='k'>Shortest</span> and <span class='k'>Longest</span> booking, <span class='k'>In steps of</span>, and a <span class='k'>Gap between bookings</span>. Use <span class='k'>+ Add a tier</span> to give holders of certain passes or memberships a lower price. Each student pays the lowest price they qualify for."],
+        ["Choose when the room is open", "Leave <span class='k'>Open hours</span> the same as the location, or give the room its own hours. Turn on <span class='k'>Only while staff are on site</span> if a room can only be rented while one of your staff is teaching at that location."],
+        ["Tap <span class='k'>Save rooms &amp; rates</span>", "You never list times by hand. The booking app offers every free start time inside the open hours, skipping holidays and anything else already in the room."]
+      ],
+      "note": "Prices are before tax and the service fee, like every price in the app. At the top of <span class='k'>Requests</span>, <span class='k'>Show open times on the Schedule page</span> adds a small card of open room times to the booking app’s Schedule page.",
+      "shots": [["img/manager-room-bookings-2.webp", "The Rooms and rates tab on a phone with Studio B ticked, a description, a member price of 25 dollars and a non-member price of 35 dollars per hour, and the shortest, longest and step choices", "<b>Rooms &amp; rates.</b> Tick a room, then set its prices and lengths."]]
+    },
+    {
+      "id": "requests", "tag": "Part two", "h": "Approving requests",
+      "intro": "<p>Students ask for a room, a day and a time in the booking app. Every request waits for you. A waiting request holds its time so nobody else can take it.</p>",
+      "body": [
+        ["Open the <span class='k'>Requests</span> tab", "A red number on <span class='k'>🚪 Room Bookings</span> in the menu shows how many are waiting. Each one under <span class='k'>Waiting for a decision</span> shows the student, the room, the time, which price they got and the total."],
+        ["Tap <span class='k'>Approve</span>", "You’ll see what will be charged. Tap <span class='k'>Approve and charge</span>. The app checks the room is still free, books the student in and charges their saved card. If the card is declined, nothing is booked and the request keeps waiting."],
+        ["Or tap <span class='k'>Decline</span>", "The request is closed and nothing is charged."],
+        ["Cancel a booking if plans change", "Under <span class='k'>Upcoming</span>, tap <span class='k'>Cancel booking</span>. This does not refund the student: refund it from the payment if needed. <span class='k'>Last 180 days</span> lists everything that was approved, declined, withdrawn, expired or cancelled."]
+      ],
+      "note": "Staff need access to the <b>Room Bookings</b> page to see requests, and <b>Edit</b> on it to approve, decline or cancel, because approving charges a card. Set this under Staff → Team → a person → Per-Staff Features.",
+      "shots": [["img/manager-room-bookings-1.webp", "The Requests tab showing one request waiting for a decision from Sam R. for Studio B with Approve and Decline buttons, and one upcoming booking with a Cancel booking button", "<b>Requests.</b> Approve to book and charge, or Decline."]]
+    },
+    {
+      "id": "checklists", "tag": "Part three", "h": "Room checklists",
+      "intro": "<p>A checklist makes sure the room is left the way you want: poles wiped, lights and heaters off. People sign in and out by tapping your studio’s check-in tag.</p>",
+      "body": [
+        ["Open the <span class='k'>Checklists</span> tab", "Tap <span class='k'>➕ Add an item</span> and type what needs doing, for example “Lights and heaters off”."],
+        ["Choose who and where", "Under <span class='k'>For</span>, tick <span class='k'>Students renting</span>, <span class='k'>Instructors teaching a private</span>, <span class='k'>Outside instructors</span>, or any mix. Under <span class='k'>Rooms</span>, leave <span class='k'>Every room</span> or pick just some. Tap <span class='k'>Save checklists</span>."],
+        ["Signing in and out with the tag", "When someone using a room taps the tag, they’re signed in and see that room’s list. Tapping again signs them out, but <b>only once every item is ticked</b>."],
+        ["The <span class='k'>Your room</span> banner", "While they’re signed in, a banner at the top of their app says “Signed in to …” and how many items are done. Tapping it opens the checklist, so they can tick items as they go and tap <span class='k'>Sign out</span> there when everything is done."]
+      ],
+      "note": "<span class='k'>Sign-ins, last 14 days</span> shows who signed in to a room, when they signed out, and anything left unticked. Changing the list doesn’t change it for anyone already signed in.",
+      "shots": [["img/manager-room-bookings-3.webp", "The Checklists tab with one item, Wipe the poles, set for students renting, instructors teaching a private and outside instructors in every room, and the Add an item and Save checklists buttons", "<b>Checklists.</b> Each item can be for some people and some rooms."]]
+    },
+    {
+      "id": "outside", "tag": "Part four", "h": "Outside instructors",
+      "intro": "<p>Outside instructors are self-employed teachers who rent your studio to run their own program. They aren’t your staff, and they pay you rent by the hour.</p>",
+      "body": [
+        ["Add them in <span class='k'>Booking</span> → <span class='k'>🤝 Outside instructors</span>", "Tap <span class='k'>➕ Add outside instructor</span>. Fill in their name, an optional business name, their email (it’s their username) and their rent per hour. Leave the rent blank to use the class type’s rent. Leave <span class='k'>Email them a sign-in link now</span> on, then tap <span class='k'>Save</span>."],
+        ["Make an outside instructor class type", "In <span class='k'>🤸 Class Types</span>, add a <span class='k'>🔑 Outside instructor class (they rent the studio)</span> type. This sets the default rent and the agreement they sign."],
+        ["Schedule their classes", "When you add the class, pick the <span class='k'>Outside instructor teaching it</span> and choose <span class='k'>Who can join</span>: <span class='k'>Open to our members</span> or <span class='k'>Their own students only</span>. Set the <span class='k'>Rent per hour ($)</span> and whether <span class='k'>Rent is paid</span> in full before the first class or in two parts."],
+        ["Choose what they see", "They sign in at <b>/partner</b> on your studio’s address and always see their own classes, students, agreement and rent. Under <span class='k'>What they see</span>, turn on News, Chat, Important Info or Year at a Glance for all of them, or tap <span class='k'>What they see</span> beside one name."]
+      ],
+      "note": "If they pay rent outside the app (e-transfer, cash), find the class under <span class='k'>Their classes</span> and tap <span class='k'>Mark paid</span>. Nothing is charged. Adding and editing outside instructors needs Edit on <b>Class Types</b>.",
+      "shots": [["img/manager-room-bookings-4.webp", "The Add an outside instructor form filled in for Riley Morgan of Riley Moves Yoga, with rent of 30 dollars per hour open and 45 dollars for their own students, and the Active and Email them a sign-in link now switches on", "<b>Adding an outside instructor.</b> Their email is their username for /partner."]]
+    },
+    {
+      "id": "calendar", "tag": "Part five", "h": "How rentals show on the calendar",
+      "intro": "<p>Rentals take up the room, so nothing else can be booked in it at that time.</p>",
+      "body": [
+        ["Approved room bookings", "Each approved request becomes a one-off class in that room on <span class='k'>Booking</span> → <span class='k'>📅 Schedule</span>, named with the room and the student’s first name. It is hidden from the public schedule, so other students never see it."],
+        ["Outside instructor classes", "These are on the Schedule like any other class. If they’re open to your members, members can book them in the booking app; if they’re for the instructor’s own students only, they don’t take member bookings."],
+        ["Times update themselves", "Add, move or cancel a class and the open room times in the booking app change straight away. A waiting request also holds its time until you decide."]
+      ],
+      "alert": ["If a class with staff on site is cancelled", "For rooms set to <b>Only while staff are on site</b>, cancelling or moving the class that covered a room booking cancels that booking too, refunds the student’s card in full and tells them. A request still waiting is declined."]
+    }
+  ],
+  "card": { "desc": "Rent rooms to students, approve requests, set room checklists and set up outside instructors.", "img": "img/manager-room-bookings-1.webp" }
+}

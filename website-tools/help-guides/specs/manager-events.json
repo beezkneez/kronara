@@ -1,0 +1,62 @@
+{
+  "slug": "manager-events",
+  "group": "Managers",
+  "title": "Events and workshops: tickets, sign-ups and check-in at the door",
+  "short": "Events, workshops and tickets",
+  "search": "How managers add an event or a 1 to 14 day workshop, sell tickets with member and staff prices, share the Events link with students, see who is coming, and check people in at the door by QR code or by name.",
+  "h1": "Events and workshops",
+  "lead": "Add a social, a showcase or a guest workshop, sell tickets in the app, and check people in at the door. Students find it all on the Events page of their booking app.",
+  "must": "<b>An event and a workshop are made in different places.</b> An event (a social, a showcase, a weekend away) goes in <span class='k'>Booking → Events &amp; Tickets</span>. A workshop is a class students sign up for, so you add it from <span class='k'>Booking → Schedule</span>. With <span class='k'>Show on Events</span> on, it appears on the Events page too.",
+  "jump": [["event", "Add an event"], ["tickets", "Sell tickets"], ["workshop", "Add a workshop"], ["share", "Share it"], ["door", "Who’s coming and check-in"]],
+  "heroImg": "img/manager-events-1.webp",
+  "sections": [
+    { "id": "event", "tag": "Part one", "h": "Adding an event",
+      "intro": "<p>Managers who can edit <b>Events &amp; Tickets</b> in Booking see the form. Your studio may need to turn Events on.</p>",
+      "body": [
+        ["Open <span class='k'>Booking → 🎟️ Events &amp; Tickets</span>", "Tap <span class='k'>Add an event</span> at the top to open the form."],
+        ["Fill in the basics", "Give it a <span class='k'>Title</span>. Add a poster with <span class='k'>📷 Upload poster</span> and a short <span class='k'>Description</span> if you like. Pick a <span class='k'>Location</span> and, if it’s in one room, a <span class='k'>Room</span>. The location’s address shows on the event page."],
+        ["Set the dates and times", "Pick the <span class='k'>Start date</span>. For something that runs over several days, add an <span class='k'>End date</span>. Set the <span class='k'>Start time</span> and <span class='k'>End time</span>, or switch on <span class='k'>All-day event</span> if it has no set time."],
+        ["Tap <span class='k'>Add event</span>", "It appears in the list below, in the <span class='k'>List</span> or <span class='k'>📅 Calendar</span> view. Tap <span class='k'>Edit</span> on it to change anything later."]
+      ],
+      "note": "With tickets off, it’s a free event: students tap <b>Interested</b>, and it goes on their dashboard. Each event in the list shows how many are interested. Tap that number to see who.",
+      "shots": [["img/manager-events-1.webp", "The Add an event form filled in: title Example: Summer Showcase Night, a description, location, start date, and the All-day event switch", "<b>Add an event.</b> Title, poster, place and dates."]] },
+    { "id": "tickets", "tag": "Part two", "h": "Selling tickets",
+      "intro": "<p>Turn on tickets to take payment in the app. Buyers can’t pay until your studio has online payments set up.</p>",
+      "body": [
+        ["Switch on <span class='k'>Sell tickets to this event</span>", "More settings open underneath. Under <span class='k'>Who can buy?</span> pick <b>Members &amp; public</b>, <b>Members only</b> or <b>Public only</b>."],
+        ["Set the price", "Enter the <span class='k'>General admission price</span>. You can add an <span class='k'>Early-bird price (optional)</span> and the day it ends. To give a membership a lower price, tap <span class='k'>+ Add membership price</span>. Buyers automatically get the lowest price they qualify for."],
+        ["Set the limits", "Pick when <span class='k'>Ticket sales close</span>. Put a number in <span class='k'>Max attendees</span>, or leave it blank for no limit. <span class='k'>Show &quot;tickets left&quot; count to buyers</span> is on unless you turn it off. It still shows Sold Out when tickets run out."],
+        ["Turn on <span class='k'>Screenshot protection</span> if you want it", "The ticket’s QR code then changes every 30 seconds on the buyer’s phone, so a screenshot or a forwarded picture won’t scan. You can still check someone in by name."]
+      ],
+      "note": "To change the email buyers get, open <span class='k'>Ticket confirmation email</span> under the form. You can set the sender name and the subject.",
+      "shots": [["img/manager-events-2.webp", "Ticket settings: Members and public, a 25 dollar general admission price, a 20 dollar early-bird price, the date sales close, 60 max attendees, and Screenshot protection switched on", "<b>Tickets.</b> Price, early bird, limits and screenshot protection."]] },
+    { "id": "workshop", "tag": "Part three", "h": "Adding a workshop",
+      "intro": "<p>A workshop runs on one or more days in a row (up to 14), often with a guest instructor. Students and staff sign up once for all its days and pay its price. Passes and memberships don’t cover it.</p>",
+      "body": [
+        ["Start from <span class='k'>Booking → Schedule</span>", "Tap <b>+</b> on the day it starts. Under <b>What are you adding?</b> choose <span class='k'>Workshop</span>. Pick its class type. If you don’t have one yet, tap <span class='k'>➕ New class type</span> and make it a Workshop."],
+        ["Fill in the <span class='k'>Workshop</span> card", "Type the <span class='k'>Guest instructor</span>’s name and a few lines in <span class='k'>About the guest</span>. If one of your staff teaches it, leave the guest blank and pick them as <span class='k'>Instructor</span>. Set <span class='k'>How many days</span>."],
+        ["Set the prices", "The <span class='k'>Workshop price ($)</span> is what everyone pays for all its days. Set a <span class='k'>Staff price ($)</span> (0 means free for staff) and tap <span class='k'>➕ Add a membership price</span> for lower member prices. Each person pays the lowest price they qualify for."],
+        ["Add the guest’s fee and save", "Put the <span class='k'>Guest&#39;s fee ($)</span> and/or <span class='k'>Plus % of sales</span> in for your own numbers; you pay the guest yourself. Leave <span class='k'>Show on Events</span> on, then set the date, time and <span class='k'>Capacity</span> below and save the class."]
+      ],
+      "note": "When you edit a workshop later, the Workshop card shows how many signed up, what it took, and what the guest is owed. Its settings save with its own <span class='k'>Save workshop settings</span> button.",
+      "shots": [["img/manager-events-4.webp", "The Workshop card: a guest instructor, 2 days in a row, a 120 dollar workshop price, a 60 dollar staff price, a membership price of 90 dollars, a guest fee of 50 percent of sales and Show on Events switched on", "<b>The Workshop card.</b> Guest, days, prices and Show on Events."]] },
+    { "id": "share", "tag": "Part four", "h": "Sharing it with students",
+      "intro": "<p>Students see every upcoming event on the <b>Events</b> page of the booking app, in a list or a calendar. A <b>Past</b> tab shows what’s already happened.</p>",
+      "body": [
+        ["Share the ticket link", "On a ticketed event, tap <span class='k'>🔗 Share</span>. Copy the link or send it straight to an app. It opens that event’s ticket page, so friends without an account can buy too, if the event is open to the public."],
+        ["Promote it on the student Home screen", "Tap <span class='k'>⋯</span> on the event and choose <span class='k'>📣 Promote on member Home</span>."],
+        ["What students see", "Each event shows its poster, date, place and description. Ticketed events have a buy button. Once they buy, the ticket sits under <b>🎟️ My tickets</b> at the top of Events, with <b>View ticket</b> showing their QR code. A workshop shows <b>🎓 See the workshop &amp; sign up</b> instead."]
+      ],
+      "note": "<span class='k'>🔗 Share sign-up / booking link</span> at the top of the list shares a general link to your booking app, not one event." },
+    { "id": "door", "tag": "Part five", "h": "Seeing who’s coming and checking in at the door",
+      "intro": "<p>Each ticketed event in the list shows how many tickets are sold and what they took.</p>",
+      "body": [
+        ["Tap <span class='k'>Tickets &amp; door check-in</span>", "You’ll see the tickets sold, how many are checked in, the total taken, and everyone on the list. Use <span class='k'>Search name/email…</span> to find someone."],
+        ["Check people in", "Tap <span class='k'>📷 Scan QR to check in</span> and point your camera at their ticket. Or type their ticket number and tap <span class='k'>Check in</span>, or tap <span class='k'>Check in</span> next to their name."],
+        ["Sell at the door", "Tap <span class='k'>💵 Sell a ticket</span> to sell one to someone who turns up without one."],
+        ["Bring in a list from somewhere else", "Sold tickets on another system? Open <span class='k'>Sold elsewhere? Import an attendee list</span> and choose a CSV file. Those names go on a separate list and don’t count as online sales."]
+      ],
+      "shots": [["img/manager-events-3.webp", "The door check-in screen for an event: 2 tickets of 50, 0 checked in, 35 dollars taken, buttons to scan a QR code or sell a ticket, and two people on the list with Check in buttons", "<b>Door check-in.</b> Scan, type a code, or tap a name."]] }
+  ],
+  "card": { "desc": "Add events and guest workshops, sell tickets with member and staff prices, and check people in at the door.", "img": "img/manager-events-1.webp" }
+}

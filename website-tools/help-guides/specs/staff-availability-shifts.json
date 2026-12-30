@@ -1,0 +1,61 @@
+{
+  "slug": "staff-availability-shifts",
+  "group": "Staff",
+  "title": "Availability and shifts: when you can work, covers and swaps",
+  "short": "Availability, covers and swaps",
+  "search": "How staff tell the studio when they can work each period, pick up open shifts on the TSPS board, post a shift they need covered, and get notified.",
+  "h1": "Availability and shifts",
+  "lead": "Tell your studio when you can work, pick up extra shifts, and hand off a shift you can’t make. It all happens in the staff app.",
+  "must": "<b>Saving your availability doesn’t book you.</b> Whoever builds the schedule sees your times, but a manager still picks who works. If nothing changed since last time, <span class='k'>↺ Same as last period</span> confirms it in one tap.",
+  "jump": [["avail", "Your availability"], ["pickup", "Pick up a shift"], ["post", "Post a shift"], ["mine", "Your swaps"], ["alerts", "Notifications"]],
+  "heroImg": "img/staff-availability-shifts-1.webp",
+  "sections": [
+    { "id": "avail", "tag": "Part one", "h": "Telling the studio when you can work",
+      "intro": "<p>Your studio splits the year into periods, for example two months at a time, and asks for your availability before each one starts. Your studio may need to turn this on.</p>",
+      "body": [
+        ["Open it from Home or your profile", "When an update is due, Home shows <b>Please update your availability for …</b> with the dates and the due date. Tap <span class='k'>Update my availability</span>. You can also go to your profile → <span class='k'>Schedule &amp; calendar</span>."],
+        ["Add your weekly times", "Under <b>Every week</b>, tap <span class='k'>+ Add time</span> next to a day and set the start and end. Add more than one time to a day if you need to. Days with no times say <b>Not available</b>."],
+        ["Add time off or a one-off extra", "Tap <span class='k'>🌴 + Time off</span> for days you can’t work, like a holiday, or <span class='k'>+ Extra time</span> for a single date you can work."],
+        ["Tap <span class='k'>💾 Save my availability</span>", "The period now shows <b>✓ Updated</b>. Change anything later and save again."]
+      ],
+      "note": "Next time, the form starts filled in from your last period, so you only change what’s different. If you don’t update in time, your last times carry over, marked <b>Carried over, not confirmed</b>. Home will ask you to check them. If you’ve connected Google Calendar, your saved times also go into your calendar as events called <b>Available</b>.",
+      "shots": [["img/staff-availability-shifts-1.webp", "Update my availability for the next period: weekly times on Monday, Wednesday and Saturday, a time off entry, and the Save my availability button", "<b>Update my availability.</b> Weekly times, time off, then save."]] },
+    { "id": "pickup", "tag": "Part two", "h": "Picking up an open shift",
+      "intro": "<p>Shifts that need covering go up on the shift board, called <b>TSPS</b> (Take a Shift, Post a Shift). You need shift board access, which your studio gives you.</p>",
+      "body": [
+        ["Tap <span class='k'>Scheduling</span>, then <span class='k'>TSPS</span>", "You’ll see a month calendar. Use ◀ and ▶ to change months, or <span class='k'>📋 List View</span> to see a list."],
+        ["Tap a day", "The shifts for that day appear under the calendar. <b>Open</b> means nobody has taken it yet."],
+        ["Tap <span class='k'>Take Shift</span> and confirm", "First to take it gets it. If someone beat you to it, you’ll be told it has already been claimed."],
+        ["Narrow it down", "Tap <span class='k'>⚲ Filters</span> to filter by location or class, or switch on <span class='k'>Only classes I can teach</span>."]
+      ],
+      "note": "You can’t take your own post, or a shift on a day that has passed. If your studio only lets people take classes they teach, you’ll see <b>Not one you teach</b> instead of the button. If a class you took moves to a new date you can’t make, tap <span class='k'>Hand back</span> on it and it goes back up for cover.",
+      "shots": [["img/staff-availability-shifts-2.webp", "The TSPS day panel for Thursday, January 14: an open Aerial Hoop 1 shift with Take Shift and Share buttons, and a Pole Flow shift that has been claimed", "<b>A day on TSPS.</b> Open shifts have a Take Shift button."]] },
+    { "id": "post", "tag": "Part three", "h": "Posting a shift you need covered",
+      "intro": "<p>Can’t make a shift? Put it on the board so someone else can take it.</p>",
+      "body": [
+        ["Tap a day, then <span class='k'>+ Post a Shift</span>", "Or tap <span class='k'>+ Add Shift</span> at the top. <span class='k'>Copy from previous</span> fills it in from a shift you posted before."],
+        ["Fill in the shift", "Add the class name, location, start and end time and date. Switch on <span class='k'>Front Desk</span> for a front desk shift. Add a note for whoever takes it."],
+        ["Post a class you teach in one tap", "If your studio uses the built-in booking, tap <span class='k'>🧑‍🏫 My classes</span> and pick one of your classes. The form fills itself in, and whoever takes it takes over the class too."],
+        ["Edit or delete while it’s open", "Tap your post to change it, or tap <span class='k'>Delete</span>. Tap <span class='k'>Share</span> to send it to people."]
+      ],
+      "note": "Until someone takes it, the shift is still yours. If nobody takes it, staff are reminded as the date gets closer, and you and your manager are told.",
+      "shots": [] },
+    { "id": "mine", "tag": "Part four", "h": "Your swaps and your schedule",
+      "intro": "<p>Keep track of what you’ve given away and picked up.</p>",
+      "body": [
+        ["Tap <span class='k'>🔁 My Swaps</span>", "It’s at the top of the TSPS tab. It lists shifts you gave away, shifts still open, and shifts you picked up."],
+        ["Put your shifts in your calendar", "Tap <span class='k'>📅 Sync my shifts to Google Calendar</span> to get a calendar link for your phone or computer."],
+        ["See the classes you teach", "If your studio uses the built-in booking, Home shows <b>Classes you’re teaching</b>. A class you take from the board moves onto your schedule."]
+      ],
+      "shots": [["img/staff-availability-shifts-3.webp", "My Shift Swaps: a shift given away and picked up by someone else, one still open, and one picked up, with the Sync my shifts to Google Calendar button", "<b>My Shift Swaps.</b> Your record of shifts given away and picked up."]] },
+    { "id": "alerts", "tag": "Part five", "h": "How you’re notified",
+      "intro": "<p>Pushes go to the staff app. You choose which ones you get.</p>",
+      "body": [
+        ["Shift posts and claims", "When you take a shift, the person who posted it is told and you get a confirmation email. When someone takes your shift, you’re told. These come under <span class='k'>Shifts</span>."],
+        ["Availability reminders", "If your studio turns on reminders, you get a push and an email when it’s time to update, and on the due date. These come under <span class='k'>Availability updates</span>."],
+        ["Change what you get", "Tap <span class='k'>🔔 Alerts</span> on the TSPS tab, or go to your profile → <span class='k'>Alerts</span>, and switch categories on or off."]
+      ],
+      "shots": [] }
+  ],
+  "card": { "desc": "Tell your studio when you can work, pick up open shifts and post a shift you need covered.", "img": "img/staff-availability-shifts-1.webp" }
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "student-shop-pickup",
+  "group": "Students",
+  "title": "The studio shop: buying and picking up your order",
+  "short": "Shop and pickup",
+  "search": "How to buy clothing and accessories from your studio's shop in the booking app, choose sizes, check out, get told when your order is ready for pickup and collect it at the front desk.",
+  "h1": "Shop &amp; pickup",
+  "lead": "Your studio’s shop lives in the booking app. Pick what you want, pay with your saved card, and collect it at the studio when it’s ready. There’s no shipping.",
+  "must": "<b>Nothing is charged until you tap <span class='k'>Pay</span>.</b> <span class='k'>Checkout</span> only shows you the full total, with GST and any fees, so you can check it first.",
+  "jump": [["browse", "Browsing the shop"], ["options", "Sizes and options"], ["checkout", "Checking out"], ["pickup", "Picking up your order"]],
+  "heroImg": "img/student-shop-pickup-1.webp",
+  "sections": [
+    {
+      "id": "browse", "tag": "Part one", "h": "Browsing the shop",
+      "intro": "<p>Tap <span class='k'>Shop</span> in the menu (tap your photo or <span class='k'>More</span> to open it). If you don’t see it, your studio hasn’t turned the shop on.</p>",
+      "body": [
+        ["Look around", "Every product shows its photo, price, which shop sells it and where you pick it up (📍). Prices show as <b>+ GST/fees</b>; the exact total comes at checkout."],
+        ["Narrow it down", "Type in <span class='k'>Search products…</span>, or tap a category such as <span class='k'>Clothing</span>. <span class='k'>By shop</span>, <span class='k'>By category</span> and <span class='k'>By location</span> group the list."],
+        ["More than one shop", "The shop can hold the studio’s own goods and small shops run by people at the studio, such as an instructor’s hand-made items. In <span class='k'>By shop</span>, tap <span class='k'>View shop ›</span> to see just one, or <span class='k'>💬 Ask</span> to send that seller a question."]
+      ],
+      "note": "When a seller answers your question, you get a notification. Your earlier questions and their answers show under the box when you ask again.",
+      "shots": [["img/student-shop-pickup-1.webp", "The Shop page with a search box, All, By shop, By category and By location tabs, category pills and product cards with prices and Add to cart buttons", "<b>The shop.</b> Each card says who sells it and where you pick it up."]]
+    },
+    {
+      "id": "options", "tag": "Part two", "h": "Sizes, colours and notes",
+      "intro": "<p>Tap a product’s photo or name to see more photos and the full description.</p>",
+      "body": [
+        ["Tap <span class='k'>Choose options</span>", "Products that come in sizes or colours open a picker. Tap one choice in each row. A crossed-out choice is sold out."],
+        ["Pick how many", "Use <span class='k'>−</span> and <span class='k'>+</span> next to <span class='k'>Quantity</span>. If stock is low you’ll see <b>Only 3 left</b>."],
+        ["Add a note if asked", "Some items ask for a note, such as a name to print. A <b>*</b> means you have to fill it in."],
+        ["Tap <span class='k'>Add to cart</span>", "The button shows the price for what you picked. Your cart opens so you can keep shopping or check out."]
+      ],
+      "shots": [["img/student-shop-pickup-2.webp", "A product pop-up for a T-shirt with photos, size buttons S, M and L with M picked, Only 3 left, a quantity stepper and an Add to cart button showing the price", "<b>Options.</b> Pick a size, then <span class='k'>Add to cart</span>."]]
+    },
+    {
+      "id": "checkout", "tag": "Part three", "h": "Checking out",
+      "intro": "<p>Tap the cart at the top of the Shop page to open <span class='k'>Your cart</span>.</p>",
+      "body": [
+        ["Check your cart", "Change amounts with <span class='k'>−</span> and <span class='k'>+</span>. Taking an item down to zero removes it."],
+        ["Tap <span class='k'>Checkout</span>", "<span class='k'>Confirm your order</span> lists every item, the GST, any service fee and the <b>Total</b>, plus the card it will use."],
+        ["Got a gift card?", "Tap <span class='k'>🎁 Have a gift card?</span>, type the code and tap <span class='k'>Apply</span>. The total drops and it says how much is left on the card."],
+        ["Tap <span class='k'>Pay</span>", "Your saved card is charged and you’re taken to <span class='k'>My orders</span>. Tap <span class='k'>Cancel</span> instead to go back without paying."]
+      ],
+      "note": "No card saved yet? You’ll enter one on a secure Stripe payment page. If the shop isn’t taking payments yet, the app says so when you tap Checkout.",
+      "shots": [["img/student-shop-pickup-3.webp", "Confirm your order pop-up listing a T-shirt, subtotal, GST, service fee, total, the saved card, a Have a gift card link and Pay and Cancel buttons", "<b>Confirm your order.</b> The full total before anything is charged."]]
+    },
+    {
+      "id": "pickup", "tag": "Part four", "h": "Picking up your order",
+      "intro": "<p>Every order is collected at the studio. <span class='k'>My orders</span> (the receipt button next to the cart) shows where and how.</p>",
+      "body": [
+        ["Wait for <b>Ready for pickup</b>", "Each order shows <b>Awaiting</b> until the studio has it ready, then <b>Ready for pickup</b>. A number on the My orders button shows how many are still to collect."],
+        ["Get the notification", "When staff mark it ready you get <b>Your order is ready for pickup</b>, with what it is and where to collect it. Tap it to open My orders. It’s also in the bell."],
+        ["Collect it at the desk", "Go to the location under <b>Pick up at</b> and show your order confirmation (on your phone is fine). The instructions under the status say exactly what to do."],
+        ["Mark it collected", "Staff usually mark it <b>Picked up</b> for you. If they didn’t, tap <span class='k'>I picked this up</span> once you have it."]
+      ],
+      "note": "To stop the pickup notification, open <span class='k'>Notifications</span> from the menu and switch off <span class='k'>Tell me when my shop order is ready for pickup</span>. You’ll only get the push if notifications are on for the booking app.",
+      "shots": [["img/student-shop-pickup-4.webp", "My orders page showing an order with the item photo, Pick up at South, Ready for pickup, pickup instructions and an I picked this up button", "<b>My orders.</b> Where to go and what to bring."]]
+    }
+  ],
+  "card": { "desc": "Buy from your studio’s shop, check out, and collect your order when it’s ready.", "img": "img/student-shop-pickup-1.webp" }
+}

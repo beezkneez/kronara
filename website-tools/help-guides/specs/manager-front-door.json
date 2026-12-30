@@ -1,0 +1,70 @@
+{
+  "slug": "manager-front-door",
+  "group": "Managers",
+  "title": "Front Door: your studio’s links page",
+  "short": "Front Door (links page)",
+  "search": "How managers set up Front Door, the studio’s own link-in-bio page in the Kronara staff app: turning it on, adding and ordering buttons, showing a short class list and a pass with a promo code, and sharing the link and QR code.",
+  "h1": "Front Door",
+  "lead": "Front Door is your studio’s own links page, in place of a Linktree. One link for your Instagram and TikTok bios, posters and the front desk. It keeps itself up to date: your next classes show with spots left, and passes show today’s price.",
+  "must": "<b>The page is off until you turn it on.</b> Nobody can see it while it says <span class='k'>The page is off</span>. Set it up, check the preview, then switch it on.",
+  "jump": [["open", "Turning it on"], ["buttons", "Buttons and sections"], ["classes", "The class list"], ["pass", "A pass with a promo code"], ["share", "Sharing it"]],
+  "heroImg": "img/manager-front-door-1.webp",
+  "sections": [
+    {
+      "id": "open", "tag": "Part one", "h": "Opening Front Door and turning it on",
+      "intro": "<p>Front Door lives with your other marketing tools.</p>",
+      "body": [
+        ["Open <span class='k'>Booking</span> → <span class='k'>🔗 Front Door (links page)</span>", "It’s in the <b>Marketing</b> group of the Booking menu. On a phone, tap <span class='k'>Booking</span> at the bottom, then <span class='k'>☰ Menu</span>."],
+        ["Fill in the top of the page", "Under <span class='k'>Top of the page</span>, type a <span class='k'>Heading</span> (leave it blank for the studio’s name) and <span class='k'>A line under it</span>. Under <span class='k'>Logo</span> and <span class='k'>Look</span>, choose a logo, colours, a font and the button shape."],
+        ["Add your socials", "Under <span class='k'>Socials</span>, add Instagram, TikTok, Facebook and more. A handle (@yourstudio) or a full link both work. They show as icons under the heading."],
+        ["Switch it on", "When the preview looks right, turn on the switch at the top. It changes to <span class='k'>The page is live</span> and an <span class='k'>Open</span> button appears so you can see the real page."]
+      ],
+      "note": "Changes save by themselves, so there’s no Save button. On a computer, the <span class='k'>Preview</span> beside the editor shows each change straight away.",
+      "shots": [["img/manager-front-door-1.webp", "The top of the Front Door page on a phone: the switch reading The page is off, the page address ending in /links with a Copy link button, a Download QR code button and visit counts", "<b>The top card.</b> The on switch, your link, the QR code and the last 30 days’ visits."]]
+    },
+    {
+      "id": "buttons", "tag": "Part two", "h": "Buttons and sections",
+      "intro": "<p>Everything on the page below the heading is a list you can add to, reorder and switch off.</p>",
+      "body": [
+        ["Add a button", "Under <span class='k'>Buttons and sections</span>, pick from <span class='k'>Add a button or section…</span>: next classes, book a class, a pass or membership, a gift card, a party, events, private lessons, the shop, your instructors, a newsletter sign-up, a link of your own, a heading, or a sale or promo code."],
+        ["Change the wording", "Type in the box next to each item to change what its button says. Leave it blank to use the wording shown."],
+        ["Move, hide or remove", "Use <span class='k'>▲</span> and <span class='k'>▼</span> to move an item. Turn its switch off to hide it without deleting it. Tap <span class='k'>✕</span> to remove it."],
+        ["Check the click counts", "Each item shows how many clicks it had in the last 30 days."]
+      ],
+      "note": "An item for something your studio has switched off (gift cards, events, private lessons, the shop) stays hidden on the page, and the list says why."
+    },
+    {
+      "id": "classes", "tag": "Part three", "h": "The class list",
+      "intro": "<p>Two items keep your classes on the page without you updating anything.</p>",
+      "body": [
+        ["<span class='k'>Next classes (live, with spots left)</span>", "Shows your next few classes, each with a Book button and how many spots are left. Pick how many to show, from 1 to 8."],
+        ["<span class='k'>Class types (every kind of class coming up)</span>", "Lists every kind of class in the next 7, 14, 30 or 60 days. Tapping one opens the schedule on it."],
+        ["Choose <span class='k'>Show as a short list</span>", "<span class='k'>Show as rows with counts</span> gives one row per kind of class with how many are coming up. <span class='k'>Show as a short list</span> gives one bullet per kind with its classes after it (for example “Pole: Pole 1, Pole 2”), without counts."],
+        ["Keep it short", "Pick <span class='k'>Most booked 3, then See more</span> (or 5 or 8) to show your most booked kinds first and fold the rest behind <b>See more</b>. Add an optional line under the title; type <b>__</b> where the number of days goes."]
+      ],
+      "shots": [["img/manager-front-door-2.webp", "The Buttons and sections list with Next classes set to 3 classes, Book a class, and Class types set to the next 30 days, shown as a short list, most booked 5 then See more", "<b>The class list.</b> A short list of your most booked kinds of class."]]
+    },
+    {
+      "id": "pass", "tag": "Part four", "h": "A pass with a promo code",
+      "intro": "<p>Show one pass or membership that opens straight to buying it, with a discount already applied if you like.</p>",
+      "body": [
+        ["Add <span class='k'>A pass or membership</span>", "Pick the pass from the list. Only passes for sale online are listed."],
+        ["Pick a <span class='k'>Promo code (optional)</span>", "Choose one of your studio’s working codes. The button then shows the price after the discount, and checkout opens with the code already on."],
+        ["Make the code first", "The list only shows codes that already work. Create a new one under <span class='k'>Booking</span> → <span class='k'>🏷️ Promo Codes</span> first. If a code stops working, the editor marks it “(not working)” and the normal price shows."],
+        ["Running a sale?", "Add <span class='k'>A sale or promo code</span> instead: a title, a line about it, a code people can copy with one tap, a button, and optional <span class='k'>Show from</span> dates. It hides by itself after the last date."]
+      ],
+      "shots": [["img/manager-front-door-3.webp", "The A pass or membership item with the 10 Class Punch Pass picked and NEWHERE20 chosen as the promo code, with the note that the button shows the price after the discount", "<b>A pass with a code.</b> Buyers land at checkout with the discount on."]]
+    },
+    {
+      "id": "share", "tag": "Part five", "h": "Sharing it",
+      "intro": "<p>Your Front Door is your studio’s web address followed by <b>/links</b>.</p>",
+      "body": [
+        ["Tap <span class='k'>Copy link</span>", "Paste it into your Instagram and TikTok bios, your Google profile, emails and anywhere else people find you."],
+        ["Tap <span class='k'>Download QR code</span>", "You get a large QR picture for posters, flyers and the front desk."],
+        ["See how it’s doing", "The top card shows visits and clicks for the last 30 days, with QR code scans counted separately. Newsletter sign-ups from the page join your subscriber list, marked as coming from the link page."]
+      ],
+      "note": "Who can use Front Door is the <b>Front Door (links page)</b> permission (Staff → Team → a person → Permissions, or a role). Read shows the page and its numbers; Write lets them change it."
+    }
+  ],
+  "card": { "desc": "Set up your studio’s links page for your bio: buttons, live classes, a pass with a promo code, and a QR code.", "img": "img/manager-front-door-1.webp" }
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "staff-community",
+  "group": "Staff",
+  "title": "Community: the team feed, groups and polls",
+  "short": "Community and studio news",
+  "search": "How staff read, post, react and comment in the Community feed in the Kronara staff app, follow groups, answer polls and choose which Community notifications reach their phone.",
+  "h1": "Community",
+  "lead": "Community is your team’s own feed inside the staff app. Share news, photos and wins, ask for a cover, and keep up with your teammates. Only staff can see it.",
+  "must": "<b>Your feed shows posts to everyone plus your groups.</b> If a teammate says they posted something you can’t see, it was probably posted to a group you haven’t followed. Open <span class='k'>Groups</span> and tap <span class='k'>Follow</span>.",
+  "jump": [["read", "Reading the feed"], ["post", "Writing a post"], ["groups", "Groups"], ["news", "Polls and What’s New"], ["notify", "Notifications"]],
+  "heroImg": "img/staff-community-1.webp",
+  "sections": [
+    {
+      "id": "read", "tag": "Part one", "h": "Reading the feed",
+      "intro": "<p>Open Community, scroll, react and comment. It works like the social apps you already use.</p>",
+      "body": [
+        ["Open <span class='k'>Community</span>", "On a phone, tap <span class='k'>Portal</span> at the bottom, then <span class='k'>☰ Menu</span> and <span class='k'>💬 Community</span> → <span class='k'>Feed</span>. Community may also be in your <span class='k'>More</span> menu, with a red count of posts you haven’t seen yet."],
+        ["Pick what to see", "The buttons above the posts filter the feed. <span class='k'>All</span> shows everything in your feed. Tap a group to see only that group. A red number means new posts in that group."],
+        ["React with <span class='k'>👍 React</span>", "Tap <span class='k'>👍 React</span> under a post and choose an emoji. Tap <span class='k'>Change</span> to swap it. Tap the names under a post (for example “Jordan, Taylor and 6 others”) to see who reacted with what."],
+        ["Comment and reply", "Tap <span class='k'>💬 Comment</span> to open the comments, type in <span class='k'>Write a comment…</span> and tap <span class='k'>Send</span>. Tap <span class='k'>↩ Reply</span> under a comment to answer that person. Type <b>@</b> and a name to mention a teammate."],
+        ["Look out for <span class='k'>📣 Important</span> and <span class='k'>📌 Pinned</span>", "Managers can mark a post as important or pin it to the top. Important posts send a notification to everyone they reach, even if you’ve turned Community notifications off."]
+      ],
+      "note": "Tap a teammate’s photo or name to see their profile card. Videos and YouTube links play right in the post.",
+      "shots": [["img/staff-community-1.webp", "The Community feed on a phone: the Write a post button, group filter buttons, and two posts with reactions and comment counts", "<b>The feed.</b> Group buttons at the top, reactions and comments under each post."]]
+    },
+    {
+      "id": "post", "tag": "Part two", "h": "Writing a post",
+      "intro": "<p>Anyone on the team can post, unless your studio has set Community so only managers post. If so, you’ll see “Only admins post here. You can comment and react.”</p>",
+      "body": [
+        ["Tap <span class='k'>✏️ Write a post</span>", "A box opens that says <span class='k'>Share something with the team…</span>. Type your message."],
+        ["Add photos, a video or a GIF", "Tap <span class='k'>📷 Photos</span>, <span class='k'>🎬 Video</span> or <span class='k'>GIF</span>. Tap <span class='k'>😊 Emoji</span> for everyday emoji and your studio’s own. Wait for uploads to finish before you post. Videos can be up to 200 MB."],
+        ["Choose who sees it", "Next to <span class='k'>Post to</span>, leave <span class='k'>Everyone</span> or pick one group."],
+        ["Tap <span class='k'>Post</span>", "Your post goes to the top of the feed. To fix or delete it later, tap <span class='k'>⋯</span> on the post and choose <span class='k'>✏️ Edit</span> or <span class='k'>🗑️ Remove</span>."]
+      ],
+      "note": "<span class='k'>⋯</span> → <span class='k'>🔗 Copy link (staff only)</span> copies a link to the post that only staff can open.",
+      "shots": [["img/staff-community-2.webp", "The Write a post box open with a message typed, buttons for Photos, Video, GIF and Emoji, a Post to list set to Everyone, and the Post button", "<b>Writing a post.</b> Pick Everyone or a group, then tap Post."]]
+    },
+    {
+      "id": "groups", "tag": "Part three", "h": "Groups",
+      "intro": "<p>Groups are topics inside Community: a team, a location or a class style.</p>",
+      "body": [
+        ["Open <span class='k'>Groups</span>", "Tap the <span class='k'>Groups</span> tab next to <span class='k'>Feed</span>. <span class='k'>Your groups</span> are already in your feed. <span class='k'>More groups</span> are ones you can add."],
+        ["Tap <span class='k'>Follow</span> to add a group", "Its posts start showing in your feed. Tap <span class='k'>Open</span> to read just that group. To leave, tap <span class='k'>⋯</span> → <span class='k'>Leave</span>."],
+        ["Know the labels", "<span class='k'>📌 REQUIRED</span> groups are set by your studio and always in your feed; you can’t leave them. <span class='k'>AUTO</span> groups fill themselves from what people teach, so they follow your Profile → What I Teach."],
+        ["Turn a group’s bell on or off", "On a group you’re in, <span class='k'>🔔 On</span> sends you a notification for each new post there. Tap it to switch to <span class='k'>🔕 Off</span>."],
+        ["Need a new group?", "Tap <span class='k'>Ask for a group</span>, fill in the name and what it’s for, and send it. A manager sets it up."]
+      ],
+      "shots": [["img/staff-community-3.webp", "The Groups tab listing Your groups with bell and Open buttons, and More groups with Open and Follow buttons", "<b>Groups.</b> Follow a group to add it to your feed."]]
+    },
+    {
+      "id": "news", "tag": "Part four", "h": "Polls and What’s New",
+      "intro": "<p>Next to Community, the <span class='k'>📢 News</span> group in the Portal menu holds polls and app news.</p>",
+      "body": [
+        ["Answer a poll", "Open <span class='k'>📢 News</span> → <span class='k'>Polls</span>. Polls waiting for you are under <span class='k'>Pending</span>. Tap one and then <span class='k'>Take Poll →</span>. You only see polls that were sent to you."],
+        ["See your answers and results", "Polls you’ve done are under <span class='k'>Your Completed Polls</span>; tap <span class='k'>View My Answers →</span>. If a manager shares results, they show under <span class='k'>Shared Results</span>."],
+        ["Catch up on <span class='k'>What’s New</span>", "Lists new features and fixes in the app. Opening the page marks everything as read."]
+      ],
+      "note": "Some studios also give staff <span class='k'>Staff Announcements</span> in News, with <span class='k'>Mark as read</span> and comments. If you don’t see it, your studio hasn’t given you access."
+    },
+    {
+      "id": "notify", "tag": "Part five", "h": "Notifications",
+      "intro": "<p>Choose what Community sends to your phone, without leaving Community.</p>",
+      "body": [
+        ["Open <span class='k'>Notifications</span>", "Tap the <span class='k'>Notifications</span> tab in Community, or <span class='k'>Notification settings</span> at the top of the feed."],
+        ["Pick your two switches", "<span class='k'>Comments on my posts, group replies</span> tells you when someone answers you. <span class='k'>Every new post</span> tells you about each new post in your feed."],
+        ["Fix a warning", "If you see “Notifications aren’t on for this device”, tap <span class='k'>Turn them on</span> and allow notifications when your phone asks."]
+      ],
+      "note": "With both switches off, new posts and comments still show in the 🔔 list at the top of the app. <span class='k'>All notifications</span> opens every notification setting in your Profile.",
+      "shots": [["img/staff-community-4.webp", "Community notifications page with two switches, Comments on my posts, group replies and Every new post, and a warning with a Turn them on link", "<b>Community notifications.</b> Two switches, plus a warning if this phone can’t get them."]]
+    }
+  ],
+  "card": { "desc": "Read and post in your team’s feed, follow groups, answer polls and choose your Community notifications.", "img": "img/staff-community-1.webp" }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "manager-class-types",
+  "group": "Managers",
+  "title": "Class types: setting up what your studio offers",
+  "short": "Class types",
+  "search": "How managers create and edit class types in the studio app: kind, category, duration, capacity, price and credits, description and photos, age limits, prerequisites, level tracking, which passes pay for it, and archiving old ones.",
+  "h1": "Class types",
+  "lead": "A class type is the template for something you offer, like a level 1 course or an open practice. Every class you put on the schedule starts with its settings, so getting the class type right saves you fixing each class later.",
+  "must": "<b>Which passes pay for a class is set on the pass, not here.</b> Open the pass in <span class='k'>Memberships &amp; Passes</span> and tick the class type under <span class='k'>Class types it works on</span>.",
+  "jump": [["what", "What a class type holds"], ["new", "Adding one"], ["students", "What students see and who can book"], ["changes", "Editing and pushing changes"], ["archive", "Archiving"]],
+  "heroImg": "img/manager-class-types-2.webp",
+  "sections": [
+    { "id": "what", "tag": "Part one", "h": "What a class type holds",
+      "intro": "<p>Class types live in <span class='k'>Booking</span> → <span class='k'>Class Types</span>, under <b>Classes &amp; Scheduling</b> in the menu.</p>",
+      "body": [
+        ["The basics", "Name, <span class='k'>Category</span> (which also sets the calendar colour), <span class='k'>Duration each class (min)</span>, <span class='k'>Capacity</span>, and a <span class='k'>Default location</span> and <span class='k'>Default room</span>."],
+        ["The cost", "What a student pays by card, and how many credits a booking takes when they pay with a pass. Courses are priced for the whole course or per class. Leave a price blank to use your studio’s <span class='k'>Default prices</span>."],
+        ["Who can book", "An age range, prerequisites a student must have passed, and <span class='k'>Important Information</span> they accept before booking."],
+        ["The rules", "Cancellation, late and refund policies, the minimum number of students, how late someone can join, and the waitlist."]
+      ],
+      "note": "Open <span class='k'>What a class type is</span> at the top of the page for a short reminder of each kind. Only people who can edit Classes in Booking see the add and edit buttons.",
+      "shots": [["img/manager-class-types-2.webp", "Class type editor showing category, duration, capacity, colour, default location and room, and capacity by location", "<b>The basics.</b> New classes start with these numbers."]] },
+    { "id": "new", "tag": "Part two", "h": "Adding a class type",
+      "intro": "<p>Pick the kind first. It decides which settings you see.</p>",
+      "body": [
+        ["Tap <span class='k'>New class type</span>", "Choose what it is under <span class='k'>What type of class?</span>: <span class='k'>Course / Session</span> (students enrol once for the series), <span class='k'>Drop-in Class</span> (booked one at a time), <span class='k'>Workshop</span>, <span class='k'>Studio slot</span>, and a few more for staff-only classes, private sessions and room rentals."],
+        ["A course can take drop-ins too", "You don’t need a separate drop-in type for a course. Switch on <span class='k'>Allow drop-ins</span> and give it a drop-in price."],
+        ["Fill in the form", "Start with <span class='k'>Name</span>, the cost and <span class='k'>Category</span>. Use <span class='k'>+ New category</span> if the one you need isn’t there yet."],
+        ["Save it", "Tap <span class='k'>Save class type</span>. Leave <span class='k'>Active (bookable)</span> on so it can be booked and scheduled."]
+      ],
+      "note": "To start from one you already have, tap <span class='k'>⋯</span> on its row and choose <span class='k'>Duplicate</span>. The copy starts inactive, so rename it and switch it on when it’s ready.",
+      "shots": [["img/manager-class-types-1.webp", "Class Types page with the What type of class? picker open: Course / Session, Workshop, Studio slot, Drop-in Class and more", "<b>Pick the kind.</b> The tip underneath explains drop-ins on a course."]] },
+    { "id": "students", "tag": "Part three", "h": "What students see and who can book",
+      "intro": "<p>These parts show in the booking app when a student opens the class.</p>",
+      "body": [
+        ["Add photos and a description", "Under <span class='k'>Photos &amp; video for students</span>, tap <span class='k'>Add photos</span> (up to 10 photos and videos). Then write the <span class='k'>Description</span> and <span class='k'>What to bring</span>. Tap <span class='k'>Preview as a student</span> to see it before you save."],
+        ["Set an age range", "Use <span class='k'>Min age</span> and <span class='k'>Max age</span> if the class is for certain ages only."],
+        ["Add prerequisites", "Under <span class='k'>Prerequisites</span>, type a level (like a level 1) or a single skill. Students must have passed it before they can book any class of this type."],
+        ["Track levels", "Switch on <span class='k'>Track progress as a level</span> to show students a progress bar of the classes they’ve attended. Passing the level comes from the <span class='k'>Skill list</span> you pick below it, not from attending."]
+      ],
+      "shots": [["img/manager-class-types-3.webp", "Class type editor showing What to bring, the note about passes, Level tracking, Prerequisites and Skill list", "<b>Who can book.</b> Prerequisites, level tracking and the skill list."]] },
+    { "id": "changes", "tag": "Part four", "h": "Editing and pushing changes to classes",
+      "intro": "<p>Find the class type with the search box or the name buttons above the list, then tap <span class='k'>Edit</span>.</p>",
+      "body": [
+        ["Change what you need, then save", "Tap <span class='k'>Save class type</span> at the top or bottom of the form. New classes made from it use the new settings."],
+        ["Update classes already on the schedule", "Classes you already scheduled keep their own settings. To copy your changes onto them, tap <span class='k'>Apply to upcoming classes…</span> in the editor, or <span class='k'>Apply to upcoming classes</span> at the top of the page for every class type."],
+        ["Fill in missing categories", "Set <span class='k'>Current</span> to <span class='k'>No category</span> to see class types without one, and pick a category right in the list."]
+      ] },
+    { "id": "archive", "tag": "Part five", "h": "Archiving a class type you no longer run",
+      "intro": "<p>Archive instead of deleting, so its history stays.</p>",
+      "body": [
+        ["Tap <span class='k'>⋯</span>, then <span class='k'>Delete</span>", "You’ll be asked whether to archive or delete."],
+        ["Choose <span class='k'>Archive</span>", "It keeps the class type and its history, switches it off so nothing new is booked or scheduled with it, and moves it to the <span class='k'>Archived</span> list."],
+        ["Bring one back", "Set <span class='k'>Current</span> to <span class='k'>Archived</span> and tap <span class='k'>Restore</span>. It comes back inactive; turn on <span class='k'>Active (bookable)</span> in Edit when you want it bookable."]
+      ],
+      "alert": ["Delete for good can’t be undone", "Classes already scheduled stay, but without a class type, and its repeating schedule rules are removed. Archive unless you’re sure."],
+      "shots": [["img/manager-class-types-4.webp", "Delete or archive pop-up with Cancel, Delete for good and Archive buttons", "<b>Archive or delete.</b> Archive keeps everything and can be undone."]] }
+  ],
+  "card": { "desc": "Create, edit and archive the class types every class on your schedule is built from.", "img": "img/manager-class-types-1.webp" }
+}

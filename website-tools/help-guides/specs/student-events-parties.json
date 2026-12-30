@@ -1,0 +1,72 @@
+{
+  "slug": "student-events-parties",
+  "group": "Students",
+  "title": "Events, workshops and parties: tickets and booking",
+  "short": "Events, workshops and parties",
+  "search": "How to find events and workshops in your studio's booking app, buy tickets at member prices, show your ticket QR code at the door, transfer a ticket, and book a party or private event.",
+  "h1": "Events, workshops &amp; parties",
+  "lead": "Showcases, socials and workshops all live on one Events page. Buy a ticket in the app, show the code at the door, and you’re in. Parties are booked through Kora or your studio’s website.",
+  "must": "<b>Show the ticket from the app, not a screenshot.</b> If your studio uses live tickets, the code changes every 30 seconds and a screenshot won’t scan.",
+  "jump": [["find", "Finding events"], ["buy", "Buying tickets"], ["door", "Your ticket at the door"], ["workshops", "Workshops"], ["parties", "Parties and private events"]],
+  "heroImg": "img/student-events-parties-1.webp",
+  "sections": [
+    {
+      "id": "find", "tag": "Part one", "h": "Finding events",
+      "intro": "<p>Tap <span class='k'>Events</span> in the menu. If it isn’t there, your studio hasn’t turned Events on.</p>",
+      "body": [
+        ["Browse the list", "Each card shows the date, time, place and description. A 🎟️ next to the title means you can buy tickets in the app."],
+        ["Switch the view", "<span class='k'>Calendar</span> shows a month with a dot on each day that has an event; tap a day to see them. <span class='k'>Past</span> shows events that have already happened."],
+        ["Tap <span class='k'>Interested</span>", "It saves the event to your Home screen and adds you to the count of people who are keen. Tap again to undo."]
+      ]
+    },
+    {
+      "id": "buy", "tag": "Part two", "h": "Buying tickets",
+      "intro": "<p>Ticket sales sit at the bottom of the event’s card.</p>",
+      "body": [
+        ["Check your price", "If you have a membership with a lower price, you’ll see it marked <b>(member price)</b>. Early-bird prices show the full price crossed out. <b>38 left</b> tells you how many tickets remain."],
+        ["Pick how many", "Change <span class='k'>Qty</span>. Have a code? Type it in <span class='k'>Promo code</span> and tap <span class='k'>Apply</span> to see the new total."],
+        ["Tap <span class='k'>Confirm &amp; Pay</span>", "<span class='k'>Confirm your ticket</span> shows the GST, any service fee and the total. Nothing is charged yet. A free event says <span class='k'>Get ticket</span> instead."],
+        ["Tap <span class='k'>Pay</span>", "Your saved card is charged once (if you have none, you type it in right there). You’ll see <b>Ticket confirmed!</b> and the ticket is emailed to you as well."]
+      ],
+      "note": "If it says <b>Sold out</b>, <b>Ticket sales are closed</b> or <b>Online payment isn’t set up yet</b>, contact your studio.",
+      "shots": [["img/student-events-parties-1.webp", "An event card for a Spring Showcase with date, place, description, a $10 member price with 38 left, quantity and promo code boxes, a Confirm and Pay button and an Interested button", "<b>An event.</b> Your price, how many are left and the buy button."]]
+    },
+    {
+      "id": "door", "tag": "Part three", "h": "Your ticket at the door",
+      "intro": "<p>Your tickets appear at the top of Events under <span class='k'>🎟️ My tickets</span>, and on your Home screen.</p>",
+      "body": [
+        ["Tap <span class='k'>View ticket</span>", "Your QR code opens with your name, a short ticket code and a live clock. Bought more than one? Tap <span class='k'>Next ticket ›</span>."],
+        ["Show it at the door", "Turn your screen brightness up. Staff scan the code and you’ll see <b>✓ Checked in</b>."],
+        ["Live tickets", "If your studio turns on screenshot protection, the code says <b>Live code</b> and changes every 30 seconds. It keeps working without signal once it’s open, so open it before you arrive if the door has poor reception."],
+        ["Can’t go?", "Tap <span class='k'>↗ Transfer</span>, enter their name and email, and tap <span class='k'>Transfer ticket</span>. They get it by email (and in their app if they have an account). Your copy stops working straight away."]
+      ],
+      "note": "<span class='k'>Open full ticket</span> opens the same ticket as a web page. <span class='k'>📨 Invite friends</span> on the event shares a link so friends can buy their own.",
+      "shots": [
+        ["img/student-events-parties-2.webp", "Events page with a My tickets card and a View ticket button above the event, which shows You're going! and an Invite friends button", "<b>My tickets.</b> One tap to your QR code."],
+        ["img/student-events-parties-3.webp", "A ticket pop-up with a QR code, a Live code bar counting down, a live clock, the holder name and ticket code, and Open full ticket, Transfer and Done buttons", "<b>A live ticket.</b> The code changes every 30 seconds."]
+      ]
+    },
+    {
+      "id": "workshops", "tag": "Part four", "h": "Workshops",
+      "intro": "<p>Workshops are short courses of one to three days, often with a guest instructor. They’re on the schedule and can show on Events too.</p>",
+      "body": [
+        ["Open the workshop", "On Events, tap <span class='k'>🎓 See the workshop &amp; sign up</span>. You can also tap it on the schedule like any class."],
+        ["Check your price", "The class page shows your own price, such as a lower price for some memberships or for staff, and a short bio of the guest instructor."],
+        ["Tap <span class='k'>Register for workshop</span>", "One sign-up covers every day of it. You’ll see the total before you pay."]
+      ],
+      "alert": ["Passes don’t cover workshops", "Class packs and memberships can’t be used for a workshop. It’s always paid on its own."]
+    },
+    {
+      "id": "parties", "tag": "Part five", "h": "Parties and private events",
+      "intro": "<p>There’s no party page in the booking app itself. Depending on what your studio has set up, you book one in one of these ways.</p>",
+      "body": [
+        ["Ask Kora", "Open Kora (the chat button in the corner) and say you’d like to book a party. Kora shows your studio’s party packages, checks open times on the date you want and asks for the headcount and your contact details, one question at a time."],
+        ["Pay the deposit", "Kora gives you a link to pay the <b>non-refundable deposit</b>. Paying holds your place for that time; someone from the studio then follows up to confirm the time and details."],
+        ["Or use your studio’s website", "If the website has party booking, pick a package and date and send the request. Once the studio approves it you’re emailed a payment link, and the date is held for a few days while you pay."],
+        ["Still unsure?", "Tap <span class='k'>Talk to a human</span> in Kora and your question goes to the studio."]
+      ],
+      "note": "Party booking only appears if your studio offers packages online. Extra-guest fees and any balance after the deposit are arranged with the studio directly."
+    }
+  ],
+  "card": { "desc": "Buy event and workshop tickets, show your QR code at the door, and book a party.", "img": "img/student-events-parties-1.webp" }
+}

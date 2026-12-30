@@ -1,0 +1,52 @@
+{
+  "slug": "student-cancel-class",
+  "group": "Students",
+  "title": "Cancelling a class, late cancels and getting credit back",
+  "short": "Cancel a class",
+  "search": "How to cancel a class booking or leave a waitlist in the booking app, how the cancellation window works, late cancel and no-show rules for members and non-members, and what credit you get back.",
+  "h1": "Cancelling a class",
+  "lead": "Plans change. Cancel in the app as early as you can: your spot goes straight to the next person on the waitlist, and the app tells you exactly what you’ll get back before you confirm.",
+  "must": "<b>The app always shows what you’ll get back, and any fee, before you cancel.</b> Read the line in the confirm box. Nothing happens until you tap <span class='k'>Cancel booking</span>.",
+  "jump": [["cancel", "Cancel a booking"], ["window", "How late is too late"], ["back", "What you get back"], ["waitlist", "Leave a waitlist"]],
+  "heroImg": "img/student-cancel-class-2.webp",
+  "sections": [
+    { "id": "cancel", "tag": "Part one", "h": "Cancel a booking", "intro": "<p>You cancel from the class itself.</p>",
+      "body": [
+        ["Open the class", "Find it on the <span class='k'>Schedule</span> (it shows <b>Booked</b>) or on Home, and tap it."],
+        ["Tap <span class='k'>Cancel booking</span>", "It’s the red button at the bottom of <span class='k'>Class details</span>."],
+        ["Part of a series?", "The app asks <b>What do you want to cancel?</b> Pick <b>Just the class on…</b> to stay in the rest of the course, or <b>The whole course</b>. Each choice shows what you’d get back."],
+        ["Read the line and confirm", "<b>Cancel this booking?</b> says what comes back, for example a make-up credit and its use-by date. Tap <span class='k'>Cancel booking</span> to finish, or <span class='k'>No</span> to keep it."]
+      ],
+      "note": "Would rather go another day? Tap <span class='k'>Move to another class</span> instead. It moves you to another class of the same type with what you booked with, and it’s free unless you’re already inside the late window.",
+      "shots": [
+        ["img/student-cancel-class-1.webp", "Class details for a booked series class with Cancel booking and Move to another class buttons", "<b>A booked class.</b> Cancel or move it from here."],
+        ["img/student-cancel-class-2.webp", "The Cancel this booking? box saying you will get a make-up credit, with No and Cancel booking buttons", "<b>Before you confirm.</b> The box says what you’ll get back."]
+      ] },
+    { "id": "window", "tag": "Part two", "h": "How late is too late", "intro": "<p>Your studio sets its own windows, counted back from the start of the class. A class type can have its own.</p>",
+      "body": [
+        ["In good time", "Well ahead of the class (by default more than 7 days). Usually everything goes back."],
+        ["Short notice", "Closer to the class (by default 2 to 7 days). Usually your credit comes back, but members may pay a short-notice fee."],
+        ["Late", "Inside the late window (by default the last 48 hours). Usually nothing goes back, members may pay a late-cancel fee, and it counts as a late cancel."],
+        ["After the class starts", "You can’t cancel in the app any more. Some classes also close cancelling a set number of hours before; they show <b>Booked ✓ · Cancellation closed</b>. Contact your studio if something came up."]
+      ],
+      "note": "Not sure of the rules for a class? Open it and read <b>Cancellation policy</b>, or tap <span class='k'>Review our cancellation policies</span> in the cancel box.",
+      "alert": ["Members and non-members are treated differently", "Fees are for members only. If you don’t have a membership (you paid for the class, a class pack or the course itself), you never pay a cancellation or no-show fee, but a late cancel gives nothing back. Your studio can turn this rule off, so the cancel box is always the final word."] },
+    { "id": "back", "tag": "Part three", "h": "What you get back", "intro": "<p>It depends on how far ahead you cancel and how you booked.</p>",
+      "body": [
+        ["Booked with a pass", "The credit goes back on your pass."],
+        ["Paid for the class itself", "You get a make-up credit for that kind of class instead of money. It has a use-by date."],
+        ["Unlimited membership", "Nothing was used, so nothing comes back. Just book again."],
+        ["One week of a series", "Missing or cancelling a week gives a make-up credit for that class, because your spot was held. Changed your mind? Open that week and tap <span class='k'>Get back into this week</span> while there’s a spot."],
+        ["The whole series", "Before the late window of the first class, your credits go back. After that, the weeks still to come become make-up credits, and you pay at most one fee."]
+      ],
+      "note": "Your credits and their use-by dates show under your passes on Home. Missed a class without cancelling? It counts as used, and a member may be charged a no-show fee if your studio has one. You get an email whenever a fee is charged.",
+      "alert": ["Unpaid fee?", "Until a fee is paid you can’t book another class. Pay it from the booking screen or under Profile → Payments & wallet, where you can also tap Dispute if you think it’s a mistake."] },
+    { "id": "waitlist", "tag": "Part four", "h": "Leave a waitlist", "intro": "<p>You can leave a waitlist at any time, right up to the class.</p>",
+      "body": [
+        ["Open the class", "It shows your place in line."],
+        ["Tap <span class='k'>Leave waitlist</span>", "The confirm box says <b>You’ll leave the waitlist. Nothing is charged.</b> Tap <span class='k'>Cancel booking</span> to confirm."],
+        ["Booked in automatically?", "If you chose <span class='k'>Book me in automatically</span> and a spot opened, you’re now booked, not waiting. Cancel it the normal way, and the usual rules apply."]
+      ] }
+  ],
+  "card": { "desc": "Cancel a booking or leave a waitlist, and see what you get back when you cancel early or late.", "img": "img/student-cancel-class-2.webp" }
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "staff-time-card",
+  "group": "Staff",
+  "title": "Your time card: logging hours, tap to teach and pay rates",
+  "short": "Your time card and hours",
+  "search": "A Kronara help guide for staff: logging classes and shifts on your time card in the staff app, editing and deleting entries, the pay period deadline and what the Late tag means, putting a class on your time card by tapping the check-in sticker (Tap to teach), covering a class, and setting your pay rates.",
+  "h1": "Your time card",
+  "lead": "Your time card is where your classes and shifts go so you get paid. Add them by hand, or let a tap on the studio&rsquo;s check-in sticker add the class you teach for you.",
+  "must": "<b>There&rsquo;s no separate Submit button.</b> Every shift you <span class='k'>Save</span> is already in. Just make sure it&rsquo;s all there by the <b>Submit by</b> date on your Home screen.",
+  "jump": [["log", "Adding hours"], ["fix", "Editing and deleting"], ["period", "Pay periods and tags"], ["tap", "Tap to teach"], ["rates", "Your pay rates"]],
+  "heroImg": "img/staff-time-card-home.webp",
+  "sections": [
+    {
+      "id": "log", "tag": "Part one", "h": "Adding hours by hand",
+      "intro": "<p>For a class, a front desk shift, a party, or anything else you were paid to do.</p>",
+      "body": [
+        ["Tap <span class='k'>Log hours</span>", "It&rsquo;s on the <span class='k'>My hours</span> card on your Home screen. The <span class='k'>Log a Class</span> form opens."],
+        ["Pick the <span class='k'>Date</span> and <span class='k'>Location</span>", "The date starts on today. If your classes repeat, <span class='k'>Copy Last Week</span> or <span class='k'>Copy 2 Weeks Ago</span> fills in what you logged on the same weekday back then."],
+        ["Fill in the shift", "Type the <span class='k'>Shift / Class name</span>, then tap the <span class='k'>Start time</span> and <span class='k'>End time</span>. The hours work themselves out. Your <span class='k'>Rate ($/hr)</span> fills in from your saved rates, and you can pick another one from the menu above it."],
+        ["Setup, cleanup or rigging", "If your studio pays for it, each shift has <span class='k'>Setup</span>, <span class='k'>Cleanup</span> and <span class='k'>Rigging</span> switches. Turn one on and pick the minutes. That time is paid at your setup and cleanup rate. No switches? Your studio hasn&rsquo;t turned this on."],
+        ["Tap <span class='k'>Save</span>", "Worked more than one thing that day? Tap <span class='k'>Add another shift</span> first, then save them all at once. They show up under <span class='k'>This Pay Period</span>."]
+      ],
+      "note": "Already logged that shift? If a new one starts within about 15 minutes of one you have on the same day, the app warns you it may be a duplicate and doesn&rsquo;t save it. If it really is a second shift, <span class='k'>Submit anyway (needs approval)</span> sends it to payroll to check first.",
+      "shots": [["img/staff-time-card-1.webp", "The Log a Class form with a shift for Pole Level 1 from 6:00 PM to 7:00 PM, 1 hour at the default rate of 30 dollars", "<b>One shift filled in.</b> Hours and total work themselves out."]]
+    },
+    {
+      "id": "fix", "tag": "Part two", "h": "Editing and deleting",
+      "intro": "<p>Fix a mistake yourself, as long as the shift hasn&rsquo;t been paid yet.</p>",
+      "body": [
+        ["Open your time card", "Tap <span class='k'>See my time card</span> on the <span class='k'>My hours</span> card and scroll to <span class='k'>This Pay Period</span>."],
+        ["Tap <span class='k'>Edit</span> on the shift", "Change what&rsquo;s wrong and tap <span class='k'>Save changes</span>. The total is worked out again from the hours and rate."],
+        ["Tap <span class='k'>Delete</span> to remove it", "Or <span class='k'>Delete day</span> to clear a whole day. An <span class='k'>Undo</span> shows at the bottom for a few seconds if you change your mind."],
+        ["Already paid? Ask payroll", "Once a shift has been paid, you can&rsquo;t change or delete it yourself. The app tells you payroll has to approve it and offers to send them your change. You can follow it up under <span class='k'>My Flags</span>."]
+      ],
+      "shots": [["img/staff-time-card-2.webp", "This Pay Period showing one shift, Pole Level 1 at South from 6:00 PM to 7:00 PM, 30 dollars, with Edit and Delete buttons", "<b>Your saved shift.</b> Edit or Delete it until it&rsquo;s paid."]]
+    },
+    {
+      "id": "period", "tag": "Part three", "h": "Pay periods, deadlines and tags",
+      "intro": "<p>What the numbers and labels on your time card mean.</p>",
+      "body": [
+        ["<span class='k'>My hours</span>", "Shows the dates of the current pay period and the hours you&rsquo;ve logged in it so far."],
+        ["<span class='k'>Submit by end of day</span>", "Your deadline for this pay period, with the days left. You have until the end of the day after the period ends, and your studio may give you a few more days."],
+        ["<span class='k'>Late</span>", "A shift added after that deadline, or for an earlier period. It&rsquo;s still paid, just on the next payroll. <span class='k'>Late · paid</span> with a date means it has gone out."],
+        ["Flagged", "Payroll has a question about a shift. You&rsquo;ll see a banner on Home: open it, read the note and tap <span class='k'>Respond to Flag</span>. A flagged shift isn&rsquo;t paid until it&rsquo;s sorted."]
+      ],
+      "note": "Need a past period? Pick it from the pay period menu at the top of your time card, or open Profile → Pay for your pay history."
+    },
+    {
+      "id": "tap", "tag": "Part four", "h": "Tap to teach",
+      "intro": "<p>Tap the studio&rsquo;s check-in sticker when you arrive to teach, and the class goes on your time card for you. Your studio has to turn Tap to teach on first. See the <a href='sign-in-to-class.html'>Sign in to class with a tap</a> guide for how to tap.</p>",
+      "body": [
+        ["Tap the check-in sticker", "Do it from a little before your class starts until 30 minutes after it ends. You&rsquo;ll see <span class='k'>Teaching today?</span> with the classes on at that location."],
+        ["Your own class adds itself", "If it&rsquo;s on the schedule as yours, it goes straight on your time card at your usual rate: <span class='k'>Added to your time card</span>. Otherwise tap <span class='k'>I&rsquo;m teaching this</span>."],
+        ["Covering someone?", "Tap <span class='k'>I&rsquo;m covering this</span>, then <span class='k'>Yes, I&rsquo;m covering</span>. The class moves to you on the schedule, and the instructor who was booked and the managers are told. If they already logged it, their entry is flagged for payroll to check."],
+        ["No rate yet? Add it there", "If you&rsquo;ve never been paid for that class, it asks what you make an hour. Type it in, leave <span class='k'>Save as my rate for …</span> on to keep it for next time, and tap <span class='k'>Save rate</span>. Or tap <span class='k'>Later</span> and add the rate on your time card."]
+      ],
+      "note": "No tap, no automatic entry. Forgot to tap? Add the class by hand. If the class has already been added, the page says <b>Already on your time card</b>.",
+      "shots": [["img/tap-teach.webp", "The check-in page showing Teaching today? with one class Added to your time card and another with an I'm covering this button", "<b>Teaching today?</b> Your class is added. Covering? Tap the button."]]
+    },
+    {
+      "id": "rates", "tag": "Part five", "h": "Your pay rates",
+      "intro": "<p>Save your rates once and your time card fills them in.</p>",
+      "body": [
+        ["Open <span class='k'>Pay</span> in your Profile", "Tap your photo at the top, then <span class='k'>Pay</span>, and scroll to <span class='k'>Your rates</span>."],
+        ["Your default rate", "<span class='k'>Default pay rate ($/hr)</span> fills the rate on new shifts. Tap <span class='k'>Save default rate</span>."],
+        ["Rates for certain classes", "Under <span class='k'>Rates for certain classes</span>, tap <span class='k'>Add a rate</span>. Give it a <span class='k'>Name</span>, the rate, and the words in class names it&rsquo;s for (like <i>hoop, lyra</i>). Tap <span class='k'>Save</span>."],
+        ["Raises wait for payroll", "A raise, or a new rate higher than your default, goes to payroll to approve first. You&rsquo;ll see it marked as waiting, and until then your time card uses the rate you had."]
+      ],
+      "note": "Setup and cleanup time is paid at your studio&rsquo;s base rate, shown under your rates. Only your studio can change it. Not sure what your rate is? Ask your manager rather than guessing.",
+      "shots": [["img/staff-time-card-3.webp", "The Add a rate box with the name Aerial Hoop, a rate of 35 dollars an hour, and the words hoop and lyra", "<b>A rate for certain classes.</b> Any class with those words gets this rate."]]
+    }
+  ],
+  "card": { "desc": "Log classes and shifts, fix mistakes, let a tap add the class you teach, and set your pay rates.", "img": "img/staff-time-card-home.webp" }
+}

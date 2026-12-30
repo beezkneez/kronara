@@ -1,0 +1,59 @@
+{
+  "slug": "student-book-class",
+  "group": "Students",
+  "title": "Finding and booking a class in the booking app",
+  "short": "Book a class",
+  "search": "How to find a class on the Schedule, narrow it down with filters, book it with a pass or membership, join a waitlist, register for a series and add it to your calendar.",
+  "h1": "Booking a class",
+  "lead": "Everything your studio runs is on the <b>Schedule</b> tab. Find a class, check the details, and book it in a few taps. If it’s full, join the waitlist and the app tells you when a spot opens.",
+  "must": "<b>A series is booked from its first class.</b> Multi-week courses are registered as a whole with <span class='k'>Register for this series</span>. Later weeks only take single bookings if your studio allows drop-ins.",
+  "jump": [["find", "Find a class"], ["filters", "Filters"], ["book", "Book it"], ["waitlist", "Waitlist"], ["calendar", "Your calendar"]],
+  "heroImg": "img/student-book-class-1.webp",
+  "sections": [
+    { "id": "find", "tag": "Part one", "h": "Find a class", "intro": "<p>The Schedule shows every class you can book, day by day.</p>",
+      "body": [
+        ["Tap <span class='k'>Schedule</span>", "It’s the calendar icon in the bar at the bottom of the app."],
+        ["Pick <span class='k'>Series</span>, <span class='k'>Drop-ins</span> or <span class='k'>All</span>", "<b>Series</b> are multi-week courses. <b>Drop-ins</b> are single classes. <b>All</b> shows both."],
+        ["Choose how to see it", "Switch between <span class='k'>Day</span>, <span class='k'>Week</span>, <span class='k'>Month</span> and <span class='k'>List</span>. Use the arrows to move through the dates, or <span class='k'>Today</span> to jump back."],
+        ["Search by name", "Type in the search box next to the date heading to find a class or instructor by name."]
+      ],
+      "note": "Each class shows its time, location, instructor and how many spots are left. A <b>Series · 3/6</b> tag means week 3 of a 6-week course, and <b>Drop-in OK</b> means you can book that one week by itself.",
+      "shots": [["img/student-book-class-1.webp", "The Schedule tab in list view with classes for today, each with a Book or Drop in button", "<b>The Schedule.</b> Tap a class for details, or tap Book straight from the list."]] },
+    { "id": "filters", "tag": "Part two", "h": "Narrow it down with filters", "intro": "<p>Filters help when your studio has lots of classes or more than one location.</p>",
+      "body": [
+        ["Tap <span class='k'>Filters</span>", "The filter bar opens. Pick a location, room, instructor, category, class, type or day. You can tick more than one in each list."],
+        ["Use the quick buttons", "<span class='k'>Starting only</span> shows classes you can start now (week 1 of a series, or single classes). <span class='k'>Classes I can take</span> hides ones you don’t have the level for yet. <span class='k'>Recommended</span> shows classes picked for you."],
+        ["Tidy the bar with Customize", "Tap the sliders icon to choose which filters show. Untick the ones you never use and they stay hidden on this phone."],
+        ["Tap <span class='k'>Hide filters</span> when you’re done", "The bar folds away but your filters stay on. If any are still narrowing the list, the button says so, for example <b>2 filters on — show</b>."]
+      ],
+      "note": "The other icons save your filters for next time, alert you when a new class like this is posted, and clear every filter at once.",
+      "shots": [["img/student-book-class-2.webp", "The open filter bar with quick buttons and dropdowns for location, room, instructor, category, class, type and day", "<b>Filters open.</b> The sliders icon (Customize) picks which ones show."]] },
+    { "id": "book", "tag": "Part three", "h": "Book it", "intro": "<p>Open a class to see everything about it before you book.</p>",
+      "body": [
+        ["Tap the class", "<span class='k'>Class details</span> shows the date and time, instructor, location, price, what to bring and the cancellation policy."],
+        ["Tap <span class='k'>Book this class</span>", "If you book from the list instead, you’ll first see the class info. Tick <b>I’ve read…</b> and tap <span class='k'>Continue to book</span>."],
+        ["Choose what pays for it", "If more than one pass, membership or make-up credit covers the class, the app asks <b>What do you want to use?</b> with the best one picked. Some classes also offer <b>or pay by card</b>."],
+        ["No pass yet?", "You’ll see your options: pay for this one class, or buy a pass or membership, which then books you in."],
+        ["You’re booked", "A <b>You’re booked!</b> page confirms it, and the class shows <b>Booked</b> on the Schedule and on Home."]
+      ],
+      "note": "<b>Series:</b> open week 1 and tap <span class='k'>Register for this series</span>. That books every week at once. If a series has already started and your studio allows late sign-ups, you’ll see <span class='k'>Join the series</span> for the classes that are left.",
+      "alert": ["First booking?", "Your studio may ask you to sign its waiver before your first class. It opens by itself when you tap Book."],
+      "shots": [["img/student-book-class-3.webp", "Class details for a drop-in class showing time, instructor, location, prices and a Book this class button", "<b>Class details.</b> The button at the bottom says what you can do."]] },
+    { "id": "waitlist", "tag": "Part four", "h": "Join a waitlist", "intro": "<p>When a class is full, the button says <span class='k'>Join the waitlist</span> instead (if the class has one).</p>",
+      "body": [
+        ["Tap <span class='k'>Join the waitlist</span>", "The app explains how that class’s waitlist works. Joining is free and doesn’t use a credit."],
+        ["Choose what happens when a spot opens", "<span class='k'>Book me in automatically</span>: you’re booked in with your pass or membership and you’re expected to come. <span class='k'>Just let me know</span>: you get a notification and claim it yourself."],
+        ["When a spot opens", "You get a push and an email. If you were offered the spot, open the class and tap <span class='k'>Claim your spot</span>. Someone else may claim it first."],
+        ["See your place", "The class shows <span class='k'>Leave waitlist (#2)</span> with your place in line."]
+      ],
+      "note": "If you were booked in automatically, the usual cancellation policy applies, so cancel in good time if you can’t go. You can change your choice from the class at any time.",
+      "shots": [["img/student-book-class-4.webp", "How this waitlist works, with the choices Book me in automatically and Just let me know", "<b>Joining a waitlist.</b> Pick how you want a free spot handled."]] },
+    { "id": "calendar", "tag": "Part five", "h": "Add it to your calendar", "intro": "<p>Keep your classes next to everything else in your week.</p>",
+      "body": [
+        ["Right after booking", "Tap <span class='k'>Add to calendar</span> on the You’re booked! page. For a series it says <b>Add all 6 classes to calendar</b>."],
+        ["Or sync every booking", "Open your profile settings and find <b>Sync to your calendar</b>. Tap <span class='k'>Connect Google Calendar</span>, or <span class='k'>Get my calendar link (Apple / Outlook)</span>."],
+        ["It keeps itself up to date", "Synced classes appear in a calendar called <b>My Classes</b>. New bookings show up on their own; Google can take a few hours the first time."]
+      ] }
+  ],
+  "card": { "desc": "Find a class on the Schedule, use filters, book with your pass or membership, and join a waitlist.", "img": "img/student-book-class-1.webp" }
+}

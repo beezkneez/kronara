@@ -1,0 +1,60 @@
+{
+  "slug": "student-referrals-community",
+  "group": "Students",
+  "title": "Referrals and Community in the booking app",
+  "short": "Referrals and Community",
+  "search": "How to share your referral link or code, see the friends you brought and the rewards you earn, and how to join, post, cheer and comment in your studio’s Community feed.",
+  "h1": "Referrals and Community",
+  "lead": "Bring a friend and get rewarded, then cheer each other on in your studio’s Community feed.",
+  "jump": [["share", "Sharing your link"], ["rewards", "Friends and rewards"], ["community", "Community"], ["post", "Posting and cheering"]],
+  "heroImg": "img/student-referrals-community-1.webp",
+  "sections": [
+    {
+      "id": "share", "tag": "Part one", "h": "Sharing your referral link",
+      "intro": "<p>Every student gets their own link and code.</p>",
+      "body": [
+        ["Open <span class='k'>Referrals</span>", "Tap your picture at the top right, then <span class='k'>Referrals</span>. The top of the page tells you what you get, and what your friend gets, when they join."],
+        ["Share it", "Tap <span class='k'>Share my link</span> to send it by text, social media or anything else on your phone, or <span class='k'>Copy link</span> to paste it yourself."],
+        ["Make the code your own", "Tap <span class='k'>Make it mine</span>, type 6 to 16 letters or numbers, and tap <span class='k'>Save</span>. Your link changes to match, which is handy for a social media bio. Links you already shared keep working."]
+      ],
+      "note": "Referrals are something your studio turns on. If you don’t see the page, or it says the rewards aren’t running right now, your studio isn’t running them at the moment.",
+      "shots": [["img/student-referrals-community-1.webp", "The Referrals page: what you get, your code and link, and the Share my link, Copy link and Make it mine buttons", "<b>Your link and code.</b> Share it, or make the code your own."]]
+    },
+    {
+      "id": "rewards", "tag": "Part two", "h": "Friends you brought, and your rewards",
+      "intro": "<p>The same page keeps track of everyone who used your link.</p>",
+      "body": [
+        ["How a friend counts", "Your friend signs up with your link, or types your code when they check out. Their purchase has to be within the time your studio sets (for example, 30 days of signing up). One reward per friend."],
+        ["What you earn", "Under <span class='k'>What you earn when a friend joins</span> you’ll see the reward for each kind of purchase. Your reward is <b>wallet money</b>: it lands in your wallet in the app, and you spend it at checkout like cash. If your studio gives your friend a discount too, it comes straight off their purchase."],
+        ["When it arrives", "Your studio may hold the reward for a few days after your friend’s purchase, until it can’t be refunded. You’ll get a message when the money is in your wallet."],
+        ["Check on your friends", "Under <span class='k'>Friends you’ve referred</span>, each friend shows where they’re at: already paid into your wallet, on its way with a date, or <span class='k'>Hasn’t joined yet</span>."]
+      ],
+      "note": "Friends who came in on a free guest week reward you with free days on your membership instead of wallet money.",
+      "shots": [["img/student-referrals-community-2.webp", "The lower part of the Referrals page: what you earn per purchase, a list of referred friends with their status, and the fine print", "<b>Friends and rewards.</b> See who joined and what’s on its way."]]
+    },
+    {
+      "id": "community", "tag": "Part three", "h": "The Community tab",
+      "intro": "<p>A feed just for your studio: wins, milestones and classmates cheering each other on.</p>",
+      "body": [
+        ["Open <span class='k'>Community</span>", "Tap <span class='k'>Community</span> in the bar at the bottom of the screen."],
+        ["Join in", "You stay private until you choose to join. Tap <span class='k'>Turn on &amp; join →</span> to start posting and appear in the feed."],
+        ["Find your way around", "<span class='k'>All</span> shows everything shared with you. <span class='k'>My Feed</span> shows your own posts and people you’ve favourited. <span class='k'>Groups</span> are smaller circles you can join. <span class='k'>People</span> is where you find friends and journal buddies. <span class='k'>My Profile</span> is what other students see about you."],
+        ["Change your settings", "Tap the gear at the top right for your Community settings, such as whether others can find you."]
+      ],
+      "note": "Community is something your studio turns on. If there’s no Community tab, your studio doesn’t use it. On a free guest week you can read, cheer and reply, and sharing your own posts opens once you join the studio."
+    },
+    {
+      "id": "post", "tag": "Part four", "h": "Posting, cheering and commenting",
+      "intro": "<p>Share a win, or cheer on someone else’s.</p>",
+      "body": [
+        ["Choose who sees it", "At the top of <span class='k'>All</span>, pick who to share with: <span class='k'>Whole studio</span>, <span class='k'>Friends only</span>, one of your classes, or one of your groups."],
+        ["Write and post", "Type in the box, tap <span class='k'>Photo/Video</span> to add up to 6 pictures or videos, then tap <span class='k'>Post</span>."],
+        ["Cheer and comment", "Tap the clapping hands under a post to cheer it, or the speech bubble to read and add comments. You can reply to a comment too."],
+        ["More options", "Tap <span class='k'>⋯</span> on a post. On your own posts you can edit or delete. On someone else’s you can view their profile, favourite them, block them or <span class='k'>Report post</span>."]
+      ],
+      "alert": ["Think before you post", "Anyone who can see a post could take a screenshot of it. Only share what you’re happy for them to keep."],
+      "shots": [["img/student-referrals-community-3.webp", "The Community tab with All, My Feed, Groups, People and My Profile tabs, the Share with picker, the post box with Photo/Video and Post buttons, and a post with cheer and comment counts", "<b>Community.</b> Pick who sees it, write, and tap Post."]]
+    }
+  ],
+  "card": { "desc": "Share your referral link, track your rewards, and post and cheer in your studio’s Community feed.", "img": "img/student-referrals-community-1.webp" }
+}

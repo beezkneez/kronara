@@ -1,0 +1,61 @@
+{
+  "slug": "student-payments-wallet",
+  "group": "Students",
+  "title": "Payments and wallet: cards, credit, receipts and gift cards",
+  "short": "Payments, wallet and gift cards",
+  "search": "How to change your card on file in your studio's booking app, use wallet credit, find receipts for past charges, and buy or redeem a gift card.",
+  "h1": "Payments &amp; wallet",
+  "lead": "One page holds your card, your wallet money, what’s coming up and every past charge with its receipt. Gift cards live next door.",
+  "must": "<b>Gift cards cost exactly their value.</b> No fee is added when you buy one. The service fee comes in when the card is spent, and the card pays it too.",
+  "jump": [["card", "Your card"], ["wallet", "Wallet credit"], ["receipts", "Past charges"], ["gift", "Gift cards"]],
+  "heroImg": "img/student-payments-wallet-1.webp",
+  "sections": [
+    {
+      "id": "card", "tag": "Part one", "h": "Your card on file",
+      "intro": "<p>Cards are stored securely by Stripe, the payment processor. Your studio never sees the full number.</p>",
+      "body": [
+        ["Open <span class='k'>Payments &amp; wallet</span>", "Tap your photo at the top, then <span class='k'>Payments &amp; wallet</span>. The three tiles at the top show your <b>Wallet</b>, your <b>Next charge</b> and your <b>Card</b>. Tap one to jump to it."],
+        ["Add or change a card", "Under <span class='k'>Payment method</span>, tap <span class='k'>Add a card</span> (or <span class='k'>Add another card</span>). Type the card details and tap <span class='k'>Save card</span>."],
+        ["Pick your main card", "Tap <span class='k'>Make default</span> next to the card memberships should use. <span class='k'>Remove</span> deletes a card you don’t want any more."],
+        ["Add a backup card", "If your studio turns this on, <span class='k'>Use as backup</span> picks a second card that’s tried once if a membership payment fails."]
+      ],
+      "note": "If your studio is still moving over from its old booking system, removing a card or changing your main card may be locked for a while. Adding a card still works.",
+      "shots": [["img/student-payments-wallet-1.webp", "The Payments and wallet page with tiles for wallet balance, next charge and card, a Coming up list and the Payment method card with Make default, Use as backup, Remove and Add another card", "<b>Payments &amp; wallet.</b> Your card, next charge and wallet at a glance."]]
+    },
+    {
+      "id": "wallet", "tag": "Part two", "h": "Wallet credit",
+      "intro": "<p>Your wallet holds money from refunds, gift cards and anything the studio adds for you. It spends like cash.</p>",
+      "body": [
+        ["See what you have", "The <span class='k'>Wallet</span> card shows your balance and <span class='k'>Recent activity</span>: every amount in or out, with the date and your balance after it."],
+        ["Spend it at checkout", "When you buy something, the <span class='k'>Use store credit</span> switch takes it off the total before your card is charged. It pays toward the total after GST."],
+        ["Choose the default", "In <span class='k'>Wallet settings</span>, <span class='k'>Use my wallet balance first</span> decides whether that switch starts on. Tap <span class='k'>Save</span> after changing it."]
+      ],
+      "note": "Your studio can also set wallet money to pay toward membership payments before your card. The <span class='k'>Credits</span> card further down lists class credits from your passes and any make-up credits.",
+      "shots": [["img/student-payments-wallet-2.webp", "The Wallet card explaining money from refunds, gift cards and the studio, a link to add a gift card code, and recent activity with two gift card entries", "<b>Wallet.</b> Every amount in and out, with your balance."]]
+    },
+    {
+      "id": "receipts", "tag": "Part three", "h": "Upcoming and past charges",
+      "intro": "<p>Know what’s coming, and find any receipt later.</p>",
+      "body": [
+        ["Check <span class='k'>Coming up</span>", "Your next membership payments and any course balances, each with the date and the full amount."],
+        ["Find a past charge", "<span class='k'>Past charges</span> lists each payment, what it was for and how it was paid. Tap <span class='k'>Show more</span> for older ones."],
+        ["Open the receipt", "<span class='k'>Receipt</span> opens it in the app, and <span class='k'>Print / save PDF</span> saves a copy. Card payments also have <span class='k'>Card receipt</span> from the card processor."]
+      ],
+      "note": "Refunds show on the charge they came from, with the amount and date, so you can tell a partial refund from a full one.",
+      "shots": [["img/student-payments-wallet-3.webp", "The Past charges list with four payments, each showing the amount, what it was for, the date, and Receipt and Card receipt buttons", "<b>Past charges.</b> A receipt for every payment, even ones made at the front desk."]]
+    },
+    {
+      "id": "gift", "tag": "Part four", "h": "Gift cards",
+      "intro": "<p>Gift cards show up when your studio has them turned on. Open the menu and tap <b>Buy</b> → <span class='k'>Gift cards</span>.</p>",
+      "body": [
+        ["Redeem a code", "Type it under <span class='k'>Redeem a gift card</span>. <span class='k'>Check balance</span> shows what’s on it. <span class='k'>Add to my credit</span> moves the whole balance into your wallet, and <span class='k'>Keep it as a gift card on my account</span> keeps it as a card you can use later or give away."],
+        ["Use it at checkout", "Type the code in <span class='k'>Gift card code</span>, or tap <span class='k'>Apply</span> next to a card already on your account. When the card pays, it also covers that purchase’s service fee, and the checkout says so. Anything left goes to your wallet."],
+        ["Buy one", "Under <span class='k'>Buy a gift card</span>, pick an amount (or type one), add who it’s from, the recipient’s name and email and a message. Pick a <span class='k'>Deliver on</span> date to send it later. Then tap <span class='k'>Continue to payment</span> and pay on the secure payment page."],
+        ["Keep it or pass it on", "Leave the recipient blank to keep the card on your account. Later, tap <span class='k'>Send as a gift</span> next to it to send it to someone."]
+      ],
+      "note": "You pay exactly the card’s value, with no fee or GST on top. A gift card the studio gave you for free (a prize, for example) carries no service fee when you spend it.",
+      "shots": [["img/student-payments-wallet-4.webp", "The Gift cards page with a gift card code box, Check balance, Add to my credit and Keep it as a gift card on my account buttons, and the start of Buy a gift card with amount buttons", "<b>Gift cards.</b> Redeem a code or buy one for someone."]]
+    }
+  ],
+  "card": { "desc": "Change your card, use wallet credit, find receipts, and buy or redeem gift cards.", "img": "img/student-payments-wallet-1.webp" }
+}

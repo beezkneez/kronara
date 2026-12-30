@@ -1,0 +1,77 @@
+{
+  "slug": "manager-students",
+  "group": "Managers",
+  "title": "Managing students: find, add, grant passes and merge accounts",
+  "short": "Managing students",
+  "search": "How managers find a student in the Kronara staff app, read the student page and its sections, add a new student, grant or revoke a pass or membership, merge duplicate accounts and book a student into a class.",
+  "h1": "Managing students",
+  "lead": "Everything about a student lives on one page: their plan, classes, payments, notes, waivers and history. This guide shows you how to find them, add new ones and fix the common problems.",
+  "must": "<b>Grant gives a pass away for free.</b> To charge the student, use <span class='k'>Sell a pass or membership</span> instead. A grant always asks you to say why, and the reason stays on the student’s record.",
+  "jump": [["find", "Finding a student"], ["page", "The student page"], ["add", "Adding a student"], ["passes", "Granting and revoking"], ["merge", "Duplicates and booking"]],
+  "heroImg": "img/manager-students-2.webp",
+  "sections": [
+    {
+      "id": "find", "tag": "Part one", "h": "Finding a student",
+      "intro": "<p>All your students are in one list under Booking.</p>",
+      "body": [
+        ["Open <span class='k'>Students</span>", "Tap <span class='k'>Booking</span> at the bottom, then <span class='k'>☰ Menu</span> and <span class='k'>🧑 Students</span> under <b>People</b>."],
+        ["Search", "Type in <span class='k'>Search name, email or phone</span>. The list narrows as you type. Use the buttons above it to switch between <span class='k'>Students</span>, <span class='k'>Children</span> and <span class='k'>Staff who take classes</span>."],
+        ["Looking for someone who left?", "Students who left are archived and hidden. Switch on <span class='k'>Show archived</span> to see them too."],
+        ["Open them", "Tap a student’s name to open their page. Tap <span class='k'>⋯</span> on their row for quick actions like <span class='k'>✏️ Edit</span>, <span class='k'>💳 Cards on file</span> or <span class='k'>🔀 Merge into another account</span>."]
+      ],
+      "note": "If you see “Read-only — you can view your students”, you can look but not change anything. Ask an admin for edit access to Students in Booking.",
+      "shots": [["img/manager-students-1.webp", "The Students list on a phone: Add student button, Students, Children and Staff who take classes buttons, a search box and a list of students with a ⋯ button on each row", "<b>The Students list.</b> Search, then tap a name to open the student."]]
+    },
+    {
+      "id": "page", "tag": "Part two", "h": "The student page",
+      "intro": "<p>The top shows who they are and what they have. Below that, their details are grouped into sections.</p>",
+      "body": [
+        ["Read the top", "You’ll see their name, email, how long they’ve been a student and coloured labels such as <span class='k'>Active</span>, their plan and <span class='k'>Waiver signed</span>. Cards show their <span class='k'>Plan</span>, <span class='k'>Next class</span>, classes <span class='k'>This month</span> and <span class='k'>Wallet</span>. Problems, like a declined card or no waiver, show in a box with a link to fix them."],
+        ["Open a section", "On a phone, tap a section to open it, and <span class='k'>‹ Back</span> to return. <b>Bookings</b>: <span class='k'>Classes</span>, <span class='k'>Attendance</span>, <span class='k'>Credits</span>. <b>Money</b>: <span class='k'>Memberships &amp; Passes</span>, <span class='k'>Upcoming Payments</span>, <span class='k'>Transaction History</span>, <span class='k'>Cards on File</span>. <b>Records</b>: <span class='k'>Notes</span>, <span class='k'>Skills</span>, <span class='k'>Par-Q</span>, <span class='k'>Waivers &amp; Agreements</span>."],
+        ["Keep notes", "In <span class='k'>Notes</span>, type what the team should know and tap <span class='k'>Save notes</span>. Notes are for staff only."],
+        ["Check the <span class='k'>Activity log</span>", "Under <b>More</b>, the activity log lists everything that happened on their account. Filter it with <span class='k'>Everything</span>, <span class='k'>Payments and passes</span> or <span class='k'>Done by staff</span>. Only admins and managers who can edit Students or the Schedule in Booking see this section."]
+      ],
+      "note": "<span class='k'>Student page</span> at the top switches between <span class='k'>Snapshot</span> (the layout shown here) and <span class='k'>Classic</span> (tabs). It’s your own choice and only changes how the page looks for you.",
+      "shots": [["img/manager-students-2.webp", "A student page: name, email, Active, pass and Waiver signed labels, Grant membership, Edit and Actions buttons, and cards for Plan, Next class, This month and Wallet", "<b>The student page.</b> The essentials at the top, the rest in sections below."]]
+    },
+    {
+      "id": "add", "tag": "Part three", "h": "Adding a student",
+      "intro": "<p>Most students sign up in the booking app themselves. Add one yourself when they sign up at the front desk.</p>",
+      "body": [
+        ["Tap <span class='k'>➕ Add student</span>", "It’s at the top of the Students list."],
+        ["Fill in their details", "Enter <span class='k'>Full name</span>, <span class='k'>Email</span> and <span class='k'>Phone</span>. Date of birth, emergency contact and pronouns are optional."],
+        ["Decide on the welcome email", "<span class='k'>Send welcome email</span> is on to start with. It emails them a secure link to set their own password. If you turn it off, they can’t sign in until you set a <span class='k'>Starter password</span> and give it to them."],
+        ["Tap <span class='k'>Save student</span>", "Only switch on <span class='k'>Marketing emails</span> or <span class='k'>SMS consent</span> if the student said yes to them."]
+      ]
+    },
+    {
+      "id": "passes", "tag": "Part four", "h": "Granting and revoking passes",
+      "intro": "<p>Open the student, then <span class='k'>Memberships &amp; Passes</span>.</p>",
+      "body": [
+        ["Tap <span class='k'>＋ Grant a membership</span> or <span class='k'>＋ Grant a pass or package</span>", "Pick it from the list. Choose <span class='k'>Comped Membership</span> for a free, unlimited membership with no end date. Anything your studio has switched off says “(turn it on to grant)”."],
+        ["Say <span class='k'>Why?</span> and tap <span class='k'>Grant</span>", "For example “staff perk” or “make-good”. You can’t grant without a reason. For a membership, <span class='k'>Schedule for a future start</span> lets you pick the day it begins."],
+        ["To take one away, tap <span class='k'>Revoke</span>", "It’s on the pass’s row, in the <span class='k'>Action</span> column (on a phone, swipe the table sideways). A box asks you to confirm and shows what will happen."],
+        ["Choose what happens next", "If they have classes booked, choose whether to keep or cancel them. Cancelling never refunds money. <span class='k'>Email them</span> is on to start with, so turn it off if you don’t want the student emailed. Then tap <span class='k'>Revoke</span>."]
+      ],
+      "alert": ["Revoking a membership with a commitment", "If the membership is still inside its minimum term, the box also shows the early-cancel fee. You can change the fee or waive it before you tap Revoke."],
+      "note": "Only staff who can edit Students in Booking can grant or revoke. Revoking is for passes and memberships. To give money back, use a refund instead.",
+      "shots": [
+        ["img/manager-students-3.webp", "The Grant a pass or package box with a pass picked, the Why? field filled in with Make-good for a cancelled class, and Grant and Cancel buttons", "<b>Granting a pass.</b> Pick it, say why, tap Grant."],
+        ["img/manager-students-4.webp", "The Revoke box: the pass name, the student’s other booked classes, a What happens to these classes? choice, Email them and Invite them back switches, and Cancel and Revoke buttons", "<b>Revoking.</b> You choose what happens to their classes and whether they’re emailed."]
+      ]
+    },
+    {
+      "id": "merge", "tag": "Part five", "h": "Duplicates and booking into a class",
+      "intro": "<p>Two accounts for one person happens more often than you’d think. And sometimes you need to book a student in yourself.</p>",
+      "body": [
+        ["Start a merge", "In the Students list, tap <span class='k'>⋯</span> on one of the two accounts and choose <span class='k'>🔀 Merge into another account</span>. Type the other account’s name or email and tap it."],
+        ["Pick the one to keep", "Tap <span class='k'>Keep this one</span> on the account you want to keep, then <span class='k'>Continue</span>. You’ll see what moves across: passes, payments, class bookings, skills and more. Tap <span class='k'>Merge accounts</span> and confirm. The other account is closed. You can’t undo a merge."],
+        ["Both have a paid membership?", "You can’t merge them yet. Cancel one membership first in <span class='k'>Memberships &amp; Passes</span>, then merge."],
+        ["Book a student into a class", "Open <span class='k'>📅 Schedule</span> in Booking and tap the class. On the roster, type in <span class='k'>➕ Add a student by name or email…</span>, pick them and tap <span class='k'>Add</span>. For a class in a series, choose <span class='k'>Just this class</span> or <span class='k'>This class and the rest of the series</span>."],
+        ["Settle the payment", "If their pass or membership doesn’t cover it, a payment box opens. Choose <span class='k'>Charge card on file</span>, <span class='k'>Send to their app to pay</span> (their spot is held), <span class='k'>Pay at the front desk (cash, debit, card terminal)</span>, or <span class='k'>No payment (emergency / exception)</span>."]
+      ],
+      "note": "To book students into classes, you need <b>Add students to classes</b> or edit access to the Schedule, plus view access to the Schedule to see rosters. If the student is missing the class’s prerequisites, you’ll see a warning. Only staff with <b>Override class prerequisites</b> can add them anyway."
+    }
+  ],
+  "card": { "desc": "Find students, read their page, add new ones, grant or revoke passes, merge duplicates and book them into classes.", "img": "img/manager-students-2.webp" }
+}

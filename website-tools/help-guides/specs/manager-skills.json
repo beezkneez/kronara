@@ -1,0 +1,69 @@
+{
+  "slug": "manager-skills",
+  "group": "Managers",
+  "title": "Skills and levels: progression, prerequisites and training videos",
+  "short": "Skills and levels",
+  "search": "How managers set up skill lists and levels in the Kronara staff app, use them as class prerequisites, mark a student’s skills complete or pass a level, and choose whether students see training videos.",
+  "h1": "Skills and levels",
+  "lead": "Skills are the moves a student learns. Group them into levels, like Pole 1 and Pole 2, and students can track their progress in the booking app. Classes can also require a level before someone books.",
+  "must": "<b>A passed level opens the next one.</b> A level passes when every skill is complete, when the student says they’re ready in their journal after the series, or when you switch on <span class='k'>Level passed</span>.",
+  "jump": [["what", "How skills work"], ["setup", "Setting up levels"], ["classes", "Prerequisites"], ["mark", "Marking a student"], ["videos", "Training videos"]],
+  "heroImg": "img/manager-skills-3.webp",
+  "sections": [
+    {
+      "id": "what", "tag": "Part one", "h": "How skills work",
+      "intro": "<p>A level is a skill list in order. Here’s how the pieces fit together.</p>",
+      "body": [
+        ["Skill lists are levels", "A skill list, like <b>Pole 1</b>, holds the skills for that level. Lists that share a <b>track</b> (for example “pole”) form a ladder: Pole 2 needs Pole 1, but not Hoop 1."],
+        ["Students track their own progress", "In the booking app, students open <b>My Progress</b> → <b>My Skills</b>. They tap a skill when they’ve got it, add notes and pin skills to their goals. A level they can’t reach yet shows as <b>🔒 Locked</b>."],
+        ["Classes use them", "A class type can enrol students in a skill list when they book. It can also require a level before anyone can book it (see Part three)."],
+        ["Suggestions follow the ladder", "On <span class='k'>✨ Recommendations</span> in Booking, you choose which class types come next after each one. That decides what students see under “Recommended for you”."]
+      ]
+    },
+    {
+      "id": "setup", "tag": "Part two", "h": "Setting up levels",
+      "intro": "<p>Open <span class='k'>Booking</span> → <span class='k'>☰ Menu</span> → <span class='k'>🎯 Skills</span> (under Classes &amp; Scheduling).</p>",
+      "body": [
+        ["Tap <span class='k'>➕ Skill List</span>", "Enter the <span class='k'>List name</span> (for example “Pole 1”). Add a <span class='k'>Description</span> if you like, which students see."],
+        ["Set <span class='k'>Level order</span> and <span class='k'>Track</span>", "Lower numbers unlock first. Give every level in the same ladder the same track. Leave both blank for a one-off list with no progression."],
+        ["Add the skills", "Tap <span class='k'>+ Skill</span> for each one. Give it a name and, if you like, a short description for students and a training video from your Education library. Use the arrows to put them in order."],
+        ["Tap <span class='k'>Save Skill List</span>", "To retire a skill you no longer teach, tap <span class='k'>Archive</span>. Students keep it on their record. You can restore it from <span class='k'>Archived skills</span>."]
+      ],
+      "note": "The <span class='k'>Skill Catalog</span> lower on the page lists every skill you have. Use its <span class='k'>Skill list</span> dropdown to move a skill into a different level.",
+      "shots": [["img/manager-skills-2.webp", "The Edit Skill List box: List name Pole 1, a Description box, Level order 1, Track pole, and a list of skills each with a description, a video choice and Archive button", "<b>A skill list.</b> Name, level order, track, then the skills in order."]]
+    },
+    {
+      "id": "classes", "tag": "Part three", "h": "Prerequisites and moving over",
+      "intro": "<p>Set these on each class type in <span class='k'>🤸 Class Types</span>.</p>",
+      "body": [
+        ["Require a level", "In <span class='k'>Prerequisites</span>, type a level such as Pole 1, or a single skill. Students must have passed it before they can book any class of that type."],
+        ["Attach a <span class='k'>Skill list</span>", "Students who book this class type are enrolled in that list automatically, so they can start tracking it."],
+        ["Let people book ahead", "On the Skills page, <span class='k'>Allow booking the next level part-way through a level</span> lets someone near the end of a level book the next one so they don’t lose a spot. You choose after how many classes, and the warning they see first."],
+        ["Moving over from another system?", "Your students arrive with no skills recorded. In <span class='k'>Prerequisite grace period</span>, choose <span class='k'>Legacy members only</span> or <span class='k'>Everyone</span> and tap <span class='k'>Save</span>. Prerequisites won’t block them until you turn it off."]
+      ],
+      "note": "Only admins and staff with <b>Override class prerequisites</b> can change the grace period, or add a student to a class they don’t qualify for yet. Each override is recorded."
+    },
+    {
+      "id": "mark", "tag": "Part four", "h": "Marking a student’s skills",
+      "intro": "<p>Instructors and managers mark skills on the student’s page.</p>",
+      "body": [
+        ["Open the student", "Booking → <span class='k'>🧑 Students</span>, tap their name, then <span class='k'>Skills</span>."],
+        ["Switch a skill on", "Each skill shows <span class='k'>Complete</span> or <span class='k'>Incomplete</span>. Switch it on when they’ve got it. Use <span class='k'>Search levels and skills…</span> to find one fast."],
+        ["Pass a whole level", "Switch on <span class='k'>Level passed</span> to open the next level now, even with skills still incomplete. It then shows the date it passed and how."],
+        ["Give one student a grace period", "The <span class='k'>Prerequisite grace period</span> switch at the top lets this student book any class while they catch up on their skills."]
+      ],
+      "note": "Marking skills needs edit access to Students in Booking. Students can also tick their own skills in the booking app.",
+      "shots": [["img/manager-skills-3.webp", "A student’s Skills section: a search box, a level card showing 0 of 14 skills, a Level passed switch, and skills each with a switch and the word Incomplete", "<b>A student’s skills.</b> Switch on each skill, or pass the whole level."]]
+    },
+    {
+      "id": "videos", "tag": "Part five", "h": "Training videos",
+      "intro": "<p>Two switches at the top of the Skills page decide who can watch the videos linked to skills.</p>",
+      "body": [
+        ["<span class='k'>Show training videos to students</span>", "On: students see each skill’s video on their My Skills page. Off: every video is hidden from students, but the links stay in place. Turn it on once your videos are right for students."],
+        ["<span class='k'>Let staff watch training videos here</span>", "Adds a <span class='k'>▶ Watch</span> button next to any skill with a video, on the Skills page and on a student’s Skills section. It works even while videos are hidden from students, so you can check them first."]
+      ],
+      "shots": [["img/manager-skills-1.webp", "The top of the Skills page: Show training videos to students switched off, Let staff watch training videos here switched on, and the Prerequisite grace period card", "<b>Video switches.</b> Preview as staff first, then show students."]]
+    }
+  ],
+  "card": { "desc": "Set up skill lists and levels, require them for classes, mark students’ progress and choose who sees training videos.", "img": "img/manager-skills-3.webp" }
+}
