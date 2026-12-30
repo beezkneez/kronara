@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community: the team feed, groups and polls · Kronara</title><meta name="description" content="How staff read, post, react and comment in the Community feed in the Kronara staff app, follow groups, answer polls and choose which Community notifications reach their phone."><link rel="icon" href="/favicon-32.png">
+<meta name="claude:search" content="How staff read, post, react and comment in the Community feed in the Kronara staff app, follow groups, answer polls and choose which Community notifications reach their phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf9f6,#111111);--ink:light-dark(#161616,#efece6);--mut:light-dark(#5d5a55,#a9a49b);--line:light-dark(#e6e2da,#2a2a2a);--card:light-dark(#ffffff,#1a1a1a);--gold:#d9ae68;--gold2:light-dark(#9a6f2a,#e6c288);--night:#0e0e0f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5.4vw,54px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 12px}
+a{color:var(--gold2)}
+.band{padding-block:clamp(30px,5vw,68px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--night);color:#f3efe7}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:.02em;color:var(--gold);margin-bottom:clamp(22px,4vw,44px)}
+.brand svg{width:26px;height:26px}
+.lead{font-size:clamp(17px,1.8vw,19px);color:#d6d0c4;max-width:34em;margin-top:18px}
+.must{margin-top:24px;display:flex;gap:14px;align-items:flex-start;background:#1b1a17;border:1px solid #3a3326;border-radius:14px;padding:16px 18px;max-width:36em}
+.must b{color:var(--gold)}
+.must svg{flex:none;width:28px;height:28px;margin-top:2px}
+.phones{display:flex;justify-content:center;align-items:flex-end;gap:0;justify-self:center;width:100%;max-width:440px}
+.phone{width:56%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.phones .phone+.phone{margin-left:-12%;transform:translateY(28px)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{color:#f3efe7;text-decoration:none;border:1px solid #3d3d3d;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600}
+.jump a:hover,.jump a:focus-visible{border-color:var(--gold);color:var(--gold);outline:none}
+section+section{border-top:1px solid var(--line)}
+.sec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,4vw,56px)}
+.sec .intro p{color:var(--mut)}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--gold2);margin-bottom:10px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+ol.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--gold);color:#1a1408;font-weight:700;display:grid;place-items:center;font-size:16px}
+ol.steps p{margin:0;color:var(--mut);font-size:15.5px}
+.k{font-weight:700;color:var(--ink);white-space:nowrap}
+.ic{display:inline-block;vertical-align:-4px;width:20px;height:20px;margin:0 2px}
+.note{margin-top:14px;font-size:15px;color:var(--mut);border-left:3px solid var(--gold);padding:4px 0 4px 14px}
+.fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.fix div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.alert{border:2px solid #c0392b;background:rgba(192,57,43,.09);color:inherit;border-radius:14px;padding:16px 18px;margin:0 0 22px;line-height:1.55}.alert b{color:#c0392b;display:block;font-size:16.5px;margin-bottom:4px}
+.heroshot{justify-self:center;width:62%;max-width:300px;border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;box-shadow:0 30px 40px rgba(0,0,0,.55);margin:0}.heroshot img{display:block;width:100%}
+.fix .last{grid-column:1/-1;border:2px solid var(--gold2)}
+.fix .os{display:block;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2);margin-bottom:6px}
+.subh{font-size:19px;margin:26px 0 12px}.subh:first-child{margin-top:0}
+.fix p{color:var(--mut);font-size:15.5px;margin:0}
+.both{background:light-dark(#f1ede4,#18160f)}
+.both .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.apps{display:flex;gap:14px;flex-wrap:wrap}
+.app{flex:1 1 160px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:center}
+.app i{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--night);color:var(--gold);font-style:normal;font-weight:700;font-family:"Playfair Display",serif;font-size:20px}
+.app small{display:block;color:var(--mut);font-size:13.5px;line-height:1.35}
+footer{background:var(--night);color:#a9a49b;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+footer b{color:var(--gold)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),220px));gap:18px;margin-top:22px;justify-content:start}
+.shots figure{margin:0}
+.shots .fr{border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;background:#1c1c1e;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.shots img{display:block;width:100%;height:auto}
+.shots figcaption{font-size:14px;color:var(--mut);margin-top:10px;line-height:1.45}
+.shots figcaption b{color:var(--ink)}
+@media(max-width:600px){.app{flex-basis:100%}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.hero .wrap,.sec,.both .wrap{grid-template-columns:minmax(0,1fr)}.phones{max-width:340px}}
+.hnav{position:sticky;top:0;z-index:50;background:rgba(14,14,14,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.hnav-in{max-width:1120px;margin:0 auto;padding:10px clamp(18px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative}
+.hnav-brand{display:flex;align-items:center;gap:9px;color:#e9c987;font-weight:600;text-decoration:none;font-size:15px}.hnav-brand svg{width:26px;height:26px}
+.hnav-btn{font:inherit;font-weight:600;font-size:14px;color:#f3efe6;background:transparent;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 16px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.hnav-btn:hover,.hnav-btn[aria-expanded=true]{border-color:#e9c987;color:#e9c987}
+.hnav-panel{position:absolute;right:clamp(18px,4vw,40px);top:calc(100% + 8px);width:min(620px,calc(100vw - 36px));background:#1a1a1a;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:18px;box-shadow:0 24px 50px rgba(0,0,0,.5);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 22px}
+.hnav-panel[hidden]{display:none}
+.hnav-g h4{margin:0 0 6px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#a79a80}
+.hnav-g a{display:block;padding:7px 10px;margin:0 -10px;border-radius:10px;color:#f3efe6;text-decoration:none;font-size:14.5px;line-height:1.35}
+.hnav-g a:hover{background:rgba(255,255,255,.06)}.hnav-g a[aria-current=page]{color:#e9c987;font-weight:700;background:rgba(233,201,135,.08)}
+.hnav-all{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}.hnav-all a{color:#e9c987;font-weight:700;text-decoration:none;font-size:14px}
+@media (max-width:600px){.hnav-panel{left:18px;right:18px;width:auto}}</style></head><body>
+<nav class="hnav" aria-label="Help guides"><div class="hnav-in">
+<a class="hnav-brand" href="/help/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8" fill="none" stroke="#d9ae68" stroke-width="2.4"/><path d="M11 9v14M11 16l9-7M13.5 14l7 9" fill="none" stroke="#d9ae68" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Kronara help</span></a>
+<button class="hnav-btn" type="button" aria-expanded="false" aria-controls="hnavPanel"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>All guides</button>
+<div class="hnav-panel" id="hnavPanel" hidden><div class="hnav-g"><h4>Staff</h4><a href="/help/staff-app-notifications">Notifications in the staff app</a><a href="/help/sign-in-to-class">Sign in to class with a tap</a><a href="/help/staff-community" aria-current="page">Community and studio news</a><a href="/help/staff-manuals">Manuals and policies</a><a href="/help/staff-onboarding">Your onboarding checklist</a><a href="/help/staff-storefront">Your own store</a><a href="/help/staff-time-card">Your time card and hours</a><a href="/help/staff-training">Staff training</a></div><div class="hnav-g"><h4>Students</h4><a href="/help/booking-app-notifications">Notifications in the booking app</a><a href="/help/sign-in-to-class">Sign in to class with a tap</a></div><div class="hnav-g"><h4>Tenants</h4><a href="/help/tenants-front-desk">Show the front desk when you're in</a></div><div class="hnav-all"><a href="/help/">Help home →</a></div></div>
+</div></nav>
+<script>(function(){var b=document.querySelector(".hnav-btn"),p=document.getElementById("hnavPanel");function set(o){p.hidden=!o;b.setAttribute("aria-expanded",o?"true":"false");}
+b.addEventListener("click",function(e){e.stopPropagation();set(p.hidden);});document.addEventListener("click",function(e){if(!p.hidden&&!p.contains(e.target))set(false);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false);});})();</script>
+<header class="band hero"><div class="wrap"><div>
+
+<h1>Community</h1>
+<p class="lead">Community is your team’s own feed inside the staff app. Share news, photos and wins, ask for a cover, and keep up with your teammates. Only staff can see it.</p>
+<div class="must"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z" fill="none" stroke="#d9ae68" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 20.5a2 2 0 0 0 4 0" fill="none" stroke="#d9ae68" stroke-width="1.8" stroke-linecap="round"/></svg><div><b>Your feed shows posts to everyone plus your groups.</b> If a teammate says they posted something you can’t see, it was probably posted to a group you haven’t followed. Open <span class='k'>Groups</span> and tap <span class='k'>Follow</span>.</div></div>
+<nav class="jump" aria-label="On this page"><a href="#read">Reading the feed</a><a href="#post">Writing a post</a><a href="#groups">Groups</a><a href="#news">Polls and What’s New</a><a href="#notify">Notifications</a></nav>
+</div><figure class="heroshot"><img src="img/staff-community-1.webp" alt=""></figure></div></header>
+<main>
+<section class="band" id="read"><div class="wrap sec"><div class="intro"><span class="tag">Part one</span><h2>Reading the feed</h2><p>Open Community, scroll, react and comment. It works like the social apps you already use.</p></div><div><ol class="steps"><li><div><h3>Open <span class='k'>Community</span></h3><p>On a phone, tap <span class='k'>Portal</span> at the bottom, then <span class='k'>☰ Menu</span> and <span class='k'>💬 Community</span> → <span class='k'>Feed</span>. Community may also be in your <span class='k'>More</span> menu, with a red count of posts you haven’t seen yet.</p></div></li><li><div><h3>Pick what to see</h3><p>The buttons above the posts filter the feed. <span class='k'>All</span> shows everything in your feed. Tap a group to see only that group. A red number means new posts in that group.</p></div></li><li><div><h3>React with <span class='k'>👍 React</span></h3><p>Tap <span class='k'>👍 React</span> under a post and choose an emoji. Tap <span class='k'>Change</span> to swap it. Tap the names under a post (for example “Jordan, Taylor and 6 others”) to see who reacted with what.</p></div></li><li><div><h3>Comment and reply</h3><p>Tap <span class='k'>💬 Comment</span> to open the comments, type in <span class='k'>Write a comment…</span> and tap <span class='k'>Send</span>. Tap <span class='k'>↩ Reply</span> under a comment to answer that person. Type <b>@</b> and a name to mention a teammate.</p></div></li><li><div><h3>Look out for <span class='k'>📣 Important</span> and <span class='k'>📌 Pinned</span></h3><p>Managers can mark a post as important or pin it to the top. Important posts send a notification to everyone they reach, even if you’ve turned Community notifications off.</p></div></li></ol><p class="note">Tap a teammate’s photo or name to see their profile card. Videos and YouTube links play right in the post.</p><div class="shots"><figure><div class="fr"><img src="img/staff-community-1.webp" alt="The Community feed on a phone: the Write a post button, group filter buttons, and two posts with reactions and comment counts" width="390" height="844" loading="lazy"></div><figcaption><b>The feed.</b> Group buttons at the top, reactions and comments under each post.</figcaption></figure></div></div></div></section>
+<section class="band" id="post"><div class="wrap sec"><div class="intro"><span class="tag">Part two</span><h2>Writing a post</h2><p>Anyone on the team can post, unless your studio has set Community so only managers post. If so, you’ll see “Only admins post here. You can comment and react.”</p></div><div><ol class="steps"><li><div><h3>Tap <span class='k'>✏️ Write a post</span></h3><p>A box opens that says <span class='k'>Share something with the team…</span>. Type your message.</p></div></li><li><div><h3>Add photos, a video or a GIF</h3><p>Tap <span class='k'>📷 Photos</span>, <span class='k'>🎬 Video</span> or <span class='k'>GIF</span>. Tap <span class='k'>😊 Emoji</span> for everyday emoji and your studio’s own. Wait for uploads to finish before you post. Videos can be up to 200 MB.</p></div></li><li><div><h3>Choose who sees it</h3><p>Next to <span class='k'>Post to</span>, leave <span class='k'>Everyone</span> or pick one group.</p></div></li><li><div><h3>Tap <span class='k'>Post</span></h3><p>Your post goes to the top of the feed. To fix or delete it later, tap <span class='k'>⋯</span> on the post and choose <span class='k'>✏️ Edit</span> or <span class='k'>🗑️ Remove</span>.</p></div></li></ol><p class="note"><span class='k'>⋯</span> → <span class='k'>🔗 Copy link (staff only)</span> copies a link to the post that only staff can open.</p><div class="shots"><figure><div class="fr"><img src="img/staff-community-2.webp" alt="The Write a post box open with a message typed, buttons for Photos, Video, GIF and Emoji, a Post to list set to Everyone, and the Post button" width="390" height="844" loading="lazy"></div><figcaption><b>Writing a post.</b> Pick Everyone or a group, then tap Post.</figcaption></figure></div></div></div></section>
+<section class="band" id="groups"><div class="wrap sec"><div class="intro"><span class="tag">Part three</span><h2>Groups</h2><p>Groups are topics inside Community: a team, a location or a class style.</p></div><div><ol class="steps"><li><div><h3>Open <span class='k'>Groups</span></h3><p>Tap the <span class='k'>Groups</span> tab next to <span class='k'>Feed</span>. <span class='k'>Your groups</span> are already in your feed. <span class='k'>More groups</span> are ones you can add.</p></div></li><li><div><h3>Tap <span class='k'>Follow</span> to add a group</h3><p>Its posts start showing in your feed. Tap <span class='k'>Open</span> to read just that group. To leave, tap <span class='k'>⋯</span> → <span class='k'>Leave</span>.</p></div></li><li><div><h3>Know the labels</h3><p><span class='k'>📌 REQUIRED</span> groups are set by your studio and always in your feed; you can’t leave them. <span class='k'>AUTO</span> groups fill themselves from what people teach, so they follow your Profile → What I Teach.</p></div></li><li><div><h3>Turn a group’s bell on or off</h3><p>On a group you’re in, <span class='k'>🔔 On</span> sends you a notification for each new post there. Tap it to switch to <span class='k'>🔕 Off</span>.</p></div></li><li><div><h3>Need a new group?</h3><p>Tap <span class='k'>Ask for a group</span>, fill in the name and what it’s for, and send it. A manager sets it up.</p></div></li></ol><div class="shots"><figure><div class="fr"><img src="img/staff-community-3.webp" alt="The Groups tab listing Your groups with bell and Open buttons, and More groups with Open and Follow buttons" width="390" height="844" loading="lazy"></div><figcaption><b>Groups.</b> Follow a group to add it to your feed.</figcaption></figure></div></div></div></section>
+<section class="band" id="news"><div class="wrap sec"><div class="intro"><span class="tag">Part four</span><h2>Polls and What’s New</h2><p>Next to Community, the <span class='k'>📢 News</span> group in the Portal menu holds polls and app news.</p></div><div><ol class="steps"><li><div><h3>Answer a poll</h3><p>Open <span class='k'>📢 News</span> → <span class='k'>Polls</span>. Polls waiting for you are under <span class='k'>Pending</span>. Tap one and then <span class='k'>Take Poll →</span>. You only see polls that were sent to you.</p></div></li><li><div><h3>See your answers and results</h3><p>Polls you’ve done are under <span class='k'>Your Completed Polls</span>; tap <span class='k'>View My Answers →</span>. If a manager shares results, they show under <span class='k'>Shared Results</span>.</p></div></li><li><div><h3>Catch up on <span class='k'>What’s New</span></h3><p>Lists new features and fixes in the app. Opening the page marks everything as read.</p></div></li></ol><p class="note">Some studios also give staff <span class='k'>Staff Announcements</span> in News, with <span class='k'>Mark as read</span> and comments. If you don’t see it, your studio hasn’t given you access.</p></div></div></section>
+<section class="band" id="notify"><div class="wrap sec"><div class="intro"><span class="tag">Part five</span><h2>Notifications</h2><p>Choose what Community sends to your phone, without leaving Community.</p></div><div><ol class="steps"><li><div><h3>Open <span class='k'>Notifications</span></h3><p>Tap the <span class='k'>Notifications</span> tab in Community, or <span class='k'>Notification settings</span> at the top of the feed.</p></div></li><li><div><h3>Pick your two switches</h3><p><span class='k'>Comments on my posts, group replies</span> tells you when someone answers you. <span class='k'>Every new post</span> tells you about each new post in your feed.</p></div></li><li><div><h3>Fix a warning</h3><p>If you see “Notifications aren’t on for this device”, tap <span class='k'>Turn them on</span> and allow notifications when your phone asks.</p></div></li></ol><p class="note">With both switches off, new posts and comments still show in the 🔔 list at the top of the app. <span class='k'>All notifications</span> opens every notification setting in your Profile.</p><div class="shots"><figure><div class="fr"><img src="img/staff-community-4.webp" alt="Community notifications page with two switches, Comments on my posts, group replies and Every new post, and a warning with a Turn them on link" width="390" height="844" loading="lazy"></div><figcaption><b>Community notifications.</b> Two switches, plus a warning if this phone can’t get them.</figcaption></figure></div></div></div></section>
+
+<section class="band both"><div class="wrap" style="display:block"><span class="tag">More help</span><p style="margin-top:8px"><a href="/help/" style="color:var(--gold2);font-weight:700">See every Kronara guide →</a></p></div></section>
+</main>
+<footer class="band"><div class="wrap"><span><b>Kronara</b> · runs your studio's staff and student apps</span><span>Still stuck? Ask Kora in the app, then tap Talk to a human.</span></div></footer>
+</body></html>
