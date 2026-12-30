@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your account in the booking app · Kronara</title><meta name="description" content="How to find your account menu in the booking app, change your password, sign in with a code, add an emergency contact and health form, sign the waiver, add your children and change the text size."><link rel="icon" href="/favicon-32.png">
+<meta name="claude:search" content="How to find your account menu in the booking app, change your password, sign in with a code, add an emergency contact and health form, sign the waiver, add your children and change the text size.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf9f6,#111111);--ink:light-dark(#161616,#efece6);--mut:light-dark(#5d5a55,#a9a49b);--line:light-dark(#e6e2da,#2a2a2a);--card:light-dark(#ffffff,#1a1a1a);--gold:#d9ae68;--gold2:light-dark(#9a6f2a,#e6c288);--night:#0e0e0f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5.4vw,54px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 12px}
+a{color:var(--gold2)}
+.band{padding-block:clamp(30px,5vw,68px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--night);color:#f3efe7}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:.02em;color:var(--gold);margin-bottom:clamp(22px,4vw,44px)}
+.brand svg{width:26px;height:26px}
+.lead{font-size:clamp(17px,1.8vw,19px);color:#d6d0c4;max-width:34em;margin-top:18px}
+.must{margin-top:24px;display:flex;gap:14px;align-items:flex-start;background:#1b1a17;border:1px solid #3a3326;border-radius:14px;padding:16px 18px;max-width:36em}
+.must b{color:var(--gold)}
+.must svg{flex:none;width:28px;height:28px;margin-top:2px}
+.phones{display:flex;justify-content:center;align-items:flex-end;gap:0;justify-self:center;width:100%;max-width:440px}
+.phone{width:56%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.phones .phone+.phone{margin-left:-12%;transform:translateY(28px)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{color:#f3efe7;text-decoration:none;border:1px solid #3d3d3d;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600}
+.jump a:hover,.jump a:focus-visible{border-color:var(--gold);color:var(--gold);outline:none}
+section+section{border-top:1px solid var(--line)}
+.sec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,4vw,56px)}
+.sec .intro p{color:var(--mut)}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--gold2);margin-bottom:10px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+ol.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--gold);color:#1a1408;font-weight:700;display:grid;place-items:center;font-size:16px}
+ol.steps p{margin:0;color:var(--mut);font-size:15.5px}
+.k{font-weight:700;color:var(--ink);white-space:nowrap}
+.ic{display:inline-block;vertical-align:-4px;width:20px;height:20px;margin:0 2px}
+.note{margin-top:14px;font-size:15px;color:var(--mut);border-left:3px solid var(--gold);padding:4px 0 4px 14px}
+.fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.fix div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.alert{border:2px solid #c0392b;background:rgba(192,57,43,.09);color:inherit;border-radius:14px;padding:16px 18px;margin:0 0 22px;line-height:1.55}.alert b{color:#c0392b;display:block;font-size:16.5px;margin-bottom:4px}
+.heroshot{justify-self:center;width:62%;max-width:300px;border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;box-shadow:0 30px 40px rgba(0,0,0,.55);margin:0}.heroshot img{display:block;width:100%}
+.fix .last{grid-column:1/-1;border:2px solid var(--gold2)}
+.fix .os{display:block;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2);margin-bottom:6px}
+.subh{font-size:19px;margin:26px 0 12px}.subh:first-child{margin-top:0}
+.fix p{color:var(--mut);font-size:15.5px;margin:0}
+.both{background:light-dark(#f1ede4,#18160f)}
+.both .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.apps{display:flex;gap:14px;flex-wrap:wrap}
+.app{flex:1 1 160px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:center}
+.app i{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--night);color:var(--gold);font-style:normal;font-weight:700;font-family:"Playfair Display",serif;font-size:20px}
+.app small{display:block;color:var(--mut);font-size:13.5px;line-height:1.35}
+footer{background:var(--night);color:#a9a49b;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+footer b{color:var(--gold)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),220px));gap:18px;margin-top:22px;justify-content:start}
+.shots figure{margin:0}
+.shots .fr{border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;background:#1c1c1e;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.shots img{display:block;width:100%;height:auto}
+.shots figcaption{font-size:14px;color:var(--mut);margin-top:10px;line-height:1.45}
+.shots figcaption b{color:var(--ink)}
+@media(max-width:600px){.app{flex-basis:100%}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.hero .wrap,.sec,.both .wrap{grid-template-columns:minmax(0,1fr)}.phones{max-width:340px}}
+.hnav{position:sticky;top:0;z-index:50;background:rgba(14,14,14,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.hnav-in{max-width:1120px;margin:0 auto;padding:10px clamp(18px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative}
+.hnav-brand{display:flex;align-items:center;gap:9px;color:#e9c987;font-weight:600;text-decoration:none;font-size:15px}.hnav-brand svg{width:26px;height:26px}
+.hnav-btn{font:inherit;font-weight:600;font-size:14px;color:#f3efe6;background:transparent;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 16px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.hnav-btn:hover,.hnav-btn[aria-expanded=true]{border-color:#e9c987;color:#e9c987}
+.hnav-panel{position:absolute;right:clamp(18px,4vw,40px);top:calc(100% + 8px);width:min(620px,calc(100vw - 36px));background:#1a1a1a;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:18px;box-shadow:0 24px 50px rgba(0,0,0,.5);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 22px}
+.hnav-panel[hidden]{display:none}
+.hnav-g h4{margin:0 0 6px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#a79a80}
+.hnav-g a{display:block;padding:7px 10px;margin:0 -10px;border-radius:10px;color:#f3efe6;text-decoration:none;font-size:14.5px;line-height:1.35}
+.hnav-g a:hover{background:rgba(255,255,255,.06)}.hnav-g a[aria-current=page]{color:#e9c987;font-weight:700;background:rgba(233,201,135,.08)}
+.hnav-all{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}.hnav-all a{color:#e9c987;font-weight:700;text-decoration:none;font-size:14px}
+@media (max-width:600px){.hnav-panel{left:18px;right:18px;width:auto}}</style></head><body>
+<nav class="hnav" aria-label="Help guides"><div class="hnav-in">
+<a class="hnav-brand" href="/help/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8" fill="none" stroke="#d9ae68" stroke-width="2.4"/><path d="M11 9v14M11 16l9-7M13.5 14l7 9" fill="none" stroke="#d9ae68" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Kronara help</span></a>
+<button class="hnav-btn" type="button" aria-expanded="false" aria-controls="hnavPanel"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>All guides</button>
+<div class="hnav-panel" id="hnavPanel" hidden><div class="hnav-g"><h4>Staff</h4><a href="/help/staff-app-notifications">Notifications in the staff app</a><a href="/help/sign-in-to-class">Sign in to class with a tap</a><a href="/help/staff-availability-shifts">Availability, covers and swaps</a><a href="/help/staff-community">Community and studio news</a><a href="/help/staff-manuals">Manuals and policies</a><a href="/help/staff-onboarding">Your onboarding checklist</a><a href="/help/staff-storefront">Your own store</a><a href="/help/staff-time-card">Your time card and hours</a><a href="/help/staff-training">Staff training</a></div><div class="hnav-g"><h4>Students</h4><a href="/help/booking-app-notifications">Notifications in the booking app</a><a href="/help/sign-in-to-class">Sign in to class with a tap</a><a href="/help/student-account" aria-current="page">Your account and settings</a><a href="/help/student-book-class">Book a class</a><a href="/help/student-cancel-class">Cancel a class</a><a href="/help/student-referrals-community">Referrals and Community</a></div><div class="hnav-g"><h4>Tenants</h4><a href="/help/tenants-front-desk">Show the front desk when you're in</a></div><div class="hnav-all"><a href="/help/">Help home →</a></div></div>
+</div></nav>
+<script>(function(){var b=document.querySelector(".hnav-btn"),p=document.getElementById("hnavPanel");function set(o){p.hidden=!o;b.setAttribute("aria-expanded",o?"true":"false");}
+b.addEventListener("click",function(e){e.stopPropagation();set(p.hidden);});document.addEventListener("click",function(e){if(!p.hidden&&!p.contains(e.target))set(false);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false);});})();</script>
+<header class="band hero"><div class="wrap"><div>
+
+<h1>Your account</h1>
+<p class="lead">Everything about you lives behind your picture at the top of the booking app: your details, your password, your emergency contact, your family and more. Here’s where each thing is.</p>
+<div class="must"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z" fill="none" stroke="#d9ae68" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 20.5a2 2 0 0 0 4 0" fill="none" stroke="#d9ae68" stroke-width="1.8" stroke-linecap="round"/></svg><div><b>Use your full legal name.</b> Your studio may ask you to sign the waiver with the exact full legal name on your account. If the names don’t match, the waiver won’t go through, so set it right in <span class='k'>About you</span> first.</div></div>
+<nav class="jump" aria-label="On this page"><a href="#menu">Your account menu</a><a href="#signin">Password and sign-in</a><a href="#health">Emergency and health</a><a href="#waiver">Signing the waiver</a><a href="#family">Family</a></nav>
+</div><figure class="heroshot"><img src="img/student-account-1.webp" alt=""></figure></div></header>
+<main>
+<section class="band" id="menu"><div class="wrap sec"><div class="intro"><span class="tag">Part one</span><h2>Your account menu</h2><p>One tap on your picture opens everything about your account.</p></div><div><ol class="steps"><li><div><h3>Tap your picture</h3><p>Your photo (or your first initial, if you haven’t added one) is at the top right of the screen, with a small arrow under it. Tap it to open your account menu.</p></div></li><li><div><h3>Pick a page</h3><p>You’ll see <span class='k'>About you</span>, <span class='k'>Sign-in &amp; security</span>, <span class='k'>Emergency &amp; health</span>, <span class='k'>Memberships &amp; Passes</span>, <span class='k'>My calendar</span>, <span class='k'>Referrals</span>, <span class='k'>Payments &amp; wallet</span>, <span class='k'>Family</span> and <span class='k'>Notifications &amp; preferences</span>. Tap one to open it.</p></div></li><li><div><h3>Update <span class='k'>About you</span></h3><p>Your <b>full legal name</b> (first and last, as on your ID), a <b>preferred name</b> if you go by something else, your phone, birthday and pronouns. Instructors and other students see your preferred name; your legal name stays on receipts and waivers. Tap <span class='k'>Save</span> when you’re done.</p></div></li><li><div><h3>Make the text bigger or smaller</h3><p>At the bottom of the menu, next to <span class='k'>Text size</span>, tap <span class='k'>A+</span> for larger text or <span class='k'>A−</span> for smaller. It changes right away.</p></div></li></ol><p class="note">Your studio may turn the Referrals page off. If you don’t see it, they aren’t running referrals.</p><div class="shots"><figure><div class="fr"><img src="img/student-account-1.webp" alt="The account menu open under the picture at the top right, listing About you, Sign-in and security, Emergency and health, Family and more, with Text size and Log out at the bottom" width="390" height="844" loading="lazy"></div><figcaption><b>Your account menu.</b> Tap your picture to open it.</figcaption></figure></div></div></div></section>
+<section class="band" id="signin"><div class="wrap sec"><div class="intro"><span class="tag">Part two</span><h2>Password and sign-in</h2><p>Change your email, set a short username, or pick a new password.</p></div><div><ol class="steps"><li><div><h3>Open <span class='k'>Sign-in &amp; security</span></h3><p>Tap your picture, then <span class='k'>Sign-in &amp; security</span>.</p></div></li><li><div><h3>Change your password</h3><p>Under <span class='k'>Change password</span>, type your current password, then your new one twice. It needs at least 8 characters, with a capital letter, a number and a symbol. Tap <span class='k'>Update password</span>. If you signed in with Google and never set a password, leave the current password box empty.</p></div></li><li><div><h3>Optional: a login username</h3><p>Type something short under <span class='k'>Login username</span> and tap <span class='k'>Save username</span>. You can then sign in with it instead of your email. It’s not the name other students see in Community.</p></div></li><li><div><h3>Forgot your password? Sign in with a code</h3><p>On the sign-in screen, type your email or username, then tap <span class='k'>Email me a code</span> (or <span class='k'>Text me a code</span>). Type the 6 digits under <span class='k'>Sign-in code</span> and tap <span class='k'>Sign in with code</span>. A code works once, for 10 minutes. You can also tap <span class='k'>Forgot password?</span> to set a new one.</p></div></li></ol><p class="note">Your studio chooses whether sign-in codes are offered. Codes by text only show if your studio has texting set up.</p><div class="shots"><figure><div class="fr"><img src="img/student-account-2.webp" alt="The Sign-in and security page with the login username box and the Change password section: current password, new password and confirm boxes, and the Update password button" width="390" height="844" loading="lazy"></div><figcaption><b>Sign-in &amp; security.</b> Change your password here.</figcaption></figure></div></div></div></section>
+<section class="band" id="health"><div class="wrap sec"><div class="intro"><span class="tag">Part three</span><h2>Emergency contact and health form</h2><p>Your studio needs to know who to call, and may ask about your health before your first class.</p></div><div><ol class="steps"><li><div><h3>Open <span class='k'>Emergency &amp; health</span></h3><p>Tap your picture, then <span class='k'>Emergency &amp; health</span>.</p></div></li><li><div><h3>Add your emergency contact</h3><p>Fill in <span class='k'>Emergency contact name</span>, <span class='k'>Emergency contact phone</span> and, if you like, <span class='k'>Relationship</span>. Tap <span class='k'>Save</span>.</p></div></li><li><div><h3>Fill in the health form</h3><p>Tap <span class='k'>Open Par-Q form</span> to answer the short health questionnaire. You can open it again later to update your answers.</p></div></li></ol><p class="note">If anything your studio needs is missing when you book, a <span class='k'>Before your first class</span> box asks for it. You only do it once.</p></div></div></section>
+<section class="band" id="waiver"><div class="wrap sec"><div class="intro"><span class="tag">Part four</span><h2>Signing the waiver</h2><p>Most studios ask you to sign a waiver once, before your first class.</p></div><div><ol class="steps"><li><div><h3>It opens by itself</h3><p>When a waiver is needed, it pops up as you book (titled <span class='k'>Please sign to continue</span>). Read it through.</p></div></li><li><div><h3>Tick to agree</h3><p>Tick <span class='k'>I have read and agree to the terms above.</span> You can also untick the photo and video box if you’d rather not be in the studio’s photos.</p></div></li><li><div><h3>Sign</h3><p>Choose <span class='k'>Draw</span> to sign with your finger, or <span class='k'>Type</span> to type it. Then type your name in <span class='k'>Full legal name</span>.</p></div></li><li><div><h3>Use the name on your account</h3><p>If your studio has this turned on, the name must match the full legal name on your account, shown just above the box. If it isn’t right, tap <span class='k'>Fix it in Profile</span>, correct it, and come back.</p></div></li><li><div><h3>Tap <span class='k'>Sign &amp; continue</span></h3><p>Your booking carries on where you left off.</p></div></li></ol><div class="shots"><figure><div class="fr"><img src="img/student-account-3.webp" alt="The Please sign to continue waiver box with the agree tick, the Draw and Type tabs, a typed signature, the note naming the legal name on the account, and the Sign and continue button" width="390" height="844" loading="lazy"></div><figcaption><b>The waiver.</b> Sign with the full legal name on your account.</figcaption></figure></div></div></div></section>
+<section class="band" id="family"><div class="wrap sec"><div class="intro"><span class="tag">Part five</span><h2>Family: booking for your children</h2><p>Add your kids once, then book them into classes that allow children.</p></div><div><ol class="steps"><li><div><h3>Open <span class='k'>Family</span></h3><p>Tap your picture, then <span class='k'>Family</span>.</p></div></li><li><div><h3>Tap <span class='k'>Add a child</span></h3><p>Enter your child’s full legal name and date of birth. Add their own email only if they have one (they’ll be copied on updates about them). Tap <span class='k'>Save</span>.</p></div></li><li><div><h3>Sign their waiver</h3><p>Your studio may ask you to sign your child’s waiver right away or when you first book them. You sign it with <b>your own</b> full legal name, as their parent or guardian.</p></div></li><li><div><h3>Book for them</h3><p>On the schedule, pick your child in the <span class='k'>Book for:</span> list, then book as usual. Set it back to <span class='k'>Book for: myself</span> to book your own classes.</p></div></li></ol><p class="note">Emails about your children still come to you. Once a child turns 18, a <span class='k'>Convert to independent account</span> button lets them have their own account.</p><div class="shots"><figure><div class="fr"><img src="img/student-account-4.webp" alt="The Add a child box with fields for the child's full legal name, date of birth and optional email, and Cancel and Save buttons" width="390" height="844" loading="lazy"></div><figcaption><b>Add a child.</b> Then pick them in Book for.</figcaption></figure></div></div></div></section>
+
+<section class="band both"><div class="wrap" style="display:block"><span class="tag">More help</span><p style="margin-top:8px"><a href="/help/" style="color:var(--gold2);font-weight:700">See every Kronara guide →</a></p></div></section>
+</main>
+<footer class="band"><div class="wrap"><span><b>Kronara</b> · runs your studio's staff and student apps</span><span>Still stuck? Ask Kora in the app, then tap Talk to a human.</span></div></footer>
+</body></html>

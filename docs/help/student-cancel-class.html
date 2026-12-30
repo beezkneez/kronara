@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cancelling a class, late cancels and getting credit back · Kronara</title><meta name="description" content="How to cancel a class booking or leave a waitlist in the booking app, how the cancellation window works, late cancel and no-show rules for members and non-members, and what credit you get back."><link rel="icon" href="/favicon-32.png">
+<meta name="claude:search" content="How to cancel a class booking or leave a waitlist in the booking app, how the cancellation window works, late cancel and no-show rules for members and non-members, and what credit you get back.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf9f6,#111111);--ink:light-dark(#161616,#efece6);--mut:light-dark(#5d5a55,#a9a49b);--line:light-dark(#e6e2da,#2a2a2a);--card:light-dark(#ffffff,#1a1a1a);--gold:#d9ae68;--gold2:light-dark(#9a6f2a,#e6c288);--night:#0e0e0f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5.4vw,54px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 12px}
+a{color:var(--gold2)}
+.band{padding-block:clamp(30px,5vw,68px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--night);color:#f3efe7}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:.02em;color:var(--gold);margin-bottom:clamp(22px,4vw,44px)}
+.brand svg{width:26px;height:26px}
+.lead{font-size:clamp(17px,1.8vw,19px);color:#d6d0c4;max-width:34em;margin-top:18px}
+.must{margin-top:24px;display:flex;gap:14px;align-items:flex-start;background:#1b1a17;border:1px solid #3a3326;border-radius:14px;padding:16px 18px;max-width:36em}
+.must b{color:var(--gold)}
+.must svg{flex:none;width:28px;height:28px;margin-top:2px}
+.phones{display:flex;justify-content:center;align-items:flex-end;gap:0;justify-self:center;width:100%;max-width:440px}
+.phone{width:56%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.phones .phone+.phone{margin-left:-12%;transform:translateY(28px)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{color:#f3efe7;text-decoration:none;border:1px solid #3d3d3d;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600}
+.jump a:hover,.jump a:focus-visible{border-color:var(--gold);color:var(--gold);outline:none}
+section+section{border-top:1px solid var(--line)}
+.sec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,4vw,56px)}
+.sec .intro p{color:var(--mut)}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--gold2);margin-bottom:10px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+ol.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--gold);color:#1a1408;font-weight:700;display:grid;place-items:center;font-size:16px}
+ol.steps p{margin:0;color:var(--mut);font-size:15.5px}
+.k{font-weight:700;color:var(--ink);white-space:nowrap}
+.ic{display:inline-block;vertical-align:-4px;width:20px;height:20px;margin:0 2px}
+.note{margin-top:14px;font-size:15px;color:var(--mut);border-left:3px solid var(--gold);padding:4px 0 4px 14px}
+.fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.fix div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.alert{border:2px solid #c0392b;background:rgba(192,57,43,.09);color:inherit;border-radius:14px;padding:16px 18px;margin:0 0 22px;line-height:1.55}.alert b{color:#c0392b;display:block;font-size:16.5px;margin-bottom:4px}
+.heroshot{justify-self:center;width:62%;max-width:300px;border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;box-shadow:0 30px 40px rgba(0,0,0,.55);margin:0}.heroshot img{display:block;width:100%}
+.fix .last{grid-column:1/-1;border:2px solid var(--gold2)}
+.fix .os{display:block;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2);margin-bottom:6px}
+.subh{font-size:19px;margin:26px 0 12px}.subh:first-child{margin-top:0}
+.fix p{color:var(--mut);font-size:15.5px;margin:0}
+.both{background:light-dark(#f1ede4,#18160f)}
+.both .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.apps{display:flex;gap:14px;flex-wrap:wrap}
+.app{flex:1 1 160px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:center}
+.app i{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--night);color:var(--gold);font-style:normal;font-weight:700;font-family:"Playfair Display",serif;font-size:20px}
+.app small{display:block;color:var(--mut);font-size:13.5px;line-height:1.35}
+footer{background:var(--night);color:#a9a49b;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+footer b{color:var(--gold)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),220px));gap:18px;margin-top:22px;justify-content:start}
+.shots figure{margin:0}
+.shots .fr{border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;background:#1c1c1e;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.shots img{display:block;width:100%;height:auto}
+.shots figcaption{font-size:14px;color:var(--mut);margin-top:10px;line-height:1.45}
+.shots figcaption b{color:var(--ink)}
+@media(max-width:600px){.app{flex-basis:100%}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.hero .wrap,.sec,.both .wrap{grid-template-columns:minmax(0,1fr)}.phones{max-width:340px}}
+.hnav{position:sticky;top:0;z-index:50;background:rgba(14,14,14,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.hnav-in{max-width:1120px;margin:0 auto;padding:10px clamp(18px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative}
+.hnav-brand{display:flex;align-items:center;gap:9px;color:#e9c987;font-weight:600;text-decoration:none;font-size:15px}.hnav-brand svg{width:26px;height:26px}
+.hnav-btn{font:inherit;font-weight:600;font-size:14px;color:#f3efe6;background:transparent;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 16px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.hnav-btn:hover,.hnav-btn[aria-expanded=true]{border-color:#e9c987;color:#e9c987}
+.hnav-panel{position:absolute;right:clamp(18px,4vw,40px);top:calc(100% + 8px);width:min(620px,calc(100vw - 36px));background:#1a1a1a;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:18px;box-shadow:0 24px 50px rgba(0,0,0,.5);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 22px}
+.hnav-panel[hidden]{display:none}
+.hnav-g h4{margin:0 0 6px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#a79a80}
+.hnav-g a{display:block;padding:7px 10px;margin:0 -10px;border-radius:10px;color:#f3efe6;text-decoration:none;font-size:14.5px;line-height:1.35}
+.hnav-g a:hover{background:rgba(255,255,255,.06)}.hnav-g a[aria-current=page]{color:#e9c987;font-weight:700;background:rgba(233,201,135,.08)}
+.hnav-all{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}.hnav-all a{color:#e9c987;font-weight:700;text-decoration:none;font-size:14px}
+@media (max-width:600px){.hnav-panel{left:18px;right:18px;width:auto}}</style></head><body>
+<nav class="hnav" aria-label="Help guides"><div class="hnav-in">
+<a class="hnav-brand" href="/help/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8" fill="none" stroke="#d9ae68" stroke-width="2.4"/><path d="M11 9v14M11 16l9-7M13.5 14l7 9" fill="none" stroke="#d9ae68" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Kronara help</span></a>
+<button class="hnav-btn" type="button" aria-expanded="false" aria-controls="hnavPanel"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>All guides</button>
+<div class="hnav-panel" id="hnavPanel" hidden><div class="hnav-g"><h4>Staff</h4><a href="/help/staff-app-notifications">Notifications in the staff app</a><a href="/help/sign-in-to-class">Sign in to class with a tap</a><a href="/help/staff-availability-shifts">Availability, covers and swaps</a><a href="/help/staff-community">Community and studio news</a><a href="/help/staff-manuals">Manuals and policies</a><a href="/help/staff-onboarding">Your onboarding checklist</a><a href="/help/staff-storefront">Your own store</a><a href="/help/staff-time-card">Your time card and hours</a><a href="/help/staff-training">Staff training</a></div><div class="hnav-g"><h4>Students</h4><a href="/help/booking-app-notifications">Notifications in the booking app</a><a href="/help/sign-in-to-class">Sign in to class with a tap</a><a href="/help/student-account">Your account and settings</a><a href="/help/student-book-class">Book a class</a><a href="/help/student-cancel-class" aria-current="page">Cancel a class</a><a href="/help/student-referrals-community">Referrals and Community</a></div><div class="hnav-g"><h4>Tenants</h4><a href="/help/tenants-front-desk">Show the front desk when you're in</a></div><div class="hnav-all"><a href="/help/">Help home →</a></div></div>
+</div></nav>
+<script>(function(){var b=document.querySelector(".hnav-btn"),p=document.getElementById("hnavPanel");function set(o){p.hidden=!o;b.setAttribute("aria-expanded",o?"true":"false");}
+b.addEventListener("click",function(e){e.stopPropagation();set(p.hidden);});document.addEventListener("click",function(e){if(!p.hidden&&!p.contains(e.target))set(false);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false);});})();</script>
+<header class="band hero"><div class="wrap"><div>
+
+<h1>Cancelling a class</h1>
+<p class="lead">Plans change. Cancel in the app as early as you can: your spot goes straight to the next person on the waitlist, and the app tells you exactly what you’ll get back before you confirm.</p>
+<div class="must"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z" fill="none" stroke="#d9ae68" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 20.5a2 2 0 0 0 4 0" fill="none" stroke="#d9ae68" stroke-width="1.8" stroke-linecap="round"/></svg><div><b>The app always shows what you’ll get back, and any fee, before you cancel.</b> Read the line in the confirm box. Nothing happens until you tap <span class='k'>Cancel booking</span>.</div></div>
+<nav class="jump" aria-label="On this page"><a href="#cancel">Cancel a booking</a><a href="#window">How late is too late</a><a href="#back">What you get back</a><a href="#waitlist">Leave a waitlist</a></nav>
+</div><figure class="heroshot"><img src="img/student-cancel-class-2.webp" alt=""></figure></div></header>
+<main>
+<section class="band" id="cancel"><div class="wrap sec"><div class="intro"><span class="tag">Part one</span><h2>Cancel a booking</h2><p>You cancel from the class itself.</p></div><div><ol class="steps"><li><div><h3>Open the class</h3><p>Find it on the <span class='k'>Schedule</span> (it shows <b>Booked</b>) or on Home, and tap it.</p></div></li><li><div><h3>Tap <span class='k'>Cancel booking</span></h3><p>It’s the red button at the bottom of <span class='k'>Class details</span>.</p></div></li><li><div><h3>Part of a series?</h3><p>The app asks <b>What do you want to cancel?</b> Pick <b>Just the class on…</b> to stay in the rest of the course, or <b>The whole course</b>. Each choice shows what you’d get back.</p></div></li><li><div><h3>Read the line and confirm</h3><p><b>Cancel this booking?</b> says what comes back, for example a make-up credit and its use-by date. Tap <span class='k'>Cancel booking</span> to finish, or <span class='k'>No</span> to keep it.</p></div></li></ol><p class="note">Would rather go another day? Tap <span class='k'>Move to another class</span> instead. It moves you to another class of the same type with what you booked with, and it’s free unless you’re already inside the late window.</p><div class="shots"><figure><div class="fr"><img src="img/student-cancel-class-1.webp" alt="Class details for a booked series class with Cancel booking and Move to another class buttons" width="390" height="844" loading="lazy"></div><figcaption><b>A booked class.</b> Cancel or move it from here.</figcaption></figure><figure><div class="fr"><img src="img/student-cancel-class-2.webp" alt="The Cancel this booking? box saying you will get a make-up credit, with No and Cancel booking buttons" width="390" height="844" loading="lazy"></div><figcaption><b>Before you confirm.</b> The box says what you’ll get back.</figcaption></figure></div></div></div></section>
+<section class="band" id="window"><div class="wrap sec"><div class="intro"><span class="tag">Part two</span><h2>How late is too late</h2><p>Your studio sets its own windows, counted back from the start of the class. A class type can have its own.</p></div><div><div class="alert"><b>Members and non-members are treated differently</b> Fees are for members only. If you don’t have a membership (you paid for the class, a class pack or the course itself), you never pay a cancellation or no-show fee, but a late cancel gives nothing back. Your studio can turn this rule off, so the cancel box is always the final word.</div><ol class="steps"><li><div><h3>In good time</h3><p>Well ahead of the class (by default more than 7 days). Usually everything goes back.</p></div></li><li><div><h3>Short notice</h3><p>Closer to the class (by default 2 to 7 days). Usually your credit comes back, but members may pay a short-notice fee.</p></div></li><li><div><h3>Late</h3><p>Inside the late window (by default the last 48 hours). Usually nothing goes back, members may pay a late-cancel fee, and it counts as a late cancel.</p></div></li><li><div><h3>After the class starts</h3><p>You can’t cancel in the app any more. Some classes also close cancelling a set number of hours before; they show <b>Booked ✓ · Cancellation closed</b>. Contact your studio if something came up.</p></div></li></ol><p class="note">Not sure of the rules for a class? Open it and read <b>Cancellation policy</b>, or tap <span class='k'>Review our cancellation policies</span> in the cancel box.</p></div></div></section>
+<section class="band" id="back"><div class="wrap sec"><div class="intro"><span class="tag">Part three</span><h2>What you get back</h2><p>It depends on how far ahead you cancel and how you booked.</p></div><div><div class="alert"><b>Unpaid fee?</b> Until a fee is paid you can’t book another class. Pay it from the booking screen or under Profile → Payments & wallet, where you can also tap Dispute if you think it’s a mistake.</div><ol class="steps"><li><div><h3>Booked with a pass</h3><p>The credit goes back on your pass.</p></div></li><li><div><h3>Paid for the class itself</h3><p>You get a make-up credit for that kind of class instead of money. It has a use-by date.</p></div></li><li><div><h3>Unlimited membership</h3><p>Nothing was used, so nothing comes back. Just book again.</p></div></li><li><div><h3>One week of a series</h3><p>Missing or cancelling a week gives a make-up credit for that class, because your spot was held. Changed your mind? Open that week and tap <span class='k'>Get back into this week</span> while there’s a spot.</p></div></li><li><div><h3>The whole series</h3><p>Before the late window of the first class, your credits go back. After that, the weeks still to come become make-up credits, and you pay at most one fee.</p></div></li></ol><p class="note">Your credits and their use-by dates show under your passes on Home. Missed a class without cancelling? It counts as used, and a member may be charged a no-show fee if your studio has one. You get an email whenever a fee is charged.</p></div></div></section>
+<section class="band" id="waitlist"><div class="wrap sec"><div class="intro"><span class="tag">Part four</span><h2>Leave a waitlist</h2><p>You can leave a waitlist at any time, right up to the class.</p></div><div><ol class="steps"><li><div><h3>Open the class</h3><p>It shows your place in line.</p></div></li><li><div><h3>Tap <span class='k'>Leave waitlist</span></h3><p>The confirm box says <b>You’ll leave the waitlist. Nothing is charged.</b> Tap <span class='k'>Cancel booking</span> to confirm.</p></div></li><li><div><h3>Booked in automatically?</h3><p>If you chose <span class='k'>Book me in automatically</span> and a spot opened, you’re now booked, not waiting. Cancel it the normal way, and the usual rules apply.</p></div></li></ol></div></div></section>
+
+<section class="band both"><div class="wrap" style="display:block"><span class="tag">More help</span><p style="margin-top:8px"><a href="/help/" style="color:var(--gold2);font-weight:700">See every Kronara guide →</a></p></div></section>
+</main>
+<footer class="band"><div class="wrap"><span><b>Kronara</b> · runs your studio's staff and student apps</span><span>Still stuck? Ask Kora in the app, then tap Talk to a human.</span></div></footer>
+</body></html>

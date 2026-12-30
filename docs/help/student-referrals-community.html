@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Referrals and Community in the booking app · Kronara</title><meta name="description" content="How to share your referral link or code, see the friends you brought and the rewards you earn, and how to join, post, cheer and comment in your studio’s Community feed."><link rel="icon" href="/favicon-32.png">
+<meta name="claude:search" content="How to share your referral link or code, see the friends you brought and the rewards you earn, and how to join, post, cheer and comment in your studio’s Community feed.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf9f6,#111111);--ink:light-dark(#161616,#efece6);--mut:light-dark(#5d5a55,#a9a49b);--line:light-dark(#e6e2da,#2a2a2a);--card:light-dark(#ffffff,#1a1a1a);--gold:#d9ae68;--gold2:light-dark(#9a6f2a,#e6c288);--night:#0e0e0f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5.4vw,54px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 12px}
+a{color:var(--gold2)}
+.band{padding-block:clamp(30px,5vw,68px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--night);color:#f3efe7}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:.02em;color:var(--gold);margin-bottom:clamp(22px,4vw,44px)}
+.brand svg{width:26px;height:26px}
+.lead{font-size:clamp(17px,1.8vw,19px);color:#d6d0c4;max-width:34em;margin-top:18px}
+.must{margin-top:24px;display:flex;gap:14px;align-items:flex-start;background:#1b1a17;border:1px solid #3a3326;border-radius:14px;padding:16px 18px;max-width:36em}
+.must b{color:var(--gold)}
+.must svg{flex:none;width:28px;height:28px;margin-top:2px}
+.phones{display:flex;justify-content:center;align-items:flex-end;gap:0;justify-self:center;width:100%;max-width:440px}
+.phone{width:56%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.phones .phone+.phone{margin-left:-12%;transform:translateY(28px)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{color:#f3efe7;text-decoration:none;border:1px solid #3d3d3d;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600}
+.jump a:hover,.jump a:focus-visible{border-color:var(--gold);color:var(--gold);outline:none}
+section+section{border-top:1px solid var(--line)}
+.sec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,4vw,56px)}
+.sec .intro p{color:var(--mut)}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--gold2);margin-bottom:10px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+ol.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--gold);color:#1a1408;font-weight:700;display:grid;place-items:center;font-size:16px}
+ol.steps p{margin:0;color:var(--mut);font-size:15.5px}
+.k{font-weight:700;color:var(--ink);white-space:nowrap}
+.ic{display:inline-block;vertical-align:-4px;width:20px;height:20px;margin:0 2px}
+.note{margin-top:14px;font-size:15px;color:var(--mut);border-left:3px solid var(--gold);padding:4px 0 4px 14px}
+.fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.fix div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.alert{border:2px solid #c0392b;background:rgba(192,57,43,.09);color:inherit;border-radius:14px;padding:16px 18px;margin:0 0 22px;line-height:1.55}.alert b{color:#c0392b;display:block;font-size:16.5px;margin-bottom:4px}
+.heroshot{justify-self:center;width:62%;max-width:300px;border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;box-shadow:0 30px 40px rgba(0,0,0,.55);margin:0}.heroshot img{display:block;width:100%}
+.fix .last{grid-column:1/-1;border:2px solid var(--gold2)}
+.fix .os{display:block;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2);margin-bottom:6px}
+.subh{font-size:19px;margin:26px 0 12px}.subh:first-child{margin-top:0}
+.fix p{color:var(--mut);font-size:15.5px;margin:0}
+.both{background:light-dark(#f1ede4,#18160f)}
+.both .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.apps{display:flex;gap:14px;flex-wrap:wrap}
+.app{flex:1 1 160px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:center}
+.app i{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--night);color:var(--gold);font-style:normal;font-weight:700;font-family:"Playfair Display",serif;font-size:20px}
+.app small{display:block;color:var(--mut);font-size:13.5px;line-height:1.35}
+footer{background:var(--night);color:#a9a49b;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+footer b{color:var(--gold)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),220px));gap:18px;margin-top:22px;justify-content:start}
+.shots figure{margin:0}
+.shots .fr{border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;background:#1c1c1e;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.shots img{display:block;width:100%;height:auto}
+.shots figcaption{font-size:14px;color:var(--mut);margin-top:10px;line-height:1.45}
+.shots figcaption b{color:var(--ink)}
+@media(max-width:600px){.app{flex-basis:100%}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.hero .wrap,.sec,.both .wrap{grid-template-columns:minmax(0,1fr)}.phones{max-width:340px}}
+.hnav{position:sticky;top:0;z-index:50;background:rgba(14,14,14,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.hnav-in{max-width:1120px;margin:0 auto;padding:10px clamp(18px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative}
+.hnav-brand{display:flex;align-items:center;gap:9px;color:#e9c987;font-weight:600;text-decoration:none;font-size:15px}.hnav-brand svg{width:26px;height:26px}
+.hnav-btn{font:inherit;font-weight:600;font-size:14px;color:#f3efe6;background:transparent;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 16px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.hnav-btn:hover,.hnav-btn[aria-expanded=true]{border-color:#e9c987;color:#e9c987}
+.hnav-panel{position:absolute;right:clamp(18px,4vw,40px);top:calc(100% + 8px);width:min(620px,calc(100vw - 36px));background:#1a1a1a;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:18px;box-shadow:0 24px 50px rgba(0,0,0,.5);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 22px}
+.hnav-panel[hidden]{display:none}
+.hnav-g h4{margin:0 0 6px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#a79a80}
+.hnav-g a{display:block;padding:7px 10px;margin:0 -10px;border-radius:10px;color:#f3efe6;text-decoration:none;font-size:14.5px;line-height:1.35}
+.hnav-g a:hover{background:rgba(255,255,255,.06)}.hnav-g a[aria-current=page]{color:#e9c987;font-weight:700;background:rgba(233,201,135,.08)}
+.hnav-all{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}.hnav-all a{color:#e9c987;font-weight:700;text-decoration:none;font-size:14px}
+@media (max-width:600px){.hnav-panel{left:18px;right:18px;width:auto}}</style></head><body>
+<nav class="hnav" aria-label="Help guides"><div class="hnav-in">
+<a class="hnav-brand" href="/help/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8" fill="none" stroke="#d9ae68" stroke-width="2.4"/><path d="M11 9v14M11 16l9-7M13.5 14l7 9" fill="none" stroke="#d9ae68" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Kronara help</span></a>
+<button class="hnav-btn" type="button" aria-expanded="false" aria-controls="hnavPanel"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>All guides</button>
+<div class="hnav-panel" id="hnavPanel" hidden><div class="hnav-g"><h4>Staff</h4><a href="/help/staff-app-notifications">Notifications in the staff app</a><a href="/help/sign-in-to-class">Sign in to class with a tap</a><a href="/help/staff-availability-shifts">Availability, covers and swaps</a><a href="/help/staff-community">Community and studio news</a><a href="/help/staff-manuals">Manuals and policies</a><a href="/help/staff-onboarding">Your onboarding checklist</a><a href="/help/staff-storefront">Your own store</a><a href="/help/staff-time-card">Your time card and hours</a><a href="/help/staff-training">Staff training</a></div><div class="hnav-g"><h4>Students</h4><a href="/help/booking-app-notifications">Notifications in the booking app</a><a href="/help/sign-in-to-class">Sign in to class with a tap</a><a href="/help/student-account">Your account and settings</a><a href="/help/student-book-class">Book a class</a><a href="/help/student-cancel-class">Cancel a class</a><a href="/help/student-referrals-community" aria-current="page">Referrals and Community</a></div><div class="hnav-g"><h4>Tenants</h4><a href="/help/tenants-front-desk">Show the front desk when you're in</a></div><div class="hnav-all"><a href="/help/">Help home →</a></div></div>
+</div></nav>
+<script>(function(){var b=document.querySelector(".hnav-btn"),p=document.getElementById("hnavPanel");function set(o){p.hidden=!o;b.setAttribute("aria-expanded",o?"true":"false");}
+b.addEventListener("click",function(e){e.stopPropagation();set(p.hidden);});document.addEventListener("click",function(e){if(!p.hidden&&!p.contains(e.target))set(false);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false);});})();</script>
+<header class="band hero"><div class="wrap"><div>
+
+<h1>Referrals and Community</h1>
+<p class="lead">Bring a friend and get rewarded, then cheer each other on in your studio’s Community feed.</p>
+
+<nav class="jump" aria-label="On this page"><a href="#share">Sharing your link</a><a href="#rewards">Friends and rewards</a><a href="#community">Community</a><a href="#post">Posting and cheering</a></nav>
+</div><figure class="heroshot"><img src="img/student-referrals-community-1.webp" alt=""></figure></div></header>
+<main>
+<section class="band" id="share"><div class="wrap sec"><div class="intro"><span class="tag">Part one</span><h2>Sharing your referral link</h2><p>Every student gets their own link and code.</p></div><div><ol class="steps"><li><div><h3>Open <span class='k'>Referrals</span></h3><p>Tap your picture at the top right, then <span class='k'>Referrals</span>. The top of the page tells you what you get, and what your friend gets, when they join.</p></div></li><li><div><h3>Share it</h3><p>Tap <span class='k'>Share my link</span> to send it by text, social media or anything else on your phone, or <span class='k'>Copy link</span> to paste it yourself.</p></div></li><li><div><h3>Make the code your own</h3><p>Tap <span class='k'>Make it mine</span>, type 6 to 16 letters or numbers, and tap <span class='k'>Save</span>. Your link changes to match, which is handy for a social media bio. Links you already shared keep working.</p></div></li></ol><p class="note">Referrals are something your studio turns on. If you don’t see the page, or it says the rewards aren’t running right now, your studio isn’t running them at the moment.</p><div class="shots"><figure><div class="fr"><img src="img/student-referrals-community-1.webp" alt="The Referrals page: what you get, your code and link, and the Share my link, Copy link and Make it mine buttons" width="390" height="844" loading="lazy"></div><figcaption><b>Your link and code.</b> Share it, or make the code your own.</figcaption></figure></div></div></div></section>
+<section class="band" id="rewards"><div class="wrap sec"><div class="intro"><span class="tag">Part two</span><h2>Friends you brought, and your rewards</h2><p>The same page keeps track of everyone who used your link.</p></div><div><ol class="steps"><li><div><h3>How a friend counts</h3><p>Your friend signs up with your link, or types your code when they check out. Their purchase has to be within the time your studio sets (for example, 30 days of signing up). One reward per friend.</p></div></li><li><div><h3>What you earn</h3><p>Under <span class='k'>What you earn when a friend joins</span> you’ll see the reward for each kind of purchase. Your reward is <b>wallet money</b>: it lands in your wallet in the app, and you spend it at checkout like cash. If your studio gives your friend a discount too, it comes straight off their purchase.</p></div></li><li><div><h3>When it arrives</h3><p>Your studio may hold the reward for a few days after your friend’s purchase, until it can’t be refunded. You’ll get a message when the money is in your wallet.</p></div></li><li><div><h3>Check on your friends</h3><p>Under <span class='k'>Friends you’ve referred</span>, each friend shows where they’re at: already paid into your wallet, on its way with a date, or <span class='k'>Hasn’t joined yet</span>.</p></div></li></ol><p class="note">Friends who came in on a free guest week reward you with free days on your membership instead of wallet money.</p><div class="shots"><figure><div class="fr"><img src="img/student-referrals-community-2.webp" alt="The lower part of the Referrals page: what you earn per purchase, a list of referred friends with their status, and the fine print" width="390" height="844" loading="lazy"></div><figcaption><b>Friends and rewards.</b> See who joined and what’s on its way.</figcaption></figure></div></div></div></section>
+<section class="band" id="community"><div class="wrap sec"><div class="intro"><span class="tag">Part three</span><h2>The Community tab</h2><p>A feed just for your studio: wins, milestones and classmates cheering each other on.</p></div><div><ol class="steps"><li><div><h3>Open <span class='k'>Community</span></h3><p>Tap <span class='k'>Community</span> in the bar at the bottom of the screen.</p></div></li><li><div><h3>Join in</h3><p>You stay private until you choose to join. Tap <span class='k'>Turn on &amp; join →</span> to start posting and appear in the feed.</p></div></li><li><div><h3>Find your way around</h3><p><span class='k'>All</span> shows everything shared with you. <span class='k'>My Feed</span> shows your own posts and people you’ve favourited. <span class='k'>Groups</span> are smaller circles you can join. <span class='k'>People</span> is where you find friends and journal buddies. <span class='k'>My Profile</span> is what other students see about you.</p></div></li><li><div><h3>Change your settings</h3><p>Tap the gear at the top right for your Community settings, such as whether others can find you.</p></div></li></ol><p class="note">Community is something your studio turns on. If there’s no Community tab, your studio doesn’t use it. On a free guest week you can read, cheer and reply, and sharing your own posts opens once you join the studio.</p></div></div></section>
+<section class="band" id="post"><div class="wrap sec"><div class="intro"><span class="tag">Part four</span><h2>Posting, cheering and commenting</h2><p>Share a win, or cheer on someone else’s.</p></div><div><div class="alert"><b>Think before you post</b> Anyone who can see a post could take a screenshot of it. Only share what you’re happy for them to keep.</div><ol class="steps"><li><div><h3>Choose who sees it</h3><p>At the top of <span class='k'>All</span>, pick who to share with: <span class='k'>Whole studio</span>, <span class='k'>Friends only</span>, one of your classes, or one of your groups.</p></div></li><li><div><h3>Write and post</h3><p>Type in the box, tap <span class='k'>Photo/Video</span> to add up to 6 pictures or videos, then tap <span class='k'>Post</span>.</p></div></li><li><div><h3>Cheer and comment</h3><p>Tap the clapping hands under a post to cheer it, or the speech bubble to read and add comments. You can reply to a comment too.</p></div></li><li><div><h3>More options</h3><p>Tap <span class='k'>⋯</span> on a post. On your own posts you can edit or delete. On someone else’s you can view their profile, favourite them, block them or <span class='k'>Report post</span>.</p></div></li></ol><div class="shots"><figure><div class="fr"><img src="img/student-referrals-community-3.webp" alt="The Community tab with All, My Feed, Groups, People and My Profile tabs, the Share with picker, the post box with Photo/Video and Post buttons, and a post with cheer and comment counts" width="390" height="844" loading="lazy"></div><figcaption><b>Community.</b> Pick who sees it, write, and tap Post.</figcaption></figure></div></div></div></section>
+
+<section class="band both"><div class="wrap" style="display:block"><span class="tag">More help</span><p style="margin-top:8px"><a href="/help/" style="color:var(--gold2);font-weight:700">See every Kronara guide →</a></p></div></section>
+</main>
+<footer class="band"><div class="wrap"><span><b>Kronara</b> · runs your studio's staff and student apps</span><span>Still stuck? Ask Kora in the app, then tap Talk to a human.</span></div></footer>
+</body></html>
