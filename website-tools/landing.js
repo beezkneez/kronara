@@ -45,7 +45,7 @@ const flavours = [
   },
   // Spin / cycling (Jud, 2026-12-30). Niche pages live under /for/.
   // Pick your bike is lib/spots.js in aradia-time (on for the spin type).
-  // TODO before deploy: capture spin-hero-dark.webp and spin-pick-bike-dark.webp from spin-demo.kronara.app.
+  // Filler screenshots for now (Jud, 2026-12-30): swap in spin-demo.kronara.app shots of riders picking a bike.
   {
     out: 'for/spin-studios.html',
     url: 'https://kronara.app/for/spin-studios',
@@ -53,16 +53,15 @@ const flavours = [
     desc: 'Riders pick their bike when they book. Memberships, class packs, instructor schedules and payroll prep in one system, built by a studio owner. $150 CAD a month.',
     h1: 'Fill every bike. <span>Skip the admin.</span>',
     lede: 'Booking with bike selection, memberships and class packs, your instructors and their pay, all in one system built by a studio owner to run his own three locations.',
-    heroImg: '/assets/screenshots/spin-hero-dark.webp',
-    heroAlt: 'The Kronara booking app for a spin studio: upcoming rides with bikes left, and a rider picking their bike',
+    heroImg: '/assets/screenshots/booking-analytics-dark.webp',   // filler until spin-demo screenshots exist
+    heroAlt: 'Kronara analytics: revenue, visits and memberships for the month, compared with the month before',
     rows: [
       {
         h: 'Riders pick their bike when they book',
         p: 'Lay out your room bike by bike. Riders tap a free bike as they book, or Kronara saves them the one they had last time. Instructors see every bike number on the roster.',
         li: ['Your room&rsquo;s real layout, numbered your way', 'Their usual bike, kept for them when it&rsquo;s free', 'Mark a bike out of service and it&rsquo;s never handed out', 'Staff can move riders to another bike in a tap'],
-        img: '/assets/screenshots/spin-pick-bike-dark.webp',
-        alt: 'Picking a bike in the Kronara booking app: a room layout with free and taken bikes',
-        phone: true,
+        img: '/assets/screenshots/booking-passes-dark.webp',   // filler: swap for a pick-your-bike screenshot
+        alt: 'Kronara memberships and passes: how memberships, packs and drop-ins work',
       },
       {
         h: 'Instructor schedules that build themselves',
