@@ -43,6 +43,45 @@ const flavours = [
       },
     ],
   },
+  // Spin / cycling (Jud, 2026-12-30). Niche pages live under /for/.
+  // Pick your bike is lib/spots.js in aradia-time (on for the spin type).
+  // TODO before deploy: capture spin-hero-dark.webp and spin-pick-bike-dark.webp from spin-demo.kronara.app.
+  {
+    out: 'for/spin-studios.html',
+    url: 'https://kronara.app/for/spin-studios',
+    title: 'Kronara: Spin &amp; Cycling Studio Software',
+    desc: 'Riders pick their bike when they book. Memberships, class packs, instructor schedules and payroll prep in one system, built by a studio owner. $150 CAD a month.',
+    h1: 'Fill every bike. <span>Skip the admin.</span>',
+    lede: 'Booking with bike selection, memberships and class packs, your instructors and their pay, all in one system built by a studio owner to run his own three locations.',
+    heroImg: '/assets/screenshots/spin-hero-dark.webp',
+    heroAlt: 'The Kronara booking app for a spin studio: upcoming rides with bikes left, and a rider picking their bike',
+    rows: [
+      {
+        h: 'Riders pick their bike when they book',
+        p: 'Lay out your room bike by bike. Riders tap a free bike as they book, or Kronara saves them the one they had last time. Instructors see every bike number on the roster.',
+        li: ['Your room&rsquo;s real layout, numbered your way', 'Their usual bike, kept for them when it&rsquo;s free', 'Mark a bike out of service and it&rsquo;s never handed out', 'Staff can move riders to another bike in a tap'],
+        img: '/assets/screenshots/spin-pick-bike-dark.webp',
+        alt: 'Picking a bike in the Kronara booking app: a room layout with free and taken bikes',
+        phone: true,
+      },
+      {
+        h: 'Instructor schedules that build themselves',
+        p: 'No more chasing everyone&rsquo;s availability in a group chat to cover the 6 am ride. Instructors post the shifts they can&rsquo;t make, and someone else picks them up.',
+        li: ['Instructors keep their availability up to date, from the app or their own calendar', 'A draft schedule from who&rsquo;s free and the rides they want. You approve it', 'Cover requests and swaps without the texts'],
+        img: '/assets/screenshots/staff-shifts-dark.webp',
+        alt: 'The Kronara staff shifts page with open rides for instructors to pick up',
+      },
+      {
+        h: 'Instructor pay, added up for you',
+        p: 'Every ride an instructor teaches counts toward their pay as it happens, so pay day is a review, not an afternoon with a spreadsheet.',
+        li: ['Hours and class pay for each pay period', 'Corrections and flags before you send it', 'A report ready for your payroll'],
+        img: '/assets/screenshots/admin-payroll-dark.webp',
+        alt: 'The Kronara payroll page: a pay period calendar with hours and pay for each day, and each instructor&rsquo;s total',
+      },
+    ],
+    closeH: 'See it with a ride schedule like yours.',
+    closeP: 'Book a free video call and we&rsquo;ll walk you through Kronara set up for a spin studio.',
+  },
 ];
 
 function rowHtml(r, i) {
@@ -141,8 +180,8 @@ ${f.rows.map(rowHtml).join('\n')}
 
     <section class="close">
       <div class="wrap">
-        <h2>See it with a schedule like yours.</h2>
-        <p>Book a free video call and we&rsquo;ll walk you through Kronara set up for a studio like yours.</p>
+        <h2>${f.closeH || 'See it with a schedule like yours.'}</h2>
+        <p>${f.closeP || 'Book a free video call and we&rsquo;ll walk you through Kronara set up for a studio like yours.'}</p>
         <a class="btn btn-gold" href="/book">${ICON_VIDEO}Book a free video call</a>
       </div>
     </section>
@@ -155,6 +194,7 @@ ${f.rows.map(rowHtml).join('\n')}
     </div>
   </footer>
 
+  <script src="/assets/ref.js"></script>
   <script src="/assets/phone-scroll.js" defer></script>
   <script>
     (function () {
