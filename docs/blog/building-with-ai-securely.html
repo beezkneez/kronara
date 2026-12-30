@@ -82,9 +82,9 @@
         <table class="checks">
           <thead><tr><th>Nightly check</th><th>What it looks for</th></tr></thead>
           <tbody>
-            <tr><td>Security</td><td>Encryption and certificates, security headers, private or source files exposed, unsafe cross-site settings, error messages that leak details, passwords not stored scrambled, look-alike copies of our site, and any new admin-level account</td></tr>
+            <tr><td>Site and servers</td><td>Encryption and certificates, security headers, private or source files exposed, unsafe cross-site settings, error messages that leak details, and look-alike copies of our site</td></tr>
+            <tr><td>Accounts and access</td><td>Any new admin-level account, staff on easy-to-guess PINs, and passwords not stored scrambled</td></tr>
             <tr><td>Backups</td><td>Every night&rsquo;s database copy made, stored separately, and no more than a day old. A full restore has been tested end to end.</td></tr>
-            <tr><td>Money</td><td>Anywhere Stripe and Kronara disagree: a payment we didn&rsquo;t record, a double charge, a membership still billing after it ended or was paused</td></tr>
           </tbody>
         </table>
         <p style="margin-top:18px;">If a check fails, we know first thing in the morning. A mistake becomes one thing to fix, not a pattern someone finds a month later.</p>
