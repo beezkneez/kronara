@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gift cards: selling, checking balances and the spend fee · Kronara</title><meta name="description" content="How managers sell, comp, look up and take payments off gift cards in the Kronara staff app, choose card themes, share the gift card page, and see the service fee charged when a card is spent."><link rel="icon" href="/favicon-32.png">
+<meta name="claude:search" content="How managers sell, comp, look up and take payments off gift cards in the Kronara staff app, choose card themes, share the gift card page, and see the service fee charged when a card is spent.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf9f6,#111111);--ink:light-dark(#161616,#efece6);--mut:light-dark(#5d5a55,#a9a49b);--line:light-dark(#e6e2da,#2a2a2a);--card:light-dark(#ffffff,#1a1a1a);--gold:#d9ae68;--gold2:light-dark(#9a6f2a,#e6c288);--night:#0e0e0f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5.4vw,54px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 12px}
+a{color:var(--gold2)}
+.band{padding-block:clamp(30px,5vw,68px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--night);color:#f3efe7}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:.02em;color:var(--gold);margin-bottom:clamp(22px,4vw,44px)}
+.brand svg{width:26px;height:26px}
+.lead{font-size:clamp(17px,1.8vw,19px);color:#d6d0c4;max-width:34em;margin-top:18px}
+.must{margin-top:24px;display:flex;gap:14px;align-items:flex-start;background:#1b1a17;border:1px solid #3a3326;border-radius:14px;padding:16px 18px;max-width:36em}
+.must b{color:var(--gold)}
+.must svg{flex:none;width:28px;height:28px;margin-top:2px}
+.phones{display:flex;justify-content:center;align-items:flex-end;gap:0;justify-self:center;width:100%;max-width:440px}
+.phone{width:56%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.phones .phone+.phone{margin-left:-12%;transform:translateY(28px)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{color:#f3efe7;text-decoration:none;border:1px solid #3d3d3d;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600}
+.jump a:hover,.jump a:focus-visible{border-color:var(--gold);color:var(--gold);outline:none}
+section+section{border-top:1px solid var(--line)}
+.sec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,4vw,56px)}
+.sec .intro p{color:var(--mut)}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--gold2);margin-bottom:10px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+ol.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--gold);color:#1a1408;font-weight:700;display:grid;place-items:center;font-size:16px}
+ol.steps p{margin:0;color:var(--mut);font-size:15.5px}
+.k{font-weight:700;color:var(--ink);white-space:nowrap}
+.ic{display:inline-block;vertical-align:-4px;width:20px;height:20px;margin:0 2px}
+.note{margin-top:14px;font-size:15px;color:var(--mut);border-left:3px solid var(--gold);padding:4px 0 4px 14px}
+.fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.fix div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.alert{border:2px solid #c0392b;background:rgba(192,57,43,.09);color:inherit;border-radius:14px;padding:16px 18px;margin:0 0 22px;line-height:1.55}.alert b{color:#c0392b;display:block;font-size:16.5px;margin-bottom:4px}
+.heroshot{justify-self:center;width:62%;max-width:300px;border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;box-shadow:0 30px 40px rgba(0,0,0,.55);margin:0}.heroshot img{display:block;width:100%}
+.fix .last{grid-column:1/-1;border:2px solid var(--gold2)}
+.fix .os{display:block;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2);margin-bottom:6px}
+.subh{font-size:19px;margin:26px 0 12px}.subh:first-child{margin-top:0}
+.fix p{color:var(--mut);font-size:15.5px;margin:0}
+.both{background:light-dark(#f1ede4,#18160f)}
+.both .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.apps{display:flex;gap:14px;flex-wrap:wrap}
+.app{flex:1 1 160px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:center}
+.app i{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--night);color:var(--gold);font-style:normal;font-weight:700;font-family:"Playfair Display",serif;font-size:20px}
+.app small{display:block;color:var(--mut);font-size:13.5px;line-height:1.35}
+footer{background:var(--night);color:#a9a49b;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+footer b{color:var(--gold)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),220px));gap:18px;margin-top:22px;justify-content:start}
+.shots figure{margin:0}
+.shots .fr{border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;background:#1c1c1e;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.shots img{display:block;width:100%;height:auto}
+.shots figcaption{font-size:14px;color:var(--mut);margin-top:10px;line-height:1.45}
+.shots figcaption b{color:var(--ink)}
+@media(max-width:600px){.app{flex-basis:100%}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.hero .wrap,.sec,.both .wrap{grid-template-columns:minmax(0,1fr)}.phones{max-width:340px}}
+.hnav{position:sticky;top:0;z-index:50;background:rgba(14,14,14,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.hnav-in{max-width:1120px;margin:0 auto;padding:10px clamp(18px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative}
+.hnav-brand{display:flex;align-items:center;gap:9px;color:#e9c987;font-weight:600;text-decoration:none;font-size:15px}.hnav-brand svg{width:26px;height:26px}
+.hnav-btn{font:inherit;font-weight:600;font-size:14px;color:#f3efe6;background:transparent;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 16px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.hnav-btn:hover,.hnav-btn[aria-expanded=true]{border-color:#e9c987;color:#e9c987}
+.hnav-panel{position:absolute;right:clamp(18px,4vw,40px);top:calc(100% + 8px);width:min(620px,calc(100vw - 36px));background:#1a1a1a;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:18px;box-shadow:0 24px 50px rgba(0,0,0,.5);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 22px}
+.hnav-panel[hidden]{display:none}
+.hnav-g h4{margin:0 0 6px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#a79a80}
+.hnav-g a{display:block;padding:7px 10px;margin:0 -10px;border-radius:10px;color:#f3efe6;text-decoration:none;font-size:14.5px;line-height:1.35}
+.hnav-g a:hover{background:rgba(255,255,255,.06)}.hnav-g a[aria-current=page]{color:#e9c987;font-weight:700;background:rgba(233,201,135,.08)}
+.hnav-all{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}.hnav-all a{color:#e9c987;font-weight:700;text-decoration:none;font-size:14px}
+@media (max-width:600px){.hnav-panel{left:18px;right:18px;width:auto}}</style></head><body>
+<nav class="hnav" aria-label="Help guides"><div class="hnav-in">
+<a class="hnav-brand" href="/help/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8" fill="none" stroke="#d9ae68" stroke-width="2.4"/><path d="M11 9v14M11 16l9-7M13.5 14l7 9" fill="none" stroke="#d9ae68" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Kronara help</span></a>
+<button class="hnav-btn" type="button" aria-expanded="false" aria-controls="hnavPanel"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>All guides</button>
+<div class="hnav-panel" id="hnavPanel" hidden><div class="hnav-g"><h4>Staff</h4><a href="/help/staff-app-notifications">Notifications in the staff app</a><a href="/help/sign-in-to-class">Sign in to class with a tap</a><a href="/help/staff-availability-shifts">Availability, covers and swaps</a><a href="/help/staff-community">Community and studio news</a><a href="/help/staff-manuals">Manuals and policies</a><a href="/help/staff-onboarding">Your onboarding checklist</a><a href="/help/staff-storefront">Your own store</a><a href="/help/staff-time-card">Your time card and hours</a><a href="/help/staff-training">Staff training</a></div><div class="hnav-g"><h4>Students</h4><a href="/help/booking-app-notifications">Notifications in the booking app</a><a href="/help/sign-in-to-class">Sign in to class with a tap</a><a href="/help/student-account">Your account and settings</a><a href="/help/student-book-class">Book a class</a><a href="/help/student-cancel-class">Cancel a class</a><a href="/help/student-passes-memberships">Passes, packages and memberships</a><a href="/help/student-payments-wallet">Payments, wallet and gift cards</a><a href="/help/student-referrals-community">Referrals and Community</a></div><div class="hnav-g"><h4>Tenants</h4><a href="/help/tenants-front-desk">Show the front desk when you're in</a></div><div class="hnav-g"><h4>Managers</h4><a href="/help/manager-gift-cards" aria-current="page">Gift cards for managers</a><a href="/help/manager-promo-codes">Promo codes for managers</a></div><div class="hnav-all"><a href="/help/">Help home →</a></div></div>
+</div></nav>
+<script>(function(){var b=document.querySelector(".hnav-btn"),p=document.getElementById("hnavPanel");function set(o){p.hidden=!o;b.setAttribute("aria-expanded",o?"true":"false");}
+b.addEventListener("click",function(e){e.stopPropagation();set(p.hidden);});document.addEventListener("click",function(e){if(!p.hidden&&!p.contains(e.target))set(false);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false);});})();</script>
+<header class="band hero"><div class="wrap"><div>
+
+<h1>Gift cards</h1>
+<p class="lead">Everything about gift cards lives on one page: selling them at the desk, checking what’s left on a card, taking an amount off it, and the settings for selling them online.</p>
+<div class="must"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z" fill="none" stroke="#d9ae68" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 20.5a2 2 0 0 0 4 0" fill="none" stroke="#d9ae68" stroke-width="1.8" stroke-linecap="round"/></svg><div><b>Buying a gift card has no fee.</b> The service fee is charged later, when a card someone paid for is spent. Cards you give away (comps, prizes, donations) never pay it.</div></div>
+<nav class="jump" aria-label="On this page"><a href="#find">The Gift Cards page</a><a href="#sell">Selling or giving a card</a><a href="#use">Checking a balance and using a card</a><a href="#students">How students buy and spend them</a><a href="#fee">Settings and the spend fee</a></nav>
+</div><figure class="heroshot"><img src="img/manager-gift-cards-1.webp" alt=""></figure></div></header>
+<main>
+<section class="band" id="find"><div class="wrap sec"><div class="intro"><span class="tag">Part one</span><h2>The Gift Cards page</h2><p>Only people with the Gift Cards part of Booking in their role can open this page. Your studio needs gift cards switched on.</p></div><div><div class="alert"><b>Refund and Void can’t be undone</b> Refund sends the remaining balance back to the buyer’s card and closes the gift card. Void zeroes the balance with no money back. Both ask you to confirm first.</div><ol class="steps"><li><div><h3>Open <span class='k'>Booking</span>, then <span class='k'>Gift Cards</span></h3><p>It’s in the side menu under <b>Sell &amp; Promote</b>. On a phone, tap <span class='k'>☰ Menu</span> first.</p></div></li><li><div><h3>Read the totals line</h3><p>Above the list you’ll see how many cards there are, how much was <b>sold</b> and how much is still <b>outstanding</b> (money still on cards).</p></div></li><li><div><h3>Look down <span class='k'>Sold gift cards</span></h3><p>Each row shows the code, what’s left of the starting value, the status (<b>active</b>, <b>redeemed</b>, <b>refunded</b> or <b>void</b>) and who it went to. Tap <span class='k'>↻ Refresh</span> to update it.</p></div></li><li><div><h3>Use the row buttons</h3><p><span class='k'>Resend</span> emails the card again. The <span class='k'>⋯</span> menu holds the card’s theme, <span class='k'>Email the receipt again</span>, <span class='k'>Refund</span> and <span class='k'>Void</span>.</p></div></li></ol><div class="shots"><figure><div class="fr"><img src="img/manager-gift-cards-1.webp" alt="The Gift Cards page with sell buttons and the list of sold cards" width="390" height="844" loading="lazy"></div><figcaption><b>Sell &amp; manage gift cards.</b> Totals sit above the list.</figcaption></figure></div></div></div></section>
+<section class="band" id="sell"><div class="wrap sec"><div class="intro"><span class="tag">Part two</span><h2>Selling or giving a card</h2><p>Sell a card to someone standing at the desk, or give one away.</p></div><div><ol class="steps"><li><div><h3>Tap <span class='k'>＋ Sell to a member</span> or <span class='k'>＋ Sell to the public</span></h3><p>Pick an amount, or use <span class='k'>Cover something</span> to fill in exactly what a party or pass costs today (tax and fee included). Then fill in the buyer.</p></div></li><li><div><h3>Turn on <span class='k'>This is a gift for someone else</span> if it’s a present</h3><p>Add their name and email. The card is emailed to them, with your <b>From</b> name and <b>Message</b> on it.</p></div></li><li><div><h3>Pick a <span class='k'>Theme</span></h3><p>Classic, Christmas, Birthday, Mother’s Day, Father’s Day, Valentine’s, Thank you or Congratulations. Tap <span class='k'>👁 Preview email</span> to see it. Under <span class='k'>Send the gift card</span> choose <b>Now</b> or a date.</p></div></li><li><div><h3>Choose how they paid and tap <span class='k'>Sell gift card</span></h3><p>Pick cash, debit, terminal, e-transfer or other, or type in a card. Gift cards have no GST on their value; GST is charged when the card is spent.</p></div></li><li><div><h3>Giving one away? Tap <span class='k'>＋ Comp a card</span></h3><p>Set the amount and, if you like, who it’s for. Leave the email blank to just get a code. For prizes or auction donations, make a <span class='k'>Comped card templates</span> entry and tap <span class='k'>Make codes</span> to print a batch.</p></div></li></ol><p class="note">Need a different theme on a card that’s already sold? Open its <span class='k'>⋯</span> menu, pick the theme, then <span class='k'>Save &amp; resend</span>.</p><div class="shots"><figure><div class="fr"><img src="img/manager-gift-cards-3.webp" alt="The sell form with a gift recipient, a message and the Birthday theme picked" width="390" height="844" loading="lazy"></div><figcaption><b>Selling a gift.</b> The theme sets how the email and card look.</figcaption></figure></div></div></div></section>
+<section class="band" id="use"><div class="wrap sec"><div class="intro"><span class="tag">Part three</span><h2>Checking a balance and using a card</h2><p>Use this when someone pays with a gift card at the desk, or just asks what’s left on it.</p></div><div><ol class="steps"><li><div><h3>Tap <span class='k'>💳 Use a gift card</span></h3><p>Type the code (it starts with <b>GC-</b>) and tap <span class='k'>Check</span>.</p></div></li><li><div><h3>Read the balance</h3><p>You’ll see what’s left, the starting value, what it can be spent on, and the history of every use.</p></div></li><li><div><h3>Take an amount off</h3><p>Enter it under <span class='k'>Take off ($)</span>, choose what it’s <span class='k'>For</span>, add a note like a receipt number, then tap <span class='k'>Take it off the card</span>.</p></div></li><li><div><h3>Check the result</h3><p>The app shows what’s left on the card. If the card was paid for, the message also shows the service fee counted inside that amount.</p></div></li></ol><p class="note">Some cards can only be spent on one thing (for example <b>Parties only</b>). The app won’t let you use them for anything else.</p><div class="shots"><figure><div class="fr"><img src="img/manager-gift-cards-2.webp" alt="The Use a gift card box showing a $25 balance with amount and For fields" width="390" height="844" loading="lazy"></div><figcaption><b>Check, then take it off.</b> Checking alone changes nothing.</figcaption></figure></div></div></div></section>
+<section class="band" id="students"><div class="wrap sec"><div class="intro"><span class="tag">Part four</span><h2>How students buy and spend them</h2>undefined</div><div><ol class="steps"><li><div><h3>Buying</h3><p>Students buy cards from <span class='k'>Gift cards</span> in the booking app. Anyone can also buy one without an account from your gift card page.</p></div></li><li><div><h3>Sharing the page</h3><p>Under <span class='k'>Share the gift card page</span>, tap <span class='k'>📋 Copy link</span> to put it on your website, or type email addresses and tap <span class='k'>✉️ Send</span>.</p></div></li><li><div><h3>Spending</h3><p>At checkout, students type the code into <span class='k'>Gift card code</span> and tap <span class='k'>Apply</span>. A card added to their account shows up at checkout by itself.</p></div></li><li><div><h3>No expiry</h3><p>Gift cards never expire.</p></div></li></ol></div></div></section>
+<section class="band" id="fee"><div class="wrap sec"><div class="intro"><span class="tag">Part five</span><h2>Settings and the spend fee</h2>undefined</div><div><ol class="steps"><li><div><h3>Open <span class='k'>Gift card settings</span></h3><p>At the bottom of the page. Turn on <span class='k'>Sell gift cards on the member portal</span>, set <span class='k'>Preset amounts</span>, and choose the card image, <span class='k'>Accent color</span> and fine print. Tap <span class='k'>Save</span>.</p></div></li><li><div><h3>Set who the emails come from</h3><p>Under <span class='k'>Gift card emails</span>, add a <span class='k'>Sender name</span> and <span class='k'>Reply-to email</span>. Leave them blank to use your studio’s usual sender.</p></div></li><li><div><h3>Open <span class='k'>Service fees on gift cards</span></h3><p>Pick a month to see each fee and the total. Your studio already got the money when the card was sold, so these fees are added to your monthly bill.</p></div></li></ol><div class="shots"><figure><div class="fr"><img src="img/manager-gift-cards-4.webp" alt="The Service fees on gift cards section with a monthly total, and the Share the gift card page card" width="390" height="844" loading="lazy"></div><figcaption><b>Fees by month.</b> Only cards someone paid for are listed.</figcaption></figure></div></div></div></section>
+
+<section class="band both"><div class="wrap" style="display:block"><span class="tag">More help</span><p style="margin-top:8px"><a href="/help/" style="color:var(--gold2);font-weight:700">See every Kronara guide →</a></p></div></section>
+</main>
+<footer class="band"><div class="wrap"><span><b>Kronara</b> · runs your studio's staff and student apps</span><span>Still stuck? Ask Kora in the app, then tap Talk to a human.</span></div></footer>
+</body></html>
