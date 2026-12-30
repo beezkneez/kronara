@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yes, We Build With AI. Here's Why Your Data Is Still Safe - Kronara</title>
+  <meta name="description" content="&ldquo;Vibe coding&rdquo; has earned its bad reputation. Here's how Kronara uses AI to build software without skipping the checks: staging first, money rules, a thousand tests and security checks every night.">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="canonical" href="https://kronara.app/blog/building-with-ai-securely">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Yes, we build with AI. Here's why your data is still safe">
+  <meta property="og:description" content="Vibe coding has earned its bad reputation. Here's what we do differently.">
+  <meta property="og:url" content="https://kronara.app/blog/building-with-ai-securely">
+  <meta property="og:image" content="https://kronara.app/assets/og-image.jpg">
+  <meta property="article:published_time" content="2026-12-30">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Yes, we build with AI. Here's why your data is still safe",
+    "description": "Vibe coding has earned its bad reputation. Here's how Kronara uses AI to build software without skipping the checks.",
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
+    "author": { "@type": "Person", "name": "Jud Beasley", "jobTitle": "Founder" },
+    "publisher": { "@type": "Organization", "name": "Kronara", "url": "https://kronara.app", "logo": { "@type": "ImageObject", "url": "https://kronara.app/assets/images/logo.png" } },
+    "mainEntityOfPage": "https://kronara.app/blog/building-with-ai-securely",
+    "image": "https://kronara.app/assets/og-image.jpg"
+  }
+  </script>
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap">
+      <a href="/" class="lockup" aria-label="Kronara home"><img src="/assets/images/logo-customos.png" alt="Kronara"></a>
+      <nav aria-label="Site"><a href="/blog/">Blog</a><a href="/security">Security</a><a href="/support">Support</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="wrap post">
+      <div class="read">
+        <p class="kicker"><a href="/blog/" style="color:inherit;text-decoration:none;">Blog</a> &middot; Security</p>
+        <h1>Yes, we build with AI. Here&rsquo;s why <em>your data is still safe</em></h1>
+        <p class="lede">&ldquo;Vibe coding&rdquo; has a bad reputation, and a lot of it is earned. We use AI to build Kronara, so it&rsquo;s fair to ask what we do differently. Here&rsquo;s the honest answer.</p>
+        <p class="byline">By <b>Jud Beasley</b>, founder &middot; <time datetime="2026-12-30">December 30, 2026</time> &middot; 6 min read</p>
+
+        <h2>What people are worried about</h2>
+        <p>&ldquo;Vibe coding&rdquo; means describing what you want to an AI, accepting whatever it writes without really reading it, and putting it online. It can get an app running in an afternoon. It can also leave the door wide open.</p>
+        <p>The stories doing the rounds are real: apps that left their customer database readable by anyone, secret keys pasted straight into the code, sign-in screens that could be skipped. The criticism is fair when that&rsquo;s what happened.</p>
+        <p>But look closely at those stories. The AI didn&rsquo;t cause the leaks. Skipping the checks did. Nobody tested the app, nobody looked at what it exposed, and nobody was watching once it went live. Those are the same mistakes that sank badly built software long before AI existed.</p>
+
+        <h2>Where we stand</h2>
+        <p>We use AI tools to write a lot of Kronara&rsquo;s code. Most software teams do now, whether they say so or not. AI is a power tool: a nail gun builds a house faster than a hammer, and nobody thinks the house is less safe because of it. What makes a house safe is the inspection.</p>
+        <p>So the question isn&rsquo;t &ldquo;did AI write this?&rdquo; It&rsquo;s &ldquo;what has to happen before it reaches your business?&rdquo; Here&rsquo;s our list.</p>
+
+        <h2>What has to happen before a change reaches you</h2>
+
+        <h3>1. A person decides what goes live</h3>
+        <p>Nothing reaches a business on its own. Every change goes to a <strong>staging copy</strong> of the app first, which can only take test payments. It reaches real businesses only when I say go, after it&rsquo;s been tried on staging.</p>
+
+        <h3>2. Money has stricter rules than everything else</h3>
+        <p>Any change that touches payments, memberships or billing needs my explicit sign-off before it ships, and a separate Stripe safety check runs before and after. Card numbers never touch our servers at all: they go straight to <a href="https://stripe.com" target="_blank" rel="noopener">Stripe</a>, which is certified to the highest standard for card data.</p>
+
+        <h3>3. More than a thousand automated tests</h3>
+        <p>Kronara has over a thousand automated tests. They check things like: a staff member can only reach the pages they&rsquo;ve been given, a booking and its payment happen together or not at all, repeated wrong passwords lock an account, and error messages never reveal how the system works inside. AI is genuinely good at this part. It doesn&rsquo;t get bored writing the four-hundredth test.</p>
+
+        <h3>4. We test it the way your members use it</h3>
+        <p>Before launch, we send an automated tester through the member app as a brand-new student. It signs up, signs the waiver, books, buys, posts in the community and fills in every form, and writes down everything that breaks. Our most recent run went through about 70 tasks, found 11 problems, and 7 were fixed and re-checked the same day. The ones touching payments waited for a person to approve them.</p>
+
+        <h3>5. We run our own studio on it</h3>
+        <p>Kronara was built inside a real studio, and that studio runs on it every day. We live with every update ourselves before we ask you to.</p>
+
+        <h2>What happens every night</h2>
+        <p>Shipping carefully isn&rsquo;t enough. Things change after launch, so automated jobs test the live platform every night and email us the results.</p>
+        <table class="checks">
+          <thead><tr><th>Nightly check</th><th>What it looks for</th></tr></thead>
+          <tbody>
+            <tr><td>Security</td><td>Encryption and certificates, security headers, private or source files exposed, unsafe cross-site settings, error messages that leak details, passwords not stored scrambled, look-alike copies of our site, and any new admin-level account</td></tr>
+            <tr><td>Backups</td><td>Every night&rsquo;s database copy made, stored separately, and no more than a day old. A full restore has been tested end to end.</td></tr>
+            <tr><td>Money</td><td>Anywhere Stripe and Kronara disagree: a payment we didn&rsquo;t record, a double charge, a membership still billing after it ended or was paused</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:18px;">If a check fails, we know first thing in the morning. A mistake becomes one thing to fix, not a pattern someone finds a month later.</p>
+
+        <h2>Built so one mistake stays small</h2>
+        <ul>
+          <li><strong>Every business has its own database.</strong> Your data isn&rsquo;t mixed in with anyone else&rsquo;s, so nothing another business does can show up in yours.</li>
+          <li><strong>Staff only see what they need.</strong> Access is set per person and checked on our servers, not just by hiding buttons.</li>
+          <li><strong>Everything sits behind Cloudflare,</strong> with a firewall, bot filtering and attack protection running around the clock.</li>
+          <li><strong>We keep our software current.</strong> When we did a security pass before launch, that meant updating outdated components, blocking other sites from framing our pages, and making sure errors never show internal details.</li>
+        </ul>
+
+        <h2>What we won&rsquo;t claim</h2>
+        <p>No software is perfect, whether it&rsquo;s written by people, by AI, or both. What we can promise is the process: we test before anything ships, we check the live system every night, and if something does go wrong, we&rsquo;ll fix it fast and tell you plainly what happened.</p>
+        <p>The real line isn&rsquo;t between software built with AI and software built without it. It&rsquo;s between software someone checks and software nobody does.</p>
+
+        <div class="aside">Want the details for your records or your insurer? See <a href="/security">Security &amp; Privacy</a> and <a href="/data-protection">How we keep your data safe</a>, or email <a href="mailto:admin@kronara.app">admin@kronara.app</a>.</div>
+
+        <p class="fine">This post describes how Kronara is built and checked as of December 30, 2026. It is not a certification or a guarantee.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2026 Kronara, operated by 1569534 Alberta Ltd.</span>
+      <nav aria-label="Footer"><a href="/">Home</a><a href="/blog/">Blog</a><a href="/security">Security</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/support">Support</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

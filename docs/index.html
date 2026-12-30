@@ -1888,8 +1888,36 @@
         </div>
       </div>
 
+      <!-- Nightly testing (Jud, 2026-12-30). Keep in step with the real nightly jobs: kronara-admin Security, Backups pages; the studio app's money check. -->
+      <div class="mt-6 rounded-2xl p-8 bg-kronara-ink-light border border-kronara-ink-border fade-in">
+        <div class="flex items-start gap-5 mb-6">
+          <div class="w-12 h-12 rounded-xl bg-kronara-success/15 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6 text-kronara-success" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-semibold text-white mb-2">Tested every night, automatically</h3>
+            <p class="text-kronara-text-secondary leading-relaxed">While you sleep, automated jobs test the live platform and email us the results. If anything fails, we know first thing in the morning, before it becomes your problem.</p>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div>
+            <h4 class="font-semibold text-white mb-2">Security check</h4>
+            <p class="text-sm text-kronara-text-secondary leading-relaxed">Encryption and certificates, security headers, no private files exposed, error messages that give nothing away, passwords stored scrambled, and an alert if a new admin-level account appears.</p>
+          </div>
+          <div>
+            <h4 class="font-semibold text-white mb-2">Backups</h4>
+            <p class="text-sm text-kronara-text-secondary leading-relaxed">Databases are copied to separate storage every night, and we&rsquo;re alerted if a copy fails or goes more than a day old. We&rsquo;ve tested a full restore, so we know they work.</p>
+          </div>
+          <div>
+            <h4 class="font-semibold text-white mb-2">Money check</h4>
+            <p class="text-sm text-kronara-text-secondary leading-relaxed">Compares what Stripe actually charged with what Kronara recorded: missed payments, double charges, memberships still billing after they ended. A mistake is one fix the next morning, not a pattern found a month later.</p>
+          </div>
+        </div>
+        <p class="text-sm text-kronara-muted mt-6">On top of that, more than a thousand automated tests check every update, and every update runs on a test copy of the app, with test payments only, before it reaches your business. <a href="/blog/building-with-ai-securely" class="text-kronara-gold hover:underline">How we build Kronara safely &rarr;</a></p>
+      </div>
+
       <p class="text-center text-sm text-kronara-muted mt-12">
-        🔒 Encrypted HTTPS everywhere &nbsp;·&nbsp; Protected by Cloudflare &nbsp;·&nbsp; Payments secured by Stripe (PCI-DSS Level 1)
+        🔒 Encrypted HTTPS everywhere &nbsp;·&nbsp; Protected by Cloudflare &nbsp;·&nbsp; Payments secured by Stripe (PCI-DSS Level 1) &nbsp;·&nbsp; Tested nightly
       </p>
     </div>
   </section>

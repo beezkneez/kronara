@@ -45,6 +45,15 @@
       <p>This means your card details go <strong>directly and securely to Stripe</strong> &mdash; Kronara never sees or stores your full card number. Stripe is certified to the highest industry standard for handling card data (PCI-DSS Level 1), so every transaction is protected by bank-grade security.</p>
     </div>
 
+    <h2>✅ Tested every night</h2>
+    <p>While you sleep, automated jobs test the live platform and email us the results, so a problem is caught the next morning instead of weeks later:</p>
+    <ul>
+      <li><strong>Security check.</strong> Encryption and certificates, security headers, no private or source files exposed, safe cross-site settings, error messages that give nothing away, passwords stored scrambled, look-alike copies of our site, and an alert if a new admin-level account appears.</li>
+      <li><strong>Backups.</strong> Databases are copied to separate storage every night, with an alert if a copy fails or goes more than a day old. A full restore has been tested end to end.</li>
+      <li><strong>Money check.</strong> What Stripe actually charged is compared with what Kronara recorded: missed payments, double charges, and memberships still billing after they ended or were paused.</li>
+    </ul>
+    <p>Every update also goes through more than a thousand automated tests and runs on a test copy of the app, with test payments only, before it reaches any business. More in <a href="/blog/building-with-ai-securely">How we build Kronara safely</a>.</p>
+
     <h2>Reliable &amp; always-on</h2>
     <p>Kronara runs on a global network that keeps the app fast and available wherever you and your members are &mdash; with protection that automatically adapts to new threats.</p>
     <p>For backups, redundancy and what happens during an outage, see <a href="/data-protection.html">How we keep your data safe</a>.</p>
