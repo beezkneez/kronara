@@ -35,6 +35,28 @@
     /* Gradient text */
     .gradient-text { color: #D9AE68; }
 
+    /* About: the name (KRON + ARA) and the CLOCK values (Jud, 2026-12-31). Own classes:
+       assets/tailwind.css is prebuilt, so new Tailwind classes here would do nothing. */
+    .kn-name { display:flex; justify-content:center; align-items:flex-start; gap:6px; margin:28px auto 8px; flex-wrap:wrap; }
+    .kn-part { text-align:center; }
+    .kn-part b { display:block; font-size:clamp(44px, 9vw, 84px); line-height:1; font-weight:700; letter-spacing:.04em; color:#fff; }
+    .kn-part.ara b { color:#D9AE68; }
+    .kn-part span { display:block; margin-top:10px; font-size:13px; text-transform:uppercase; letter-spacing:.14em; color:#D9AE68; }
+    .kn-part small { display:block; margin-top:4px; font-size:14px; color:#9AA6B4; max-width:220px; }
+    .kn-clock { display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); gap:14px; margin-top:28px; }
+    .kn-val { background:#131B24; border:1px solid #263241; border-radius:16px; padding:20px 16px 18px; text-align:left; }
+    .kn-val .l { display:block; font-size:64px; line-height:.9; font-weight:700; color:#D9AE68; }
+    .kn-val h3 { margin-top:12px; font-size:16px; font-weight:600; color:#fff; line-height:1.3; }
+    .kn-val h3 em { font-style:normal; color:#D9AE68; }
+    .kn-val p { margin-top:6px; font-size:14px; color:#9AA6B4; line-height:1.45; }
+    @media (max-width: 860px) {
+      .kn-clock { grid-template-columns:1fr; gap:10px; }
+      .kn-val { display:grid; grid-template-columns:64px 1fr; align-items:center; column-gap:14px; padding:14px 16px; }
+      .kn-val .l { grid-row:span 2; text-align:center; font-size:56px; }
+      .kn-val h3 { margin-top:0; }
+      .kn-val p { margin-top:2px; }
+    }
+
     /* Glow effects */
     .glow-gold { box-shadow: 0 24px 60px -16px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(217, 174, 104, 0.28); }
     .glow-copper { box-shadow: 0 24px 60px -16px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(193, 127, 51, 0.28); }
@@ -1932,6 +1954,31 @@
         <p class="text-kronara-gold text-sm uppercase tracking-widest mb-4">Why we built Kronara</p>
         <p class="text-2xl md:text-3xl font-semibold text-white leading-snug max-w-3xl mx-auto mb-6">Less time stuck in the business. <span class="gradient-text font-display">More time building it.</span></p>
         <p class="text-kronara-text-secondary text-lg max-w-2xl mx-auto"><span class="text-white font-semibold">Our vision:</span> every business owner has the tools to run an organized, efficient and profitable business, without doing it all alone.</p>
+      </div>
+
+      <!-- The name (Jud, 2026-12-31): Kron is Greek for time, ara is an era, and ARA is for Aradia. -->
+      <div class="text-center mb-16 fade-in">
+        <p class="text-kronara-gold text-sm uppercase tracking-widest mb-4">The name</p>
+        <h2 class="text-3xl md:text-5xl font-bold">Kronara means time. <span class="gradient-text font-display">Twice.</span></h2>
+        <div class="kn-name" aria-hidden="true">
+          <div class="kn-part"><b>KRON</b><span>Greek for time</span></div>
+          <div class="kn-part ara"><b>ARA</b><span>An era, and Aradia</span></div>
+        </div>
+        <p class="text-kronara-text-secondary text-lg max-w-2xl mx-auto mt-6">Kron is the Greek word for time. Ara is an era. Put together, it&rsquo;s the whole idea: a new era where running your business gives you time back instead of taking it. And the ARA is a thank-you to <span class="text-white font-semibold">Aradia</span>, the studio Kronara was built to run, where every feature works before it reaches you.</p>
+      </div>
+
+      <!-- Our values spell CLOCK (same five as the team board on the dashboard). -->
+      <div class="text-center mb-16 fade-in">
+        <p class="text-kronara-gold text-sm uppercase tracking-widest mb-4">What we stand for</p>
+        <h2 class="text-3xl md:text-5xl font-bold">Time is in our name, <span class="gradient-text font-display">and in how we work.</span></h2>
+        <p class="text-kronara-text-secondary text-lg max-w-2xl mx-auto mt-6">Our five values spell <span class="text-white font-semibold">CLOCK</span>.</p>
+        <div class="kn-clock" role="list" aria-label="Our values: C L O C K">
+          <div class="kn-val" role="listitem"><span class="l" aria-hidden="true">C</span><h3><em>C</em>ustomer first</h3><p>Every time.</p></div>
+          <div class="kn-val" role="listitem"><span class="l" aria-hidden="true">L</span><h3><em>L</em>earn and never stop</h3><p>Learn it, then teach it.</p></div>
+          <div class="kn-val" role="listitem"><span class="l" aria-hidden="true">O</span><h3><em>O</em>wn it</h3><p>Be honest and keep your word, even when it&rsquo;s hard.</p></div>
+          <div class="kn-val" role="listitem"><span class="l" aria-hidden="true">C</span><h3><em>C</em>hallenge yourself to grow daily</h3><p>In mind and health.</p></div>
+          <div class="kn-val" role="listitem"><span class="l" aria-hidden="true">K</span><h3><em>K</em>ronara</h3><p>One team, all in.</p></div>
+        </div>
       </div>
 
       <div class="text-center mb-12 fade-in">
