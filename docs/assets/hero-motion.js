@@ -12,6 +12,12 @@
   const tabs = [...document.querySelectorAll('.hero-tab')];
   if (!shots.length) return;
   window.heroMotion = true;
+  // The desktop box shows from lg up; on phones the phone loop (hero-phone.js)
+  // takes its place, so wait until the box is actually on show.
+  const wide = window.matchMedia('(min-width: 1024px)');
+  if (!wide.matches) { const go = () => { if (wide.matches) { wide.removeEventListener('change', go); run(); } }; if (wide.addEventListener) wide.addEventListener('change', go); return; }
+  run();
+  function run() {
   // Keeps the screens' z-index inside the box, so the floating cards stay on top.
   box.style.isolation = 'isolate';
 
@@ -153,4 +159,5 @@
     const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); intro(); } }, { threshold: 0.2 });
     io.observe(box);
   } else intro();
+  }
 })();

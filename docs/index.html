@@ -457,10 +457,10 @@
 
         <!-- Right: Hero Image/App Preview -->
         <div>
-        <div class="relative">
+        <div class="relative hidden lg:block">
           <!-- Rotates through a few real screens; the labels below pick one. -->
           <div id="heroShots" class="relative aspect-[16/10] w-full max-w-xl mx-auto glow-gold rounded-2xl overflow-hidden">
-            <img data-a="Active students" data-av="28" data-b="Active memberships" data-bv="18" src="assets/screenshots/hero-dashboard-dark.webp" data-light="assets/screenshots/hero-dashboard.webp" data-dark="assets/screenshots/hero-dashboard-dark.webp" alt="Kronara booking dashboard: today’s classes, students and memberships" class="ss-img hero-shot absolute inset-0 w-full h-full object-cover object-top rounded-2xl transition-opacity duration-700 opacity-100">
+            <img data-a="Active students" data-av="49" data-b="New this week" data-bv="6" src="assets/screenshots/hero-dashboard-dark.webp" data-light="assets/screenshots/hero-dashboard.webp" data-dark="assets/screenshots/hero-dashboard-dark.webp" alt="Kronara booking dashboard: today’s classes, students and memberships" class="ss-img hero-shot absolute inset-0 w-full h-full object-cover object-top rounded-2xl transition-opacity duration-700 opacity-100">
             <img data-a="Revenue, last 12 months" data-av="$52,722.15" data-b="Memberships" data-bv="$23,461" src="assets/screenshots/hero-money-dark.webp" data-light="assets/screenshots/hero-money.webp" data-dark="assets/screenshots/hero-money-dark.webp" alt="Kronara analytics: revenue by month, compared with last year, and the sales breakdown" loading="lazy" aria-hidden="true" class="ss-img hero-shot absolute inset-0 w-full h-full object-cover object-top rounded-2xl transition-opacity duration-700 opacity-0">
             <img data-a="Visits" data-av="974" data-b="Capacity filled" data-bv="58.8%" src="assets/screenshots/hero-students-dark.webp" data-light="assets/screenshots/hero-students.webp" data-dark="assets/screenshots/hero-students-dark.webp" alt="Kronara analytics: active students, visits and the attendance trend" loading="lazy" aria-hidden="true" class="ss-img hero-shot absolute inset-0 w-full h-full object-cover object-top rounded-2xl transition-opacity duration-700 opacity-0">
             <img data-a="Hours this period" data-av="15.50" data-b="Gross pay" data-bv="$542.25" src="assets/screenshots/hero-staff-pay-dark.webp" data-light="assets/screenshots/hero-staff-pay.webp" data-dark="assets/screenshots/hero-staff-pay-dark.webp" alt="Kronara staff pay report: shifts, hours, bonuses and gross pay" loading="lazy" aria-hidden="true" class="ss-img hero-shot absolute inset-0 w-full h-full object-cover object-top rounded-2xl transition-opacity duration-700 opacity-0">
@@ -477,7 +477,7 @@
               </div>
               <div>
                 <p class="text-xs text-kronara-muted" id="heroAL">Active students</p>
-                <p class="text-lg font-bold text-white" id="heroAV">28</p>
+                <p class="text-lg font-bold text-white" id="heroAV">49</p>
               </div>
             </div>
           </div>
@@ -489,13 +489,13 @@
                 </svg>
               </div>
               <div>
-                <p class="text-xs text-kronara-muted" id="heroBL">Active memberships</p>
-                <p class="text-lg font-bold text-white" id="heroBV">18</p>
+                <p class="text-xs text-kronara-muted" id="heroBL">New this week</p>
+                <p class="text-lg font-bold text-white" id="heroBV">6</p>
               </div>
             </div>
           </div>
         </div>
-          <div class="flex flex-wrap justify-center gap-2 mt-8" role="group" aria-label="Show a screen">
+          <div class="hidden lg:flex flex-wrap justify-center gap-2 mt-8" role="group" aria-label="Show a screen">
             <button type="button" class="hero-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-gold bg-kronara-gold text-kronara-ink font-semibold" aria-pressed="true" data-i="0">Dashboard</button>
             <button type="button" class="hero-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-ink-border text-kronara-text-secondary hover:text-white hover:border-kronara-gold/60" aria-pressed="false" data-i="1">Money</button>
             <button type="button" class="hero-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-ink-border text-kronara-text-secondary hover:text-white hover:border-kronara-gold/60" aria-pressed="false" data-i="2">Students</button>
@@ -503,8 +503,27 @@
             <button type="button" class="hero-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-ink-border text-kronara-text-secondary hover:text-white hover:border-kronara-gold/60" aria-pressed="false" data-i="4">Payroll</button>
             <button type="button" class="hero-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-ink-border text-kronara-text-secondary hover:text-white hover:border-kronara-gold/60" aria-pressed="false" data-i="5">Schedule</button>
           </div>
+        <!-- Phones: the member booking app in a phone frame (hero-phone.js moves it). -->
+        <div class="lg:hidden">
+          <div id="heroPhone" class="relative mx-auto w-[248px] sm:w-[272px] aspect-[390/844] rounded-[2.4rem] p-[9px] bg-[#0b0b0b] border border-kronara-ink-border glow-gold">
+            <div class="absolute left-1/2 -translate-x-1/2 top-[14px] w-[78px] h-[20px] rounded-full bg-black z-[4]" aria-hidden="true"></div>
+            <div id="heroPhoneScreen" class="relative w-full h-full rounded-[1.9rem] overflow-hidden bg-kronara-ink">
+              <img src="assets/screenshots/phone-home-dark.webp" data-light="assets/screenshots/phone-home.webp" data-dark="assets/screenshots/phone-home-dark.webp" alt="Kronara member app: home with upcoming classes and credits" loading="lazy" width="390" height="844" class="ss-img phone-shot absolute inset-0 w-full h-full object-cover object-top" style="">
+              <img src="assets/screenshots/phone-book-dark.webp" data-light="assets/screenshots/phone-book.webp" data-dark="assets/screenshots/phone-book-dark.webp" alt="Kronara member app: book a class in two taps" loading="lazy" width="390" height="844" aria-hidden="true" class="ss-img phone-shot absolute inset-0 w-full h-full object-cover object-top" style="opacity:0;">
+              <img src="assets/screenshots/phone-passes-dark.webp" data-light="assets/screenshots/phone-passes.webp" data-dark="assets/screenshots/phone-passes-dark.webp" alt="Kronara member app: passes and memberships" loading="lazy" width="390" height="844" aria-hidden="true" class="ss-img phone-shot absolute inset-0 w-full h-full object-cover object-top" style="opacity:0;">
+              <img src="assets/screenshots/phone-progress-dark.webp" data-light="assets/screenshots/phone-progress.webp" data-dark="assets/screenshots/phone-progress-dark.webp" alt="Kronara member app: the studio community" loading="lazy" width="390" height="844" aria-hidden="true" class="ss-img phone-shot absolute inset-0 w-full h-full object-cover object-top" style="opacity:0;">
+            </div>
+          </div>
+          <div class="flex flex-wrap justify-center gap-2 mt-6" role="group" aria-label="Show a phone screen">
+            <button type="button" class="phone-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-gold bg-kronara-gold text-kronara-ink font-semibold" aria-pressed="true" data-i="0">Home</button>
+            <button type="button" class="phone-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-ink-border text-kronara-text-secondary" aria-pressed="false" data-i="1">Book</button>
+            <button type="button" class="phone-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-ink-border text-kronara-text-secondary" aria-pressed="false" data-i="2">Passes</button>
+            <button type="button" class="phone-tab text-xs px-3 py-1.5 rounded-full border transition-colors border-kronara-ink-border text-kronara-text-secondary" aria-pressed="false" data-i="3">Community</button>
+          </div>
+        </div>
           <script src="/assets/gsap.min.js"></script>
           <script src="/assets/hero-motion.js"></script>
+          <script src="/assets/hero-phone.js"></script>
         </div>
       </div>
     </div>

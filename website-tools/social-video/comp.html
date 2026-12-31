@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="mont.css" rel="stylesheet">
+<style>
+  html,body{margin:0;background:#0A0A0A;overflow:hidden}
+  #stage{position:relative;overflow:hidden;font-family:Montserrat,system-ui,sans-serif;color:#F4EFE6;
+    background:radial-gradient(120% 70% at 50% 18%,#1d1810 0%,#0d0c0a 55%,#0A0A0A 100%)}
+  .grain{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.012) 0 2px,transparent 2px 4px);pointer-events:none}
+  .scene{position:absolute;inset:0;visibility:hidden}
+  .cap{position:absolute;left:0;right:0;text-align:center;font-weight:700;letter-spacing:-.01em;line-height:1.12;padding:0 70px}
+  .cap b{color:#D9AE68;font-weight:700}
+  .sub{position:absolute;left:0;right:0;text-align:center;color:#A9A196;font-weight:500}
+  .card{position:absolute;left:50%;border-radius:28px;overflow:hidden;border:1px solid #3a3226;
+    box-shadow:0 40px 120px rgba(0,0,0,.6),0 0 90px rgba(217,174,104,.14);background:#111}
+  .card img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+  .phone{position:absolute;left:50%;border-radius:64px;padding:16px;background:#070707;border:2px solid #34302a;
+    box-shadow:0 40px 120px rgba(0,0,0,.65),0 0 90px rgba(217,174,104,.16)}
+  .phone .scr{width:100%;height:100%;border-radius:50px;overflow:hidden;position:relative}
+  .phone .scr img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+  .phone .notch{position:absolute;left:50%;top:30px;width:130px;height:34px;margin-left:-65px;border-radius:20px;background:#000;z-index:2}
+  .sweep{position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(242,215,150,.20) 50%,transparent 62%);pointer-events:none}
+  .bar{position:absolute;height:6px;border-radius:6px;background:linear-gradient(90deg,#B8862F,#E9C77B);transform-origin:0 50%}
+  .logo{position:absolute;left:50%;transform:translateX(-50%)}
+  .rule{position:absolute;left:50%;height:2px;background:linear-gradient(90deg,transparent,#D9AE68,transparent)}
+  .url{position:absolute;left:0;right:0;text-align:center;font-weight:700;color:#D9AE68;letter-spacing:.02em}
+</style></head><body>
+<div id="stage"><div class="grain"></div></div>
+<script src="file:///C:/dev/Kronara/kronara-website-motion/docs/assets/gsap.min.js"></script>
+<script>
+const SQ = new URLSearchParams(location.search).get('size') === 's';
+const W = 1080, H = SQ ? 1080 : 1920;
+const A = 'file:///C:/dev/Kronara/kronara-website-motion/docs/assets/';
+const stage = document.getElementById('stage'); stage.style.width = W + 'px'; stage.style.height = H + 'px';
+// Screens: kind, image, caption (gold part in <b>), small line, zoom focus (x,y as 0..1)
+const SCENES = [
+  ['phone', 'phone-book-dark', 'Book a class<br>in <b>two taps</b>', 'Your students book from their phone', [.5,.3]],
+  ['phone', 'phone-passes-dark', 'Memberships,<br><b>sold for you</b>', 'Packs, memberships and drop-ins', [.5,.3]],
+  ['desk', 'hero-dashboard-dark', '<b>Know</b> your students', 'New today, this week, this month', [.32,.45]],
+  ['desk', 'hero-money-dark', 'See your money<br><b>at a glance</b>', 'Every class, pass and sale in one place', [.2,.2]],
+  ['desk', 'hero-students-dark', 'See who keeps<br><b>coming back</b>', 'Visits, no-shows and how full classes are', [.35,.15]],
+  ['desk', 'hero-staff-pay-dark', 'Staff hours,<br><b>added up for you</b>', 'Every class and shift on one page', [.75,.25]],
+  ['desk', 'hero-payroll-dark', 'Payroll prep<br>in <b>one tap</b>', 'Ready for your payroll service', [.3,.35]],
+  ['desk', 'hero-schedule-dark', 'Your whole schedule,<br><b>one view</b>', 'Every room, every instructor', [.5,.3]],
+];
+const el = (cls, html, css) => { const d = document.createElement('div'); d.className = cls; if (html) d.innerHTML = html; Object.assign(d.style, css || {}); return d; };
+const px = n => n + 'px';
+const capY = SQ ? 70 : 230, capSize = SQ ? 64 : 80, subSize = SQ ? 30 : 38;
+const tl = gsap.timeline({ paused: true });
+
+// Intro: logo
+const intro = el('scene'); stage.appendChild(intro);
+const lw = SQ ? 640 : 760;
+const logo = document.createElement('img'); logo.src = A + 'images/logo.png'; logo.className = 'logo'; logo.style.width = px(lw); logo.style.top = px(H/2 - lw*0.21/2 - 60); intro.appendChild(logo);
+const rule = el('rule', '', { width: px(lw), marginLeft: px(-lw/2), top: px(H/2 + 40) }); intro.appendChild(rule);
+const tag = el('sub', 'Run your studio in one app', { top: px(H/2 + 80), fontSize: px(SQ ? 40 : 48), color: '#EDE6DA' }); intro.appendChild(tag);
+tl.set(intro, { visibility: 'visible' }, 0)
+  .from(logo, { autoAlpha: 0, scale: .92, duration: 1.1, ease: 'power3.out' }, .2)
+  .from(rule, { scaleX: 0, duration: 1, ease: 'power2.inOut' }, .7)
+  .from(tag, { autoAlpha: 0, y: 24, duration: .8, ease: 'power3.out' }, 1.1)
+  .to(intro, { autoAlpha: 0, duration: .5 }, 3.2);
+
+let t = 3.4; const SC = 4.3;
+SCENES.forEach(([kind, img, cap, sub, f], i) => {
+  const s = el('scene'); stage.appendChild(s);
+  const c = el('cap', cap, { top: px(capY), fontSize: px(capSize) }); s.appendChild(c);
+  const capH = SQ ? 2 * capSize * 1.12 : 2 * capSize * 1.12;
+  const sl = el('sub', sub, { top: px(capY + capH + (SQ ? 16 : 24)), fontSize: px(subSize) }); s.appendChild(sl);
+  const top0 = capY + capH + (SQ ? 80 : 120), room = H - top0 - (SQ ? 50 : 170);
+  let box, inner;
+  if (kind === 'phone') {
+    const ph = Math.min(room, SQ ? 800 : 1340), pw = ph * 390 / 844;
+    box = el('phone', '', { width: px(pw - 32), height: px(ph - 32), marginLeft: px(-pw/2), top: px(top0) });
+    box.appendChild(el('notch'));
+    const scr = el('scr'); inner = document.createElement('img'); inner.src = A + 'screenshots/' + img + '.webp'; scr.appendChild(inner); box.appendChild(scr);
+    scr.appendChild(el('sweep'));
+  } else {
+    const cw = SQ ? 980 : 1000, ch = Math.min(room, cw * 0.625);
+    box = el('card', '', { width: px(cw), height: px(ch), marginLeft: px(-cw/2), top: px(top0 + (room - ch)/2) });
+    inner = document.createElement('img'); inner.src = A + 'screenshots/' + img + '.webp'; box.appendChild(inner);
+    box.appendChild(el('sweep'));
+  }
+  s.appendChild(box);
+  const sweep = box.querySelector('.sweep');
+  const bw = SQ ? 360 : 420; const bar = el('bar', '', { width: px(bw), left: px(W/2 - bw/2), top: px(H - (SQ ? 30 : 110)) }); s.appendChild(bar);
+  gsap.set(inner, { transformOrigin: (f[0]*100) + '% ' + (f[1]*100) + '%' });
+  tl.set(s, { visibility: 'visible' }, t)
+    .fromTo(c, { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: .7, ease: 'power3.out' }, t)
+    .fromTo(sl, { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: .7, ease: 'power3.out' }, t + .2)
+    .fromTo(box, { autoAlpha: 0, scale: 1.08, x: 50 }, { autoAlpha: 1, scale: 1, x: 0, duration: .9, ease: 'power3.out' }, t + .1)
+    .fromTo(inner, { scale: 1 }, { scale: kind === 'phone' ? 1.05 : (SQ ? 1.22 : 1.35), duration: SC + .4, ease: 'none' }, t + .1)
+    .fromTo(sweep, { xPercent: -130 }, { xPercent: 130, duration: 1.2, ease: 'power2.inOut' }, t + .4)
+    .fromTo(bar, { scaleX: 0 }, { scaleX: 1, duration: SC - .3, ease: 'none' }, t + .3)
+    .to([c, sl], { autoAlpha: 0, y: -20, duration: .45, ease: 'power2.in' }, t + SC - .45)
+    .to(box, { autoAlpha: 0, scale: .94, x: -40, duration: .5, ease: 'power2.in' }, t + SC - .45)
+    .to(bar, { autoAlpha: 0, duration: .3 }, t + SC - .3)
+    .set(s, { visibility: 'hidden' }, t + SC + .1);
+  t += SC;
+});
+
+// End card
+const end = el('scene'); stage.appendChild(end);
+const logo2 = logo.cloneNode(); logo2.style.top = px(H/2 - lw*0.21/2 - (SQ ? 120 : 160)); end.appendChild(logo2);
+const rule2 = el('rule', '', { width: px(lw), marginLeft: px(-lw/2), top: px(H/2 - (SQ ? 20 : 40)) }); end.appendChild(rule2);
+const l1 = el('cap', SQ ? 'Booking, money, staff and payroll prep.<br>One app for your studio.' : 'Booking, money, staff<br>and payroll prep.<br>One app for your studio.', { top: px(H/2 + (SQ ? 20 : 10)), fontSize: px(SQ ? 40 : 48), fontWeight: 600, color: '#EDE6DA' }); end.appendChild(l1);
+const url = el('url', 'kronara.app', { top: px(H/2 + (SQ ? 170 : 260)), fontSize: px(SQ ? 76 : 96) }); end.appendChild(url);
+tl.set(end, { visibility: 'visible' }, t)
+  .from(logo2, { autoAlpha: 0, scale: .92, duration: 1, ease: 'power3.out' }, t + .1)
+  .from(rule2, { scaleX: 0, duration: .9, ease: 'power2.inOut' }, t + .4)
+  .from(l1, { autoAlpha: 0, y: 24, duration: .8, ease: 'power3.out' }, t + .6)
+  .from(url, { autoAlpha: 0, y: 24, scale: .96, duration: .9, ease: 'power3.out' }, t + 1.1)
+  .to({}, { duration: 1 }, t + 4.6);
+window.TOTAL = tl.duration();
+window.seek = s => tl.seek(s, false);
+window.ready = Promise.race([Promise.all([document.fonts.load('700 40px Montserrat'), document.fonts.load('500 40px Montserrat'), ...[...document.images].map(i => i.decode().catch(() => {}))]), new Promise(r => setTimeout(r, 8000))]);
+</script></body></html>
