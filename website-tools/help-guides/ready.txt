@@ -25,3 +25,4 @@ manager-room-bookings
 manager-front-door
 manager-events
 manager-parties
+search-is-your-friend
