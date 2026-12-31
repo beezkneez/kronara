@@ -36,8 +36,12 @@
       "intro": "<p>It’s on every screen of the staff app.</p>",
       "body": [
         [
-          "Tap the magnifying glass",
-          "On a phone it’s at the top of the screen. On a wide screen the box sits right in the top bar, saying <span class='k'>Search everything except students…</span>."
+          "On a phone, tap your picture",
+          "It’s at the top right. The menu that opens starts with <span class='k'>Search everything…</span>. Start typing there and the full search opens."
+        ],
+        [
+          "On a tablet or computer",
+          "Tap the magnifying glass in the top bar. On a wide screen the box sits right in the bar, saying <span class='k'>Search everything except students…</span>."
         ],
         [
           "Or use the keyboard",
@@ -50,6 +54,13 @@
         [
           "Pick a result",
           "Tap it, or use the arrow keys and <span class='k'>Enter</span>. <span class='k'>Esc</span> closes the search."
+        ]
+      ],
+      "shots": [
+        [
+          "img/search-is-your-friend-1.webp",
+          "The staff app on a phone with the menu open under your picture, showing the Search everything box near the top",
+          "<b>On a phone</b>, search is in the menu under your picture."
         ]
       ]
     },
@@ -80,7 +91,14 @@
           "<b>“look”</b> finds <span class='k'>Look &amp; Feel</span>, and <b>“notification”</b> finds the notification settings."
         ]
       ],
-      "note": "Search only shows what you’re allowed to open. If a manager can see a page and you can’t, it won’t show for you either."
+      "note": "Search only shows what you’re allowed to open. If a manager can see a page and you can’t, it won’t show for you either.",
+      "shots": [
+        [
+          "img/search-is-your-friend-2.webp",
+          "Search results for refund: Refund policies, Sales and Refunds, Cancellation and Refund Policy and other settings",
+          "<b>“refund”</b> finds the refund policy and the settings inside it."
+        ]
+      ]
     },
     {
       "id": "records",
@@ -107,6 +125,13 @@
         [
           "Everything else",
           "Shifts, policies, announcements, trainings, polls, support tickets, shop products, rooms and more are searched too, when your studio uses them and you can open them."
+        ]
+      ],
+      "shots": [
+        [
+          "img/search-is-your-friend-3.webp",
+          "Search results for level: classes with their time, teacher, location and date, then class types",
+          "<b>“level”</b> finds classes with their time and teacher, then class types."
         ]
       ]
     },
@@ -137,6 +162,7 @@
   ],
   "card": {
     "desc": "Find any page, setting, class or teammate in a couple of letters, with examples of what to type.",
-    "img": "img/search-is-your-friend-1.webp"
-  }
+    "img": "img/search-is-your-friend-2.webp"
+  },
+  "heroImg": "img/search-is-your-friend-2.webp"
 }

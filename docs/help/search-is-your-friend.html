@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search is your friend: find anything in the staff app · Kronara</title><meta name="description" content="How to use Search everything in the Kronara staff app: open it with the magnifying glass or Ctrl+K, and examples of what to type to jump to settings, pages, classes, staff, gift cards, promo codes and more."><link rel="icon" href="/favicon-32.png">
+<meta name="claude:search" content="How to use Search everything in the Kronara staff app: open it with the magnifying glass or Ctrl+K, and examples of what to type to jump to settings, pages, classes, staff, gift cards, promo codes and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf9f6,#111111);--ink:light-dark(#161616,#efece6);--mut:light-dark(#5d5a55,#a9a49b);--line:light-dark(#e6e2da,#2a2a2a);--card:light-dark(#ffffff,#1a1a1a);--gold:#d9ae68;--gold2:light-dark(#9a6f2a,#e6c288);--night:#0e0e0f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5.4vw,54px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 12px}
+a{color:var(--gold2)}
+.band{padding-block:clamp(30px,5vw,68px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--night);color:#f3efe7}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:.02em;color:var(--gold);margin-bottom:clamp(22px,4vw,44px)}
+.brand svg{width:26px;height:26px}
+.lead{font-size:clamp(17px,1.8vw,19px);color:#d6d0c4;max-width:34em;margin-top:18px}
+.must{margin-top:24px;display:flex;gap:14px;align-items:flex-start;background:#1b1a17;border:1px solid #3a3326;border-radius:14px;padding:16px 18px;max-width:36em}
+.must b{color:var(--gold)}
+.must svg{flex:none;width:28px;height:28px;margin-top:2px}
+.phones{display:flex;justify-content:center;align-items:flex-end;gap:0;justify-self:center;width:100%;max-width:440px}
+.phone{width:56%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.phones .phone+.phone{margin-left:-12%;transform:translateY(28px)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{color:#f3efe7;text-decoration:none;border:1px solid #3d3d3d;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600}
+.jump a:hover,.jump a:focus-visible{border-color:var(--gold);color:var(--gold);outline:none}
+section+section{border-top:1px solid var(--line)}
+.sec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,4vw,56px)}
+.sec .intro p{color:var(--mut)}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--gold2);margin-bottom:10px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+ol.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--gold);color:#1a1408;font-weight:700;display:grid;place-items:center;font-size:16px}
+ol.steps p{margin:0;color:var(--mut);font-size:15.5px}
+.k{font-weight:700;color:var(--ink);white-space:nowrap}
+.ic{display:inline-block;vertical-align:-4px;width:20px;height:20px;margin:0 2px}
+.note{margin-top:14px;font-size:15px;color:var(--mut);border-left:3px solid var(--gold);padding:4px 0 4px 14px}
+.fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.fix div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.alert{border:2px solid #c0392b;background:rgba(192,57,43,.09);color:inherit;border-radius:14px;padding:16px 18px;margin:0 0 22px;line-height:1.55}.alert b{color:#c0392b;display:block;font-size:16.5px;margin-bottom:4px}
+.heroshot{justify-self:center;width:62%;max-width:300px;border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;box-shadow:0 30px 40px rgba(0,0,0,.55);margin:0}.heroshot img{display:block;width:100%}
+.fix .last{grid-column:1/-1;border:2px solid var(--gold2)}
+.fix .os{display:block;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2);margin-bottom:6px}
+.subh{font-size:19px;margin:26px 0 12px}.subh:first-child{margin-top:0}
+.fix p{color:var(--mut);font-size:15.5px;margin:0}
+.both{background:light-dark(#f1ede4,#18160f)}
+.both .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.apps{display:flex;gap:14px;flex-wrap:wrap}
+.app{flex:1 1 160px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:center}
+.app i{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--night);color:var(--gold);font-style:normal;font-weight:700;font-family:"Playfair Display",serif;font-size:20px}
+.app small{display:block;color:var(--mut);font-size:13.5px;line-height:1.35}
+footer{background:var(--night);color:#a9a49b;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+footer b{color:var(--gold)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),220px));gap:18px;margin-top:22px;justify-content:start}
+.shots figure{margin:0}
+.shots .fr{border:7px solid #1c1c1e;border-radius:30px;overflow:hidden;background:#1c1c1e;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.shots img{display:block;width:100%;height:auto}
+.shots figcaption{font-size:14px;color:var(--mut);margin-top:10px;line-height:1.45}
+.shots figcaption b{color:var(--ink)}
+@media(max-width:600px){.app{flex-basis:100%}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.hero .wrap,.sec,.both .wrap{grid-template-columns:minmax(0,1fr)}.phones{max-width:340px}}
+.hnav{position:sticky;top:0;z-index:50;background:rgba(14,14,14,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.hnav-in{max-width:1120px;margin:0 auto;padding:10px clamp(18px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative}
+.hnav-brand{display:flex;align-items:center;gap:9px;color:#e9c987;font-weight:600;text-decoration:none;font-size:15px}.hnav-brand svg{width:26px;height:26px}
+.hnav-btn{font:inherit;font-weight:600;font-size:14px;color:#f3efe6;background:transparent;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 16px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.hnav-btn:hover,.hnav-btn[aria-expanded=true]{border-color:#e9c987;color:#e9c987}
+.hnav-panel{position:absolute;right:clamp(18px,4vw,40px);top:calc(100% + 8px);width:min(620px,calc(100vw - 36px));background:#1a1a1a;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:18px;box-shadow:0 24px 50px rgba(0,0,0,.5);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 22px}
+.hnav-panel[hidden]{display:none}
+.hnav-g h4{margin:0 0 6px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#a79a80}
+.hnav-g a{display:block;padding:7px 10px;margin:0 -10px;border-radius:10px;color:#f3efe6;text-decoration:none;font-size:14.5px;line-height:1.35}
+.hnav-g a:hover{background:rgba(255,255,255,.06)}.hnav-g a[aria-current=page]{color:#e9c987;font-weight:700;background:rgba(233,201,135,.08)}
+.hnav-all{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}.hnav-all a{color:#e9c987;font-weight:700;text-decoration:none;font-size:14px}
+@media (max-width:600px){.hnav-panel{left:18px;right:18px;width:auto}}</style></head><body>
+<nav class="hnav" aria-label="Help guides"><div class="hnav-in">
+<a class="hnav-brand" href="/help/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8" fill="none" stroke="#d9ae68" stroke-width="2.4"/><path d="M11 9v14M11 16l9-7M13.5 14l7 9" fill="none" stroke="#d9ae68" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Kronara help</span></a>
+<button class="hnav-btn" type="button" aria-expanded="false" aria-controls="hnavPanel"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>All guides</button>
+<div class="hnav-panel" id="hnavPanel" hidden><div class="hnav-g"><h4>Staff</h4><a href="/help/staff-app-notifications">Notifications in the staff app</a><a href="/help/sign-in-to-class">Sign in to class with a tap</a><a href="/help/search-is-your-friend" aria-current="page">Search is your friend</a><a href="/help/staff-availability-shifts">Availability, covers and swaps</a><a href="/help/staff-community">Community and studio news</a><a href="/help/staff-manuals">Manuals and policies</a><a href="/help/staff-onboarding">Your onboarding checklist</a><a href="/help/staff-storefront">Your own store</a><a href="/help/staff-time-card">Your time card and hours</a><a href="/help/staff-training">Staff training</a></div><div class="hnav-g"><h4>Students</h4><a href="/help/booking-app-notifications">Notifications in the booking app</a><a href="/help/sign-in-to-class">Sign in to class with a tap</a><a href="/help/student-account">Your account and settings</a><a href="/help/student-book-class">Book a class</a><a href="/help/student-cancel-class">Cancel a class</a><a href="/help/student-events-parties">Events, workshops and parties</a><a href="/help/student-passes-memberships">Passes, packages and memberships</a><a href="/help/student-payments-wallet">Payments, wallet and gift cards</a><a href="/help/student-referrals-community">Referrals and Community</a><a href="/help/student-shop-pickup">Shop and pickup</a></div><div class="hnav-g"><h4>Tenants</h4><a href="/help/tenants-front-desk">Show the front desk when you're in</a></div><div class="hnav-g"><h4>Managers</h4><a href="/help/manager-add-classes">Adding classes to the schedule</a><a href="/help/manager-class-types">Class types</a><a href="/help/manager-disputes">Disputes and chargebacks</a><a href="/help/manager-events">Events, workshops and tickets</a><a href="/help/manager-front-door">Front Door (links page)</a><a href="/help/manager-gift-cards">Gift cards for managers</a><a href="/help/manager-parties">Parties and party packages</a><a href="/help/manager-promo-codes">Promo codes for managers</a><a href="/help/manager-room-bookings">Room bookings and rentals</a><a href="/help/manager-selling">Selling passes and shop items</a><a href="/help/manager-skills">Skills and levels</a><a href="/help/manager-students">Managing students</a><a href="/help/search-is-your-friend" aria-current="page">Search is your friend</a></div><div class="hnav-all"><a href="/help/">Help home →</a></div></div>
+</div></nav>
+<script>(function(){var b=document.querySelector(".hnav-btn"),p=document.getElementById("hnavPanel");function set(o){p.hidden=!o;b.setAttribute("aria-expanded",o?"true":"false");}
+b.addEventListener("click",function(e){e.stopPropagation();set(p.hidden);});document.addEventListener("click",function(e){if(!p.hidden&&!p.contains(e.target))set(false);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false);});})();</script>
+<header class="band hero"><div class="wrap"><div>
+
+<h1>Search is your friend</h1>
+<p class="lead">You don’t need to remember where things live. The search box at the top of the staff app finds pages, settings and records in a couple of letters, and takes you straight there.</p>
+<div class="must"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z" fill="none" stroke="#d9ae68" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 20.5a2 2 0 0 0 4 0" fill="none" stroke="#d9ae68" stroke-width="1.8" stroke-linecap="round"/></svg><div><b>Looking for a student?</b> Students aren’t in this search. Use the search at the top of <span class='k'>Booking</span> instead.</div></div>
+<nav class="jump" aria-label="On this page"><a href="#open">Opening search</a><a href="#pages">Pages and settings</a><a href="#records">Classes, people and records</a><a href="#tips">Tips</a></nav>
+</div><figure class="heroshot"><img src="img/search-is-your-friend-2.webp" alt=""></figure></div></header>
+<main>
+<section class="band" id="open"><div class="wrap sec"><div class="intro"><span class="tag">Part one</span><h2>Opening search</h2><p>It’s on every screen of the staff app.</p></div><div><ol class="steps"><li><div><h3>On a phone, tap your picture</h3><p>It’s at the top right. The menu that opens starts with <span class='k'>Search everything…</span>. Start typing there and the full search opens.</p></div></li><li><div><h3>On a tablet or computer</h3><p>Tap the magnifying glass in the top bar. On a wide screen the box sits right in the bar, saying <span class='k'>Search everything except students…</span>.</p></div></li><li><div><h3>Or use the keyboard</h3><p>On a computer, press <span class='k'>Ctrl K</span> (<span class='k'>⌘ K</span> on a Mac) or <span class='k'>/</span> from anywhere.</p></div></li><li><div><h3>Type a word or two</h3><p>Results appear as you type. Pages and settings show from the first letter; classes, staff and other records from the second.</p></div></li><li><div><h3>Pick a result</h3><p>Tap it, or use the arrow keys and <span class='k'>Enter</span>. <span class='k'>Esc</span> closes the search.</p></div></li></ol><div class="shots"><figure><div class="fr"><img src="img/search-is-your-friend-1.webp" alt="The staff app on a phone with the menu open under your picture, showing the Search everything box near the top" width="390" height="844" loading="lazy"></div><figcaption><b>On a phone</b>, search is in the menu under your picture.</figcaption></figure></div></div></div></section>
+<section class="band" id="pages"><div class="wrap sec"><div class="intro"><span class="tag">Part two</span><h2>Pages and settings</h2><p>Type what you want to do or change, in your own words. Search reads page names and the settings inside them.</p></div><div><ol class="steps"><li><div><h3>Your own account</h3><p><b>“password”</b> opens <span class='k'>Change password</span>. <b>“swap”</b> opens <span class='k'>My Swaps</span> in Scheduling.</p></div></li><li><div><h3>Studio rules</h3><p><b>“refund”</b> or <b>“cancel”</b> finds the <span class='k'>Cancellation &amp; Refund Policy</span>. <b>“waiver”</b> finds the <span class='k'>Waiver</span>. <b>“tax”</b> finds <span class='k'>Taxes &amp; Fees</span>.</p></div></li><li><div><h3>Your calendar</h3><p><b>“holiday”</b> finds <span class='k'>Holidays &amp; Closures</span>, for closing the studio on a stat day.</p></div></li><li><div><h3>Marketing</h3><p><b>“promo”</b>, <b>“newsletter”</b>, <b>“leads”</b> or <b>“front door”</b> open those pages under Booking.</p></div></li><li><div><h3>How the app looks</h3><p><b>“look”</b> finds <span class='k'>Look &amp; Feel</span>, and <b>“notification”</b> finds the notification settings.</p></div></li></ol><p class="note">Search only shows what you’re allowed to open. If a manager can see a page and you can’t, it won’t show for you either.</p><div class="shots"><figure><div class="fr"><img src="img/search-is-your-friend-2.webp" alt="Search results for refund: Refund policies, Sales and Refunds, Cancellation and Refund Policy and other settings" width="390" height="844" loading="lazy"></div><figcaption><b>“refund”</b> finds the refund policy and the settings inside it.</figcaption></figure></div></div></div></section>
+<section class="band" id="records"><div class="wrap sec"><div class="intro"><span class="tag">Part three</span><h2>Classes, people and records</h2><p>Search also looks inside your studio’s lists. Results are grouped, with the first few of each kind.</p></div><div><ol class="steps"><li><div><h3>A class or course</h3><p>Type part of its name, like <b>“level 1”</b> or <b>“flexibility”</b>. Each class shows its date, time and teacher.</p></div></li><li><div><h3>Someone on the team</h3><p>Type a first name or part of an email to find a staff member and open their profile.</p></div></li><li><div><h3>Events and workshops</h3><p>Type the event’s name, like <b>“workshop”</b> or <b>“showcase”</b>.</p></div></li><li><div><h3>Codes and cards</h3><p>Type a promo code like <b>“SUMMER”</b>, or part of a gift card code or the name it was sent to, to find it.</p></div></li><li><div><h3>Everything else</h3><p>Shifts, policies, announcements, trainings, polls, support tickets, shop products, rooms and more are searched too, when your studio uses them and you can open them.</p></div></li></ol><div class="shots"><figure><div class="fr"><img src="img/search-is-your-friend-3.webp" alt="Search results for level: classes with their time, teacher, location and date, then class types" width="390" height="844" loading="lazy"></div><figcaption><b>“level”</b> finds classes with their time and teacher, then class types.</figcaption></figure></div></div></div></section>
+<section class="band" id="tips"><div class="wrap sec"><div class="intro"><span class="tag">Part four</span><h2>Tips</h2><p>A few habits that make search faster.</p></div><div><ol class="steps"><li><div><h3>Part of a word is enough</h3><p><b>“gift”</b> finds gift cards and <b>“ref”</b> finds refunds. Words can go in any order: <b>“fee tax”</b> and <b>“tax fee”</b> find the same thing.</p></div></li><li><div><h3>Try another word</h3><p>If <b>“closed”</b> doesn’t find it, try <b>“holiday”</b>. Use the words you’d see on the page.</p></div></li><li><div><h3>See more</h3><p>When a group has more than a few results, tap <span class='k'>More in …</span> under it. The full list opens with your search already filled in.</p></div></li><li><div><h3>Still stuck?</h3><p>Ask Kora, the assistant in the app. It knows where things are and how they work.</p></div></li></ol></div></div></section>
+
+<section class="band both"><div class="wrap" style="display:block"><span class="tag">More help</span><p style="margin-top:8px"><a href="/help/" style="color:var(--gold2);font-weight:700">See every Kronara guide →</a></p></div></section>
+</main>
+<footer class="band"><div class="wrap"><span><b>Kronara</b> · runs your studio's staff and student apps</span><span>Still stuck? Ask Kora in the app, then tap Talk to a human.</span></div></footer>
+</body></html>
